@@ -1,0 +1,4 @@
+# People who have contributed to Khayyam.
+# Names should be added like: Name Surname <email or URL>
+
+Fanikara / FKC

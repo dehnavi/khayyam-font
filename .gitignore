@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.Python
+upstream/
+*.zip
+.DS_Store
+.idea/
+.vscode/
+proofs/*.tmp.png
+tools/__pycache__/

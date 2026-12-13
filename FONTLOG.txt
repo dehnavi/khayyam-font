@@ -1,0 +1,39 @@
+FONTLOG for Khayyam
+===================
+
+This file provides detailed information on the Khayyam font software.
+
+
+Basic Font Information
+----------------------
+
+Khayyam (خیام) is a Persian and Latin typeface for product interfaces and short
+web body text. Weights: Regular 400, Medium 500, Bold 700. Formats: TTF and
+WOFF2.
+
+Khayyam is a derivative of Dastkhat by Dastyar (SIL OFL 1.1), which is a
+derivative of Vazirmatn by Saber Rastikerdar (SIL OFL 1.1). Latin glyphs in
+the upstream chain derive from Roboto (Apache 2.0).
+
+
+ChangeLog
+---------
+
+2026-12-13 (Khayyam Project Authors) Khayyam v0.311
+- Initial public packaging as a standalone OFL repository.
+- Derived from Dastkhat v1.220 static masters Regular, Medium and Bold.
+- Short lozenge facets on clear convex corners of Persian letters (tomb motif).
+- Soft lozenge dots; word space slightly opened for panel UI.
+- Latin figures faceted; Persian and Arabic-Indic digits tabular and centred.
+- Persian zero keeps Dastkhat's original outline size.
+
+
+Acknowledgements
+----------------
+
+If you make modifications, please add your name and change description here.
+N.B. FontForge may leave trailing whitespace; please remove it before commit.
+
+Saber Rastikerdar — Vazirmatn
+Dastyar — Dastkhat
+The Khayyam Project Authors — Khayyam

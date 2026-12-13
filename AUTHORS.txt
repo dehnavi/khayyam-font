@@ -1,0 +1,10 @@
+# This is the official list of authors for copyright purposes.
+# This file is distinct from the CONTRIBUTORS.txt file.
+# See the latter for people who have made contributions.
+
+Copyright 2015 The Vazirmatn Project Authors (https://github.com/rastikerdar/vazirmatn)
+Copyright 2026 The Dastkhat Project Authors (https://github.com/dastyar-io/dastkhat-font)
+Copyright 2026 The Khayyam Project Authors
+
+# Khayyam Project Authors
+Fanikara / FKC
