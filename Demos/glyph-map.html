@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>خیام — نقشه حروف</title>
+  <link rel="stylesheet" href="../Webfonts/khayyam.css">
+  <style>
+    body { font-family: var(--font-khayyam); margin: 1.5rem; color: #0f172a; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(5.5rem, 1fr)); gap: .5rem; }
+    .cell { border: 1px solid #e2e8f0; border-radius: 8px; padding: .5rem; text-align: center; }
+    .g { font-size: 2rem; line-height: 1.4; }
+    .u { font-size: .7rem; color: #94a3b8; direction: ltr; }
+    h2 { margin-top: 2rem; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <p><a href="index.html">← معرفی</a></p>
+  <h1>نقشه حروف</h1>
+  <div id="maps"></div>
+  <script>
+    const groups = {
+      'حروف فارسی': 'ابپتثجچحخدذرزژسشصضطظعغفقکگلمنوهی',
+      'اعداد فارسی': '۰۱۲۳۴۵۶۷۸۹',
+      'اعداد عربی': '٠١٢٣٤٥٦٧٨٩',
+      'اعداد لاتین': '0123456789',
+      'لاتین بزرگ': 'ABCDEFGHIJKLMNOPQRSTUVWXYZ',
+      'لاتین کوچک': 'abcdefghijklmnopqrstuvwxyz',
+    };
+    const root = document.getElementById('maps');
+    for (const [title, chars] of Object.entries(groups)) {
+      const h = document.createElement('h2');
+      h.textContent = title;
+      root.appendChild(h);
+      const grid = document.createElement('div');
+      grid.className = 'grid';
+      for (const ch of chars) {
+        const cell = document.createElement('div');
+        cell.className = 'cell';
+        cell.innerHTML = `<div class="g">${ch}</div><div class="u">U+${ch.codePointAt(0).toString(16).toUpperCase().padStart(4,'0')}</div>`;
+        grid.appendChild(cell);
+      }
+      root.appendChild(grid);
+    }
+  </script>
+</body>
+</html>

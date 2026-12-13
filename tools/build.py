@@ -32,7 +32,9 @@ from fontTools.ttLib import TTFont
 ROOT = Path(__file__).resolve().parent.parent
 UPSTREAM = ROOT / "upstream" / "dastkhat" / "Dastkhat-v1.220"
 MASTERS = UPSTREAM / "Desktop" / "Static" / "Main"
-DIST = ROOT / "fonts"
+DIST_TTF = ROOT / "fonts" / "ttf"
+DIST_WOFF = ROOT / "Webfonts" / "fonts"
+DIST_CSS = ROOT / "Webfonts" / "khayyam.css"
 
 VERSION = "0.311"
 FAMILY_EN = "Khayyam"
@@ -503,30 +505,38 @@ def build_style(style: str) -> TTFont:
 
 
 def write_css(styles: list[str]) -> None:
-    rules = []
+    lines = [
+        "/* Khayyam webfonts — SIL OFL 1.1 */",
+        f':root {{ --font-khayyam: "{FAMILY_EN}", Tahoma, sans-serif; }}',
+        "",
+    ]
     for style in styles:
-        rules.append(
+        lines.append(
             "@font-face {\n"
             f"  font-family: \"{FAMILY_EN}\";\n"
-            f"  src: url(\"webfonts/{FAMILY_EN}-{style}.woff2\") format(\"woff2\");\n"
+            f"  src: url(\"fonts/{FAMILY_EN}-{style}.woff2?v={VERSION}\") format(\"woff2\");\n"
             f"  font-weight: {WEIGHTS[style]};\n"
             "  font-style: normal;\n"
             "  font-display: swap;\n"
             "}\n"
         )
-    (DIST / f"{FAMILY_EN}-font-face.css").write_text("\n".join(rules), encoding="utf-8")
+    DIST_CSS.parent.mkdir(parents=True, exist_ok=True)
+    DIST_CSS.write_text("\n".join(lines), encoding="utf-8")
 
 
 def main() -> None:
-    shutil.rmtree(DIST, ignore_errors=True)
-    (DIST / "ttf").mkdir(parents=True)
-    (DIST / "webfonts").mkdir()
+    if DIST_TTF.exists():
+        shutil.rmtree(DIST_TTF)
+    if DIST_WOFF.exists():
+        shutil.rmtree(DIST_WOFF)
+    DIST_TTF.mkdir(parents=True)
+    DIST_WOFF.mkdir(parents=True)
 
     for style in WEIGHTS:
         font = build_style(style)
-        font.save(DIST / "ttf" / f"{FAMILY_EN}-{style}.ttf")
+        font.save(DIST_TTF / f"{FAMILY_EN}-{style}.ttf")
         font.flavor = "woff2"
-        font.save(DIST / "webfonts" / f"{FAMILY_EN}-{style}.woff2")
+        font.save(DIST_WOFF / f"{FAMILY_EN}-{style}.woff2")
         print(f"built {FAMILY_EN}-{style}")
 
     write_css(list(WEIGHTS))

@@ -21,6 +21,8 @@ ChangeLog
 
 2026-12-13 (Khayyam Project Authors) Khayyam v0.311
 - Initial public packaging as a standalone OFL repository.
+- Trilingual docs: README.md (fa), README.en.md, README.ar.md, plus راهنما and Helps.
+- Webfonts layout aligned with Dastkhat-style packaging (Webfonts/, Demos/, License/).
 - Derived from Dastkhat v1.220 static masters Regular, Medium and Bold.
 - Short lozenge facets on clear convex corners of Persian letters (tomb motif).
 - Soft lozenge dots; word space slightly opened for panel UI.

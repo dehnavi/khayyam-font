@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>خیام — تست متن</title>
+  <link rel="stylesheet" href="../Webfonts/khayyam.css">
+  <style>
+    body { font-family: var(--font-khayyam); margin: 1.5rem; background: #fff; color: #0f172a; }
+    label { display: block; margin: .75rem 0 .25rem; font-weight: 500; color: #475569; }
+    textarea { width: min(40rem, 100%); min-height: 8rem; font: inherit; font-size: var(--size, 22px); font-weight: var(--weight, 400); line-height: 1.9; padding: .75rem; border: 1px solid #cbd5e1; border-radius: 8px; }
+    .row { display: flex; flex-wrap: wrap; gap: 1rem; align-items: end; }
+  </style>
+</head>
+<body>
+  <p><a href="index.html">← معرفی</a></p>
+  <h1>تست‌کننده متن</h1>
+  <div class="row">
+    <div>
+      <label for="size">اندازه</label>
+      <input id="size" type="range" min="12" max="72" value="22">
+    </div>
+    <div>
+      <label for="weight">وزن</label>
+      <select id="weight">
+        <option value="400">Regular</option>
+        <option value="500">Medium</option>
+        <option value="700">Bold</option>
+      </select>
+    </div>
+  </div>
+  <label for="sample">متن</label>
+  <textarea id="sample">پیش ثبت شتر بیژن — اسرار ازل را نه تو دانی و نه من. ۱۴۰۵ / 128</textarea>
+  <script>
+    const sample = document.getElementById('sample');
+    const size = document.getElementById('size');
+    const weight = document.getElementById('weight');
+    const apply = () => {
+      sample.style.setProperty('--size', size.value + 'px');
+      sample.style.setProperty('--weight', weight.value);
+      sample.style.fontSize = size.value + 'px';
+      sample.style.fontWeight = weight.value;
+    };
+    size.oninput = weight.onchange = apply;
+    apply();
+  </script>
+</body>
+</html>

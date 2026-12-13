@@ -81,7 +81,7 @@ def figure_report(font):
 
 failed = False
 for style in ("Regular", "Medium", "Bold"):
-    built_path = ROOT / "fonts" / "ttf" / f"Khayyam-{style}.ttf"
+    built_path = ROOT / "fonts" / "ttf" / f"Khayyam-{style}.ttf"  # desktop
     upstream_path = MASTERS / f"Dastkhat-{style}.ttf"
     built, upstream = TTFont(built_path), TTFont(upstream_path)
 
@@ -102,7 +102,7 @@ for style in ("Regular", "Medium", "Bold"):
     stale = [r.nameID for r in built["name"].names if "Dastkhat" in r.toUnicode() and r.nameID != 0]
     kinks, sharp = outline_stats(built)
     base_kinks, base_sharp = outline_stats(upstream)
-    woff2 = TTFont(ROOT / "fonts" / "webfonts" / f"Khayyam-{style}.woff2").flavor == "woff2"
+    woff2 = TTFont(ROOT / "Webfonts" / "fonts" / f"Khayyam-{style}.woff2").flavor == "woff2"
 
     print(
         f"{style:8} {names[1]} / {names[2]} | shaping same: {same_shaping} | stale names: {stale or 'none'} | "

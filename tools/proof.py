@@ -29,7 +29,7 @@ def references(style):
         ("Dastkhat", DK / f"Dastkhat-{style}.ttf"),
         ("Dastkhat Round", DK / f"DastkhatRound-{style}.ttf"),
         ("Kashi", KASHI / f"Kashi-{style}.ttf"),
-        ("Khayyam", ROOT / "fonts" / "ttf" / f"Khayyam-{style}.ttf"),
+        ("Khayyam", ROOT / "fonts" / "ttf" / f"Khayyam-{style}.ttf"),  # desktop
     ]
 
 
