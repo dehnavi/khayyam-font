@@ -1,14 +1,14 @@
 # Install & use — Khayyam
 
-Version 0.311 · [Back to README](../README.en.md)
+Version 0.312 · [Back to README](../README.en.md)
 
 ## Desktop
 
 | OS | Steps |
 |---|---|
-| Windows | Open `fonts/ttf`, select all, **Install for all users** |
-| macOS | Drag TTFs into **Font Book** |
-| Linux | Copy to `~/.local/share/fonts/Khayyam`, run `fc-cache -f` |
+| Windows | Open `fonts/ttf` or `fonts/otf`, select all, **Install for all users** |
+| macOS | Drag TTF or OTF into **Font Book** |
+| Linux | Copy TTF/OTF to `~/.local/share/fonts/Khayyam`, run `fc-cache -f` |
 
 ## Web
 

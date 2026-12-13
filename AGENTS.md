@@ -12,8 +12,8 @@ Khayyam (خیام) is a Persian and Latin UI typeface under the [SIL OFL 1.1](OF
 
 | Situation | Use |
 |---|---|
-| Website or web app | `Webfonts/khayyam.css` plus `Webfonts/fonts/*.woff2` |
-| Design tool or desktop | `fonts/ttf/*.ttf` |
+| Website or web app | `Webfonts/khayyam.css` plus `Webfonts/fonts/*.{woff2,woff}` |
+| Design tool or desktop | `fonts/ttf/*.ttf` or `fonts/otf/*.otf` |
 
 ### Weights
 

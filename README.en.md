@@ -8,7 +8,7 @@
 
 **A Persian and Latin typeface for product panels and short web text, with lozenge corners inspired by Omar Khayyam’s tomb.**
 
-[![Version](https://img.shields.io/badge/version-0.311-blue)](FONTLOG.txt)
+[![Version](https://img.shields.io/badge/version-0.312-blue)](FONTLOG.txt)
 [![License: OFL 1.1](https://img.shields.io/badge/license-SIL%20OFL%201.1-green)](OFL.txt)
 [![Formats](https://img.shields.io/badge/formats-TTF%20%7C%20WOFF2-lightgrey)](#whats-in-the-package)
 
@@ -53,8 +53,8 @@ For Figma, Photoshop or Illustrator, install the TTF files from `fonts/ttf`. See
 
 | Need | Path |
 |---|---|
-| Website / web app | `Webfonts/` (WOFF2 + `khayyam.css`) |
-| Design tools / desktop | `fonts/ttf/` (three weights) |
+| Website / web app | `Webfonts/` (WOFF2 + WOFF + `khayyam.css`) |
+| Design tools / desktop | `fonts/ttf/` or `fonts/otf/` |
 | Specimens | `Demos/` and `proofs/` |
 
 | Weight | CSS | File |
@@ -68,7 +68,8 @@ For Figma, Photoshop or Illustrator, install the TTF files from `fonts/ttf`. See
 ```
 khayyam/
 ├── fonts/ttf/          Desktop TTF weights
-├── Webfonts/           khayyam.css and fonts/*.woff2
+├── fonts/otf/          Same weights as OpenType (.otf)
+├── Webfonts/           khayyam.css and fonts/*.{woff2,woff}
 ├── Demos/              Intro page, type tester, glyph map
 ├── Helps/              Install guides (fa / en / ar)
 ├── proofs/             Comparison images
@@ -147,10 +148,21 @@ fontFamily: {
 <html lang="fa" dir="rtl">
 ```
 
+### File formats
+
+| Format | Use |
+|---|---|
+| **WOFF2** | Web; preferred |
+| **WOFF** | Web; older browsers |
+| **TTF** | OS install and design tools |
+| **OTF** | OS install when the installer expects `.otf` |
+
+Obsolete EOT and SVG fonts are not shipped.
+
 ### Performance
 
 ```html
-<link rel="preload" href="/Webfonts/fonts/Khayyam-Regular.woff2?v=0.311" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/Webfonts/fonts/Khayyam-Regular.woff2?v=0.312" as="font" type="font/woff2" crossorigin>
 ```
 
 Keep the `?v=` query in sync with `khayyam.css`. Host the files yourself. Open `Webfonts/webfont-test.html` to verify loading.

@@ -1,9 +1,11 @@
 /* Khayyam webfonts — SIL OFL 1.1 */
+/* Prefer WOFF2; WOFF is the fallback for older browsers. */
 :root { --font-khayyam: "Khayyam", Tahoma, sans-serif; }
 
 @font-face {
   font-family: "Khayyam";
-  src: url("fonts/Khayyam-Regular.woff2?v=0.311") format("woff2");
+  src: url("fonts/Khayyam-Regular.woff2?v=0.312") format("woff2"),
+       url("fonts/Khayyam-Regular.woff?v=0.312") format("woff");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -11,7 +13,8 @@
 
 @font-face {
   font-family: "Khayyam";
-  src: url("fonts/Khayyam-Medium.woff2?v=0.311") format("woff2");
+  src: url("fonts/Khayyam-Medium.woff2?v=0.312") format("woff2"),
+       url("fonts/Khayyam-Medium.woff?v=0.312") format("woff");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -19,7 +22,8 @@
 
 @font-face {
   font-family: "Khayyam";
-  src: url("fonts/Khayyam-Bold.woff2?v=0.311") format("woff2");
+  src: url("fonts/Khayyam-Bold.woff2?v=0.312") format("woff2"),
+       url("fonts/Khayyam-Bold.woff?v=0.312") format("woff");
   font-weight: 700;
   font-style: normal;
   font-display: swap;

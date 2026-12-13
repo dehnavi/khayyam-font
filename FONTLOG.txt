@@ -19,6 +19,11 @@ the upstream chain derive from Roboto (Apache 2.0).
 ChangeLog
 ---------
 
+2026-12-13 (Khayyam Project Authors) Khayyam v0.312
+- Ship desktop TTF and OTF plus web WOFF and WOFF2 for every weight.
+- CSS @font-face lists WOFF2 first with WOFF fallback.
+- Document supported formats; omit obsolete EOT and SVG fonts.
+
 2026-12-13 (Khayyam Project Authors) Khayyam v0.311
 - Initial public packaging as a standalone OFL repository.
 - Trilingual docs: README.md (fa), README.en.md, README.ar.md, plus راهنما and Helps.

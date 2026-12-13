@@ -102,13 +102,27 @@ for style in ("Regular", "Medium", "Bold"):
     stale = [r.nameID for r in built["name"].names if "Dastkhat" in r.toUnicode() and r.nameID != 0]
     kinks, sharp = outline_stats(built)
     base_kinks, base_sharp = outline_stats(upstream)
-    woff2 = TTFont(ROOT / "Webfonts" / "fonts" / f"Khayyam-{style}.woff2").flavor == "woff2"
+    stem = f"Khayyam-{style}"
+    formats = {
+        "ttf": (ROOT / "fonts" / "ttf" / f"{stem}.ttf", None),
+        "otf": (ROOT / "fonts" / "otf" / f"{stem}.otf", None),
+        "woff": (ROOT / "Webfonts" / "fonts" / f"{stem}.woff", "woff"),
+        "woff2": (ROOT / "Webfonts" / "fonts" / f"{stem}.woff2", "woff2"),
+    }
+    format_ok = True
+    for label, (path, flavor) in formats.items():
+        opened = TTFont(path)
+        if opened.flavor != flavor:
+            format_ok = False
+        if label == "otf" and "glyf" not in opened:
+            format_ok = False
 
     print(
         f"{style:8} {names[1]} / {names[2]} | shaping same: {same_shaping} | stale names: {stale or 'none'} | "
         f"kinks {base_kinks} -> {kinks} | sharp corners {base_sharp} -> {sharp} | "
-        f"digits L{latin[0]} P{persian[0]} A{arabic[0]} zero {zero_height}~{upstream_zero} | woff2: {woff2}"
+        f"digits L{latin[0]} P{persian[0]} A{arabic[0]} zero {zero_height}~{upstream_zero} | "
+        f"formats ttf/otf/woff/woff2: {format_ok}"
     )
-    failed |= not same_shaping or bool(stale) or kinks > base_kinks or not figures_ok or not woff2
+    failed |= not same_shaping or bool(stale) or kinks > base_kinks or not figures_ok or not format_ok
 
 sys.exit(1 if failed else 0)

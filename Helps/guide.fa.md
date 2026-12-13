@@ -2,15 +2,15 @@
 
 # راهنمای نصب و استفاده — خیام
 
-نسخه ۰٫۳۱۱ · [بازگشت به README](../README.md)
+نسخه ۰٫۳۱۲ · [بازگشت به README](../README.md)
 
 ## نصب دسکتاپ
 
 | سیستم | کار |
 |---|---|
-| ویندوز | `fonts/ttf` → انتخاب همه → Install for all users |
-| مک | Font Book ← کشیدن فایل‌های TTF |
-| لینوکس | کپی به `~/.local/share/fonts/Khayyam` سپس `fc-cache -f` |
+| ویندوز | `fonts/ttf` یا `fonts/otf` → انتخاب همه → Install for all users |
+| مک | Font Book ← کشیدن TTF یا OTF |
+| لینوکس | کپی TTF/OTF به `~/.local/share/fonts/Khayyam` سپس `fc-cache -f` |
 
 ## وب
 

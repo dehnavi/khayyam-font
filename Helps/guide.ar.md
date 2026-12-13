@@ -2,15 +2,15 @@
 
 # دليل التثبيت والاستخدام — خيّام
 
-الإصدار ٠٫٣١١ · [العودة إلى README](../README.ar.md)
+الإصدار ٠٫٣١٢ · [العودة إلى README](../README.ar.md)
 
 ## سطح المكتب
 
 | النظام | الخطوات |
 |---|---|
-| ويندوز | `fonts/ttf` ← تحديد الكل ← Install for all users |
-| ماك | اسحب ملفات TTF إلى Font Book |
-| لينكس | انسخ إلى `~/.local/share/fonts/Khayyam` ثم `fc-cache -f` |
+| ويندوز | `fonts/ttf` أو `fonts/otf` ← تحديد الكل ← Install for all users |
+| ماك | اسحب TTF أو OTF إلى Font Book |
+| لينكس | انسخ TTF/OTF إلى `~/.local/share/fonts/Khayyam` ثم `fc-cache -f` |
 
 ## الويب
 

@@ -10,7 +10,7 @@
 
 **خط عربي (فارسي) ولاتيني لواجهات الاستخدام والنصوص القصيرة على الويب، بزوايا معيّنة مستوحاة من ضريح عمر الخيّام.**
 
-[![Version](https://img.shields.io/badge/version-0.311-blue)](FONTLOG.txt)
+[![Version](https://img.shields.io/badge/version-0.312-blue)](FONTLOG.txt)
 [![License: OFL 1.1](https://img.shields.io/badge/license-SIL%20OFL%201.1-green)](OFL.txt)
 [![Formats](https://img.shields.io/badge/formats-TTF%20%7C%20WOFF2-lightgrey)](#محتويات-الحزمة)
 
@@ -55,8 +55,8 @@
 
 | الحاجة | المسار |
 |---|---|
-| موقع أو تطبيق ويب | `Webfonts/` |
-| أدوات التصميم وسطح المكتب | `fonts/ttf/` |
+| موقع أو تطبيق ويب | `Webfonts/` (WOFF2 و WOFF) |
+| أدوات التصميم وسطح المكتب | `fonts/ttf/` أو `fonts/otf/` |
 | العيّنات | `Demos/` و`proofs/` |
 
 | الوزن | CSS | الملف |
@@ -69,8 +69,9 @@
 
 ```
 khayyam/
-├── fonts/ttf/          أوزان TTF
-├── Webfonts/           khayyam.css و fonts/*.woff2
+├── fonts/ttf/          أوزان TTF لسطح المكتب
+├── fonts/otf/          نفس الأوزان بصيغة OTF
+├── Webfonts/           khayyam.css و fonts/*.{woff2,woff}
 ├── Demos/              صفحة تعريف ومختبر نص وخريطة حروف
 ├── Helps/              أدلة التثبيت (fa / en / ar)
 ├── proofs/             صور المقارنة
@@ -123,6 +124,17 @@ h1, h2 { font-weight: 700; }
 ```
 
 للأرقام العربية الهندية استخدم المحارف `٠-٩` (U+0660…)، وللأرقام الفارسية `۰-۹` (U+06F0…). كلا المجموعتين جدوليّ في خيّام.
+
+### صيغ الملفات
+
+| الصيغة | الاستخدام |
+|---|---|
+| **WOFF2** | الويب؛ المفضّلة |
+| **WOFF** | الويب؛ المتصفحات الأقدم |
+| **TTF** | تثبيت النظام وأدوات التصميم |
+| **OTF** | تثبيت النظام عند طلب `.otf` |
+
+لا تُنشر صيغ EOT وSVG القديمة.
 
 ## نصائح طباعية
 

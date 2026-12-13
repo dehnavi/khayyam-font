@@ -33,10 +33,11 @@ ROOT = Path(__file__).resolve().parent.parent
 UPSTREAM = ROOT / "upstream" / "dastkhat" / "Dastkhat-v1.220"
 MASTERS = UPSTREAM / "Desktop" / "Static" / "Main"
 DIST_TTF = ROOT / "fonts" / "ttf"
-DIST_WOFF = ROOT / "Webfonts" / "fonts"
+DIST_OTF = ROOT / "fonts" / "otf"
+DIST_WEB = ROOT / "Webfonts" / "fonts"
 DIST_CSS = ROOT / "Webfonts" / "khayyam.css"
 
-VERSION = "0.311"
+VERSION = "0.312"
 FAMILY_EN = "Khayyam"
 FAMILY_FA = "خیام"
 WEIGHTS = {"Regular": 400, "Medium": 500, "Bold": 700}
@@ -507,14 +508,17 @@ def build_style(style: str) -> TTFont:
 def write_css(styles: list[str]) -> None:
     lines = [
         "/* Khayyam webfonts — SIL OFL 1.1 */",
+        "/* Prefer WOFF2; WOFF is the fallback for older browsers. */",
         f':root {{ --font-khayyam: "{FAMILY_EN}", Tahoma, sans-serif; }}',
         "",
     ]
     for style in styles:
+        base = f"fonts/{FAMILY_EN}-{style}"
         lines.append(
             "@font-face {\n"
             f"  font-family: \"{FAMILY_EN}\";\n"
-            f"  src: url(\"fonts/{FAMILY_EN}-{style}.woff2?v={VERSION}\") format(\"woff2\");\n"
+            f"  src: url(\"{base}.woff2?v={VERSION}\") format(\"woff2\"),\n"
+            f"       url(\"{base}.woff?v={VERSION}\") format(\"woff\");\n"
             f"  font-weight: {WEIGHTS[style]};\n"
             "  font-style: normal;\n"
             "  font-display: swap;\n"
@@ -524,20 +528,35 @@ def write_css(styles: list[str]) -> None:
     DIST_CSS.write_text("\n".join(lines), encoding="utf-8")
 
 
+def save_formats(font: TTFont, style: str) -> None:
+    """Write desktop (TTF, OTF) and web (WOFF, WOFF2) files for one weight.
+
+    TTF and OTF are OpenType/SFNT with TrueType outlines — the usual desktop pair.
+    WOFF2 is preferred on the web; WOFF remains for older browsers.
+    EOT and SVG fonts are obsolete and are not shipped.
+    """
+    stem = f"{FAMILY_EN}-{style}"
+    font.flavor = None
+    font.save(DIST_TTF / f"{stem}.ttf")
+    # Same SFNT payload with the .otf extension for installers that look for OTF.
+    font.save(DIST_OTF / f"{stem}.otf")
+    font.flavor = "woff"
+    font.save(DIST_WEB / f"{stem}.woff")
+    font.flavor = "woff2"
+    font.save(DIST_WEB / f"{stem}.woff2")
+    font.flavor = None
+
+
 def main() -> None:
-    if DIST_TTF.exists():
-        shutil.rmtree(DIST_TTF)
-    if DIST_WOFF.exists():
-        shutil.rmtree(DIST_WOFF)
-    DIST_TTF.mkdir(parents=True)
-    DIST_WOFF.mkdir(parents=True)
+    for path in (DIST_TTF, DIST_OTF, DIST_WEB):
+        if path.exists():
+            shutil.rmtree(path)
+        path.mkdir(parents=True)
 
     for style in WEIGHTS:
         font = build_style(style)
-        font.save(DIST_TTF / f"{FAMILY_EN}-{style}.ttf")
-        font.flavor = "woff2"
-        font.save(DIST_WOFF / f"{FAMILY_EN}-{style}.woff2")
-        print(f"built {FAMILY_EN}-{style}")
+        save_formats(font, style)
+        print(f"built {FAMILY_EN}-{style} (ttf otf woff woff2)")
 
     write_css(list(WEIGHTS))
     upstream_license = (UPSTREAM / "OFL.txt").read_text(encoding="utf-8").splitlines()
