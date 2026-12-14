@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lcaron" format="2">
+  <advance width="625"/>
+  <unicode hex="013E"/>
+  <anchor x="232" y="1578" name="Anchor-0"/>
+  <anchor x="232" y="9" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="355" y="1428" type="line"/>
+      <point x="130" y="1428" type="line"/>
+      <point x="130" y="0" type="line"/>
+      <point x="355" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="685" y="1430" type="line"/>
+      <point x="504" y="1430" type="line"/>
+      <point x="504" y="1352" type="line"/>
+      <point x="504" y="1280"/>
+      <point x="468" y="1168"/>
+      <point x="435" y="1117" type="qcurve"/>
+      <point x="551" y="1047" type="line"/>
+      <point x="613" y="1104"/>
+      <point x="685" y="1279"/>
+      <point x="685" y="1360" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w625l355+1428l130+1428l130+0l355+0|l685+1430l504+1430l504+1352o504+1280o468+1168q435+1117l551+1047o613+1104o685+1279q685+1360|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

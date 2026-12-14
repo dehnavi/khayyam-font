@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Odieresis.smcp" format="2">
+  <advance width="1128"/>
+  <anchor x="564" y="1228" name="Anchor-0"/>
+  <anchor x="587" y="0" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="1055" y="568" type="line"/>
+      <point x="1055" y="732"/>
+      <point x="930" y="970"/>
+      <point x="709" y="1098"/>
+      <point x="564" y="1098" type="qcurve"/>
+      <point x="419" y="1098"/>
+      <point x="197" y="970"/>
+      <point x="73" y="732"/>
+      <point x="73" y="568" type="qcurve"/>
+      <point x="73" y="515" type="line"/>
+      <point x="73" y="351"/>
+      <point x="198" y="113"/>
+      <point x="421" y="-15"/>
+      <point x="565" y="-15" type="qcurve"/>
+      <point x="711" y="-15"/>
+      <point x="931" y="113"/>
+      <point x="1055" y="351"/>
+      <point x="1055" y="515" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="831" y="515" type="line"/>
+      <point x="831" y="347"/>
+      <point x="691" y="163"/>
+      <point x="565" y="163" type="qcurve"/>
+      <point x="482" y="163"/>
+      <point x="362" y="246"/>
+      <point x="297" y="403"/>
+      <point x="297" y="515" type="qcurve"/>
+      <point x="297" y="569" type="line"/>
+      <point x="297" y="682"/>
+      <point x="361" y="838"/>
+      <point x="480" y="919"/>
+      <point x="564" y="919" type="qcurve"/>
+      <point x="647" y="919"/>
+      <point x="767" y="838"/>
+      <point x="831" y="682"/>
+      <point x="831" y="569" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="232" y="1301" type="qcurve"/>
+      <point x="232" y="1256"/>
+      <point x="295" y="1194"/>
+      <point x="347" y="1194" type="qcurve"/>
+      <point x="401" y="1194"/>
+      <point x="464" y="1256"/>
+      <point x="464" y="1301" type="qcurve"/>
+      <point x="464" y="1346"/>
+      <point x="401" y="1409"/>
+      <point x="347" y="1409" type="qcurve"/>
+      <point x="295" y="1409"/>
+      <point x="232" y="1346"/>
+    </contour>
+    <contour>
+      <point x="663" y="1300" type="qcurve"/>
+      <point x="663" y="1255"/>
+      <point x="726" y="1193"/>
+      <point x="778" y="1193" type="qcurve"/>
+      <point x="831" y="1193"/>
+      <point x="895" y="1255"/>
+      <point x="895" y="1300" type="qcurve"/>
+      <point x="895" y="1345"/>
+      <point x="831" y="1408"/>
+      <point x="778" y="1408" type="qcurve"/>
+      <point x="726" y="1408"/>
+      <point x="663" y="1345"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>23d8c6592fdb7c7e083c8757754fc7d1d3601a616423181462c44f59fb667144b31547895edc00bf1bc27b4075ee97d70a5444f86e170271190151dab614b836</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

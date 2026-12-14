@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="O.smcp" format="2">
+  <advance width="1130"/>
+  <anchor x="564" y="1228" name="Anchor-0"/>
+  <anchor x="587" y="0" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="1070" y="564" type="line"/>
+      <point x="1070" y="729"/>
+      <point x="940" y="969"/>
+      <point x="712" y="1098"/>
+      <point x="564" y="1098" type="qcurve"/>
+      <point x="415" y="1098"/>
+      <point x="187" y="969"/>
+      <point x="59" y="729"/>
+      <point x="59" y="564" type="qcurve"/>
+      <point x="59" y="519" type="line"/>
+      <point x="59" y="354"/>
+      <point x="188" y="115"/>
+      <point x="417" y="-15"/>
+      <point x="566" y="-15" type="qcurve"/>
+      <point x="714" y="-15"/>
+      <point x="941" y="115"/>
+      <point x="1070" y="354"/>
+      <point x="1070" y="519" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="801" y="519" type="line"/>
+      <point x="801" y="365"/>
+      <point x="676" y="192"/>
+      <point x="566" y="192" type="qcurve"/>
+      <point x="490" y="192"/>
+      <point x="383" y="271"/>
+      <point x="328" y="416"/>
+      <point x="328" y="519" type="qcurve"/>
+      <point x="328" y="565" type="line"/>
+      <point x="328" y="669"/>
+      <point x="382" y="815"/>
+      <point x="488" y="890"/>
+      <point x="564" y="890" type="qcurve"/>
+      <point x="638" y="890"/>
+      <point x="745" y="815"/>
+      <point x="801" y="669"/>
+      <point x="801" y="565" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>e92b50a5d4cb5411ab53c84260a05c6dc6b69ab02150b2b196bec6dc0f8f1be8a326f0d46a0f2e9f4a58974b121e5c3e34ae91add8f2271fb1b5764435f92fcf</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

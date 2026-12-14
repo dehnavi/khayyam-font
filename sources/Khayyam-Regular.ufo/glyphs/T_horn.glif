@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Thorn" format="2">
+  <advance width="1125"/>
+  <unicode hex="00DE"/>
+  <outline>
+    <contour>
+      <point x="155" y="1354" type="line"/>
+      <point x="155" y="0" type="line"/>
+      <point x="327" y="0" type="line"/>
+      <point x="327" y="1354" type="line"/>
+    </contour>
+    <contour>
+      <point x="242" y="1082" type="line"/>
+      <point x="326" y="941" type="line"/>
+      <point x="586" y="941" type="line"/>
+      <point x="686" y="941"/>
+      <point x="810" y="867"/>
+      <point x="867" y="750"/>
+      <point x="867" y="684" type="qcurve"/>
+      <point x="867" y="621"/>
+      <point x="810" y="506"/>
+      <point x="686" y="432"/>
+      <point x="586" y="432" type="qcurve"/>
+      <point x="289" y="432" type="line"/>
+      <point x="289" y="292" type="line"/>
+      <point x="586" y="292" type="line"/>
+      <point x="733" y="292"/>
+      <point x="935" y="394"/>
+      <point x="1039" y="573"/>
+      <point x="1039" y="686" type="qcurve"/>
+      <point x="1039" y="801"/>
+      <point x="935" y="979"/>
+      <point x="733" y="1082"/>
+      <point x="586" y="1082" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>51817c6e0a640b703130d59248fca87d99710c439f9cd06c7877dc1fe8835c844b2793dca305d6dd1d1fb2525c8c628bc610d2e0d5653f1ab51567ff242e4ebb</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

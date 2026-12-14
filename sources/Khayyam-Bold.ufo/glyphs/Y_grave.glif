@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ygrave" format="2">
+  <advance width="1179"/>
+  <unicode hex="1EF2"/>
+  <anchor x="575" y="1488" name="Anchor-0"/>
+  <anchor x="572" y="1" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="307" y="1354" type="line"/>
+      <point x="2" y="1354" type="line"/>
+      <point x="448" y="492" type="line"/>
+      <point x="448" y="0" type="line"/>
+      <point x="730" y="0" type="line"/>
+      <point x="730" y="492" type="line"/>
+      <point x="1176" y="1354" type="line"/>
+      <point x="872" y="1354" type="line"/>
+      <point x="589" y="736" type="line"/>
+    </contour>
+    <contour>
+      <point x="540" y="1717" type="line"/>
+      <point x="249" y="1717" type="line"/>
+      <point x="504" y="1431" type="line"/>
+      <point x="723" y="1431" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w1179l307+1354l2+1354l448+492l448+0l730+0l730+492l1176+1354l872+1354l589+736|l540+1717l249+1717l504+1431l723+1431|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

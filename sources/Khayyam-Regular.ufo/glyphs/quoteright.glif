@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quoteright" format="2">
+  <advance width="381"/>
+  <unicode hex="2019"/>
+  <outline>
+    <contour>
+      <point x="305" y="1428" type="line"/>
+      <point x="134" y="1428" type="line"/>
+      <point x="134" y="1307" type="line"/>
+      <point x="134" y="1231"/>
+      <point x="88" y="1102"/>
+      <point x="45" y="1041" type="qcurve"/>
+      <point x="143" y="973" type="line"/>
+      <point x="194" y="1016"/>
+      <point x="267" y="1130"/>
+      <point x="305" y="1254"/>
+      <point x="305" y="1309" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w381l305+1428l134+1428l134+1307o134+1231o88+1102q45+1041l143+973o194+1016o267+1130o305+1254q305+1309|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="V" format="2">
+  <advance width="1244"/>
+  <unicode hex="0056"/>
+  <anchor x="609" y="1499" name="Anchor-0"/>
+  <anchor x="609" y="9" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="609" y="283" type="line"/>
+      <point x="563" y="0" type="line"/>
+      <point x="767" y="0" type="line"/>
+      <point x="1239" y="1354" type="line"/>
+      <point x="928" y="1354" type="line"/>
+    </contour>
+    <contour>
+      <point x="315" y="1354" type="line"/>
+      <point x="6" y="1354" type="line"/>
+      <point x="475" y="0" type="line"/>
+      <point x="682" y="0" type="line"/>
+      <point x="634" y="283" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w1244l609+283l563+0l767+0l1239+1354l928+1354|l315+1354l6+1354l475+0l682+0l634+283|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni06F8.tnum" format="2">
+  <advance width="1388"/>
+  <outline>
+    <contour>
+      <point x="598" y="1274" type="qcurve"/>
+      <point x="602" y="1296"/>
+      <point x="625" y="1296" type="qcurve"/>
+      <point x="763" y="1296" type="line"/>
+      <point x="786" y="1296"/>
+      <point x="790" y="1274" type="qcurve"/>
+      <point x="833" y="1014"/>
+      <point x="911" y="782" type="qcurve"/>
+      <point x="991" y="541"/>
+      <point x="1083" y="352" type="qcurve"/>
+      <point x="1169" y="177"/>
+      <point x="1241" y="64" type="qcurve"/>
+      <point x="1253" y="45"/>
+      <point x="1233" y="35" type="qcurve"/>
+      <point x="1105" y="-30" type="line"/>
+      <point x="1085" y="-40"/>
+      <point x="1074" y="-20" type="qcurve"/>
+      <point x="1030" y="54"/>
+      <point x="980" y="154" type="qcurve"/>
+      <point x="923" y="266"/>
+      <point x="812" y="531"/>
+      <point x="720" y="812"/>
+      <point x="694" y="948" type="qcurve"/>
+      <point x="668" y="812"/>
+      <point x="575" y="531"/>
+      <point x="464" y="266"/>
+      <point x="408" y="154" type="qcurve"/>
+      <point x="359" y="54"/>
+      <point x="315" y="-20" type="qcurve"/>
+      <point x="304" y="-40"/>
+      <point x="284" y="-30" type="qcurve"/>
+      <point x="156" y="35" type="line"/>
+      <point x="136" y="45"/>
+      <point x="148" y="64" type="qcurve"/>
+      <point x="221" y="177"/>
+      <point x="306" y="352" type="qcurve"/>
+      <point x="398" y="541"/>
+      <point x="479" y="782" type="qcurve"/>
+      <point x="556" y="1014"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>fa5b27b7d4509c3fc2b1cb0f8a04addef478b98e86a59e4c29a580366c42cf2d4cc166ab215c971adc069cfa83142ef6ba5f5d0bb66a6e9235034bc8470a8e8d</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

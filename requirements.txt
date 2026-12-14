@@ -1,3 +1,5 @@
 fonttools[woff]>=4.50
 uharfbuzz>=0.40
 Pillow>=10.0
+fontmake>=3.12
+ufo-extractor>=0.8

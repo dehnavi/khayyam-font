@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ohorn" format="2">
+  <advance width="1107"/>
+  <unicode hex="01A1"/>
+  <anchor x="541" y="1200" name="Anchor-0"/>
+  <anchor x="467" y="0" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="961" y="1102" type="line"/>
+      <point x="961" y="1027"/>
+      <point x="933" y="920"/>
+      <point x="860" y="860"/>
+      <point x="789" y="860" type="qcurve"/>
+      <point x="789" y="747" type="line"/>
+      <point x="965" y="747"/>
+      <point x="1121" y="935"/>
+      <point x="1121" y="1102" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="59" y="493" type="line"/>
+      <point x="59" y="346"/>
+      <point x="171" y="114"/>
+      <point x="385" y="-19"/>
+      <point x="537" y="-19" type="qcurve"/>
+      <point x="689" y="-19"/>
+      <point x="902" y="114"/>
+      <point x="1013" y="346"/>
+      <point x="1013" y="493" type="qcurve"/>
+      <point x="1013" y="512" type="line"/>
+      <point x="1013" y="659"/>
+      <point x="902" y="891"/>
+      <point x="688" y="1025"/>
+      <point x="535" y="1025" type="qcurve"/>
+      <point x="384" y="1025"/>
+      <point x="171" y="891"/>
+      <point x="59" y="659"/>
+      <point x="59" y="512" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="328" y="512" type="line"/>
+      <point x="328" y="594"/>
+      <point x="369" y="732"/>
+      <point x="460" y="816"/>
+      <point x="535" y="816" type="qcurve"/>
+      <point x="612" y="816"/>
+      <point x="703" y="732"/>
+      <point x="744" y="594"/>
+      <point x="744" y="512" type="qcurve"/>
+      <point x="744" y="493" type="line"/>
+      <point x="744" y="410"/>
+      <point x="703" y="272"/>
+      <point x="613" y="191"/>
+      <point x="537" y="191" type="qcurve"/>
+      <point x="460" y="191"/>
+      <point x="369" y="272"/>
+      <point x="328" y="410"/>
+      <point x="328" y="493" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>07a202b1742ed5ee66f0a1da6f2619a0a1798bd5166cf71bbe3e2daebba834f110b963437106f4ed0103a6b826dc1770745d679101f82120d08ab3705082ec6e</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

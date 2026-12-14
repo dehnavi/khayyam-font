@@ -10,7 +10,7 @@
 
 **فونت فارسی و لاتین برای رابط کاربری و متن کوتاه وب، با گوشه‌های لوزی‌شکل الهام‌گرفته از آرامگاه خیام.**
 
-[![Version](https://img.shields.io/badge/version-0.312-blue)](FONTLOG.txt)
+[![Version](https://img.shields.io/badge/version-0.313-blue)](FONTLOG.txt)
 [![License: OFL 1.1](https://img.shields.io/badge/license-SIL%20OFL%201.1-green)](OFL.txt)
 [![Formats](https://img.shields.io/badge/formats-TTF%20%7C%20WOFF2-lightgrey)](#محتویات-بسته)
 
@@ -168,7 +168,7 @@ fontFamily: {
 - فقط وزنی را پیش‌بارگذاری کنید که بالای صفحه لازم است:
 
 ```html
-<link rel="preload" href="/Webfonts/fonts/Khayyam-Regular.woff2?v=0.312" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/Webfonts/fonts/Khayyam-Regular.woff2?v=0.313" as="font" type="font/woff2" crossorigin>
 ```
 
 آدرس باید با `?v=` داخل `khayyam.css` یکی باشد. فایل‌ها را روی سرور خودتان بگذارید. صفحه `Webfonts/webfont-test.html` را برای اطمینان باز کنید.
@@ -199,9 +199,11 @@ fontFamily: {
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 .venv/bin/python tools/fetch_upstream.py   # دستخط v1.220
-.venv/bin/python tools/build.py
+.venv/bin/python tools/build.py            # sources/*.ufo را می‌نویسد و بعد کامپایل می‌کند
 .venv/bin/python tools/check.py
 ```
+
+`sources/build.sh` همان UFOها را بدون دانلود دست‌خط دوباره می‌سازد. `sources/config.yaml` تنظیم بیلدر Google Fonts است.
 
 ## مجوز استفاده
 

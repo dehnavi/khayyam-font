@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tcaron" format="2">
+  <advance width="1181"/>
+  <unicode hex="0164"/>
+  <anchor x="569" y="1488" name="Anchor-0"/>
+  <anchor x="571" y="0" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="726" y="1354" type="line"/>
+      <point x="448" y="1354" type="line"/>
+      <point x="448" y="0" type="line"/>
+      <point x="726" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1142" y="1354" type="line"/>
+      <point x="38" y="1354" type="line"/>
+      <point x="38" y="1136" type="line"/>
+      <point x="1142" y="1136" type="line"/>
+    </contour>
+    <contour>
+      <point x="447" y="1717" type="line"/>
+      <point x="218" y="1717" type="line"/>
+      <point x="218" y="1708" type="line"/>
+      <point x="499" y="1447" type="line"/>
+      <point x="670" y="1447" type="line"/>
+      <point x="951" y="1707" type="line"/>
+      <point x="951" y="1717" type="line"/>
+      <point x="723" y="1717" type="line"/>
+      <point x="584" y="1582" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>e28fa54478beb08e3a1b0ecd93f0186b0b961a56659bed532ccb11ac5a9623a8370c0f63d40c68624fe7d0b99aec85ba54b02701e6e33230e86d07dbb46cce4d</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

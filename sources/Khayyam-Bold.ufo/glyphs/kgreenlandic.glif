@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kgreenlandic" format="2">
+  <advance width="1125"/>
+  <unicode hex="0138"/>
+  <anchor x="549" y="1200" name="Anchor-0"/>
+  <anchor x="549" y="9" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="388" y="1006" type="line"/>
+      <point x="121" y="1006" type="line"/>
+      <point x="121" y="0" type="line"/>
+      <point x="388" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1074" y="1006" type="line"/>
+      <point x="733" y="1006" type="line"/>
+      <point x="473" y="623" type="line"/>
+      <point x="309" y="623" type="line"/>
+      <point x="342" y="377" type="line"/>
+      <point x="612" y="377" type="line"/>
+    </contour>
+    <contour>
+      <point x="746" y="0" type="line"/>
+      <point x="1089" y="0" type="line"/>
+      <point x="703" y="554" type="line"/>
+      <point x="469" y="425" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w1125l388+1006l121+1006l121+0l388+0|l1074+1006l733+1006l473+623l309+623l342+377l612+377|l746+0l1089+0l703+554l469+425|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

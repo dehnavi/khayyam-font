@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni06F4" format="2">
+  <advance width="1457"/>
+  <unicode hex="06F4"/>
+  <outline>
+    <contour>
+      <point x="970" y="1128" type="qcurve"/>
+      <point x="902" y="1128"/>
+      <point x="805" y="1061"/>
+      <point x="753" y="956"/>
+      <point x="753" y="896" type="qcurve"/>
+      <point x="753" y="868"/>
+      <point x="820" y="830"/>
+      <point x="929" y="810"/>
+      <point x="992" y="810" type="qcurve"/>
+      <point x="1063" y="810"/>
+      <point x="1134" y="822" type="qcurve"/>
+      <point x="1189" y="832"/>
+      <point x="1235" y="850" type="qcurve"/>
+      <point x="1261" y="860"/>
+      <point x="1265" y="833" type="qcurve"/>
+      <point x="1288" y="674" type="line"/>
+      <point x="1292" y="646"/>
+      <point x="1265" y="636" type="qcurve"/>
+      <point x="1198" y="613"/>
+      <point x="1132" y="603" type="qcurve"/>
+      <point x="1053" y="591"/>
+      <point x="985" y="591" type="qcurve"/>
+      <point x="866" y="591"/>
+      <point x="632" y="658"/>
+      <point x="555" y="719" type="qcurve"/>
+      <point x="565" y="647"/>
+      <point x="576" y="508"/>
+      <point x="582" y="378"/>
+      <point x="584" y="260"/>
+      <point x="584" y="209" type="qcurve"/>
+      <point x="584" y="29" type="line"/>
+      <point x="584" y="0"/>
+      <point x="555" y="0" type="qcurve"/>
+      <point x="381" y="0" type="line"/>
+      <point x="352" y="0"/>
+      <point x="352" y="29" type="qcurve"/>
+      <point x="352" y="212" type="line"/>
+      <point x="352" y="557"/>
+      <point x="312" y="816" type="qcurve"/>
+      <point x="273" y="1059"/>
+      <point x="177" y="1255" type="qcurve"/>
+      <point x="164" y="1281"/>
+      <point x="191" y="1290" type="qcurve"/>
+      <point x="354" y="1345" type="line"/>
+      <point x="381" y="1354"/>
+      <point x="391" y="1327" type="qcurve"/>
+      <point x="472" y="1116" type="line"/>
+      <point x="497" y="1053"/>
+      <point x="527" y="986"/>
+      <point x="550" y="955"/>
+      <point x="564" y="945" type="qcurve"/>
+      <point x="567" y="1048"/>
+      <point x="663" y="1230"/>
+      <point x="838" y="1343"/>
+      <point x="959" y="1343" type="qcurve"/>
+      <point x="1065" y="1343"/>
+      <point x="1131" y="1313" type="qcurve"/>
+      <point x="1182" y="1290"/>
+      <point x="1222" y="1265" type="qcurve"/>
+      <point x="1246" y="1250"/>
+      <point x="1235" y="1223" type="qcurve"/>
+      <point x="1182" y="1091" type="line"/>
+      <point x="1171" y="1066"/>
+      <point x="1146" y="1079" type="qcurve"/>
+      <point x="1113" y="1096"/>
+      <point x="1080" y="1110" type="qcurve"/>
+      <point x="1033" y="1128"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>24ee5a3a979a90f65695cbeff5ade7c5b5eb31a4b41f40a1881bbcbd6cc0a1879ff22ddfc91b22c0c53db1d4edab17e8d500bb19388e2319fa0269d980454a56</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

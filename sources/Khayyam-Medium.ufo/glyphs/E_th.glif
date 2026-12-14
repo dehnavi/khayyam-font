@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eth" format="2">
+  <advance width="1271"/>
+  <unicode hex="00D0"/>
+  <anchor x="566" y="1499" name="Anchor-0"/>
+  <anchor x="570" y="9" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="558" y="0" type="line"/>
+      <point x="744" y="0"/>
+      <point x="1022" y="159"/>
+      <point x="1176" y="446"/>
+      <point x="1176" y="640" type="qcurve"/>
+      <point x="1176" y="713" type="line"/>
+      <point x="1176" y="907"/>
+      <point x="1022" y="1195"/>
+      <point x="748" y="1354"/>
+      <point x="567" y="1354" type="qcurve"/>
+      <point x="264" y="1354" type="line"/>
+      <point x="264" y="1168" type="line"/>
+      <point x="567" y="1168" type="line"/>
+      <point x="687" y="1168"/>
+      <point x="854" y="1064"/>
+      <point x="941" y="860"/>
+      <point x="941" y="715" type="qcurve"/>
+      <point x="941" y="640" type="line"/>
+      <point x="941" y="499"/>
+      <point x="854" y="294"/>
+      <point x="685" y="185"/>
+      <point x="558" y="185" type="qcurve"/>
+      <point x="271" y="185" type="line"/>
+      <point x="270" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="399" y="1354" type="line"/>
+      <point x="165" y="1354" type="line"/>
+      <point x="165" y="0" type="line"/>
+      <point x="399" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="646" y="763" type="line"/>
+      <point x="21" y="763" type="line"/>
+      <point x="21" y="608" type="line"/>
+      <point x="646" y="608" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>c4012424e28fbc789ef8bff013a5824e319b4aca130444d3596c2f64e87b47912bbef59de343bead2e5584d568b3796f829782ce1ed5e07b2d6d871e3fb4bcb8</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

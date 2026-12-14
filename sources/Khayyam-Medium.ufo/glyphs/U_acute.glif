@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Uacute" format="2">
+  <advance width="1246"/>
+  <unicode hex="00DA"/>
+  <anchor x="620" y="1489" name="Anchor-0"/>
+  <anchor x="619" y="0" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="897" y="1354" type="line"/>
+      <point x="897" y="450" type="line"/>
+      <point x="897" y="352"/>
+      <point x="831" y="226"/>
+      <point x="708" y="166"/>
+      <point x="624" y="166" type="qcurve"/>
+      <point x="541" y="166"/>
+      <point x="418" y="226"/>
+      <point x="351" y="352"/>
+      <point x="351" y="450" type="qcurve"/>
+      <point x="351" y="1354" type="line"/>
+      <point x="119" y="1354" type="line"/>
+      <point x="119" y="450" type="line"/>
+      <point x="119" y="296"/>
+      <point x="249" y="87"/>
+      <point x="479" y="-19"/>
+      <point x="624" y="-19" type="qcurve"/>
+      <point x="767" y="-19"/>
+      <point x="996" y="87"/>
+      <point x="1130" y="296"/>
+      <point x="1130" y="450" type="qcurve"/>
+      <point x="1130" y="1354" type="line"/>
+    </contour>
+    <contour>
+      <point x="510" y="1437" type="line"/>
+      <point x="692" y="1437" type="line"/>
+      <point x="945" y="1718" type="line"/>
+      <point x="692" y="1718" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>dc9798c48a1b494b27ac338cb4cc55d5e461e33c031b5ff426213e1e61e75ea1323c4c3396a96594a866618bd2958a3ba30a2aaa071f8ed5ea4327bfcfee83db</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

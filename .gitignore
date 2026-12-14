@@ -1,4 +1,7 @@
 .venv/
+.ninja_log
+build.ninja
+**/instance_ufo/
 __pycache__/
 *.py[cod]
 .Python

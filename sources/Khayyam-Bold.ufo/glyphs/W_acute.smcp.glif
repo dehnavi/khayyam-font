@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Wacute.smcp" format="2">
+  <advance width="1426"/>
+  <anchor x="731" y="1228" name="Anchor-0"/>
+  <anchor x="731" y="9" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="374" y="125" type="line"/>
+      <point x="401" y="0" type="line"/>
+      <point x="548" y="0" type="line"/>
+      <point x="774" y="941" type="line"/>
+      <point x="731" y="1083" type="line"/>
+      <point x="594" y="1083" type="line"/>
+    </contour>
+    <contour>
+      <point x="287" y="1083" type="line"/>
+      <point x="28" y="1083" type="line"/>
+      <point x="280" y="0" type="line"/>
+      <point x="441" y="0" type="line"/>
+      <point x="469" y="130" type="line"/>
+    </contour>
+    <contour>
+      <point x="955" y="130" type="line"/>
+      <point x="984" y="0" type="line"/>
+      <point x="1144" y="0" type="line"/>
+      <point x="1395" y="1083" type="line"/>
+      <point x="1137" y="1083" type="line"/>
+    </contour>
+    <contour>
+      <point x="829" y="1083" type="line"/>
+      <point x="691" y="1083" type="line"/>
+      <point x="646" y="941" type="line"/>
+      <point x="876" y="0" type="line"/>
+      <point x="1024" y="0" type="line"/>
+      <point x="1052" y="124" type="line"/>
+    </contour>
+    <contour>
+      <point x="575" y="1170" type="line"/>
+      <point x="793" y="1170" type="line"/>
+      <point x="1049" y="1456" type="line"/>
+      <point x="758" y="1456" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>9137d9eed3b6d993454118909bb20e2317e52f4d9e9c0967f7313d94a3cd9f7dd342c3ca6cd15fe16d0d35377fae451759728ea0707c2b2fb87de02054ac63ff</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

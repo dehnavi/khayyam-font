@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni030B" format="2">
+  <unicode hex="030B"/>
+  <anchor x="0" y="1290" name="_Anchor-0"/>
+  <anchor x="0" y="1620" name="Anchor-6"/>
+  <anchor x="0" y="1290" name="_Anchor-6"/>
+  <outline>
+    <contour>
+      <point x="-65" y="1234" type="line"/>
+      <point x="115" y="1234" type="line"/>
+      <point x="364" y="1515" type="line"/>
+      <point x="147" y="1515" type="line"/>
+    </contour>
+    <contour>
+      <point x="-363" y="1234" type="line"/>
+      <point x="-193" y="1234" type="line"/>
+      <point x="17" y="1515" type="line"/>
+      <point x="-196" y="1515" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w0l-65+1234l115+1234l364+1515l147+1515|l-363+1234l-193+1234l17+1515l-196+1515|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

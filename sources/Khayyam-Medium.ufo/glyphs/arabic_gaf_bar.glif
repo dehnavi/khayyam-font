@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="arabic_gaf_bar" format="2">
+  <advance width="818"/>
+  <outline>
+    <contour>
+      <point x="-66" y="1607" type="line"/>
+      <point x="-66" y="1732" type="line"/>
+      <point x="719" y="2039" type="line"/>
+      <point x="748" y="2050"/>
+      <point x="748" y="2019" type="qcurve"/>
+      <point x="748" y="1953" type="line"/>
+      <point x="748" y="1922"/>
+      <point x="719" y="1911" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w818l-66+1607l-66+1732l719+2039o748+2050q748+2019l748+1953o748+1922q719+1911|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

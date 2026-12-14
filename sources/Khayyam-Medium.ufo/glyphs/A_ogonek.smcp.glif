@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Aogonek.smcp" format="2">
+  <advance width="1095"/>
+  <anchor x="540" y="1228" name="Anchor-0"/>
+  <anchor x="551" y="0" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="560" y="861" type="line"/>
+      <point x="595" y="1083" type="line"/>
+      <point x="443" y="1083" type="line"/>
+      <point x="8" y="0" type="line"/>
+      <point x="234" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="861" y="0" type="line"/>
+      <point x="1086" y="0" type="line"/>
+      <point x="652" y="1083" type="line"/>
+      <point x="498" y="1083" type="line"/>
+      <point x="533" y="863" type="line"/>
+    </contour>
+    <contour>
+      <point x="846" y="402" type="line"/>
+      <point x="226" y="402" type="line"/>
+      <point x="226" y="234" type="line"/>
+      <point x="846" y="234" type="line"/>
+    </contour>
+    <contour>
+      <point x="931" y="54" type="line"/>
+      <point x="850" y="17"/>
+      <point x="754" y="-70"/>
+      <point x="711" y="-164"/>
+      <point x="711" y="-212" type="qcurve"/>
+      <point x="711" y="-303"/>
+      <point x="825" y="-398"/>
+      <point x="907" y="-398" type="qcurve"/>
+      <point x="962" y="-398"/>
+      <point x="1035" y="-371"/>
+      <point x="1058" y="-357" type="qcurve"/>
+      <point x="1037" y="-228" type="line"/>
+      <point x="1024" y="-235"/>
+      <point x="982" y="-249"/>
+      <point x="954" y="-249" type="qcurve"/>
+      <point x="918" y="-249"/>
+      <point x="888" y="-214"/>
+      <point x="888" y="-185" type="qcurve"/>
+      <point x="888" y="-130"/>
+      <point x="973" y="-42"/>
+      <point x="1038" y="0" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>ef33cb4773fbd5c22ea55974d84ff67ce8553dea20f1c7b6e6934c7a2148cc3bcf5cc94402a81ab35568adae7f8f53caae8e1ae8141192469eb8de56197fa452</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

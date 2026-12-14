@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quotesingle" format="2">
+  <advance width="333"/>
+  <unicode hex="0027"/>
+  <outline>
+    <contour>
+      <point x="236" y="1428" type="line"/>
+      <point x="98" y="1428" type="line"/>
+      <point x="98" y="1310" type="line"/>
+      <point x="97" y="984" type="line"/>
+      <point x="217" y="984" type="line"/>
+      <point x="236" y="1326" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w333l236+1428l98+1428l98+1310l97+984l217+984l236+1326|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

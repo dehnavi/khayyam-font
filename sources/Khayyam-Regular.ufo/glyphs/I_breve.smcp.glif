@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ibreve.smcp" format="2">
+  <advance width="455"/>
+  <anchor x="227" y="1228" name="Anchor-0"/>
+  <anchor x="227" y="4" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="313" y="1083" type="line"/>
+      <point x="141" y="1083" type="line"/>
+      <point x="141" y="0" type="line"/>
+      <point x="313" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="365" y="1418" type="line"/>
+      <point x="365" y="1363"/>
+      <point x="302" y="1280"/>
+      <point x="228" y="1280" type="qcurve"/>
+      <point x="152" y="1280"/>
+      <point x="88" y="1363"/>
+      <point x="88" y="1418" type="qcurve"/>
+      <point x="-51" y="1418" type="line"/>
+      <point x="-51" y="1309"/>
+      <point x="99" y="1170"/>
+      <point x="228" y="1170" type="qcurve"/>
+      <point x="356" y="1170"/>
+      <point x="505" y="1309"/>
+      <point x="505" y="1418" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>84b34b2820b912ca50a631ece584fa48d7ca554d3dd0c8d942d40462f765e6e228c2170366cd799f5d6532a13d07f72987e2d1f0b7023789a5a6e0da756a2337</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

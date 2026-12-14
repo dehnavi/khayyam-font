@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asterisk" format="2">
+  <advance width="865"/>
+  <unicode hex="002A"/>
+  <outline>
+    <contour>
+      <point x="117" y="643" type="line"/>
+      <point x="263" y="545" type="line"/>
+      <point x="433" y="808" type="line"/>
+      <point x="605" y="537" type="line"/>
+      <point x="750" y="638" type="line"/>
+      <point x="554" y="887" type="line"/>
+      <point x="854" y="971" type="line"/>
+      <point x="799" y="1137" type="line"/>
+      <point x="514" y="1023" type="line"/>
+      <point x="533" y="1354" type="line"/>
+      <point x="354" y="1354" type="line"/>
+      <point x="371" y="1030" type="line"/>
+      <point x="81" y="1145" type="line"/>
+      <point x="25" y="981" type="line"/>
+      <point x="321" y="897" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>7b5c0cb5e521f740f4fc0c962684e9218d0dbdfd1cc915eb385b61c08f6067fc337d7765b98feebecf514b56069b89d2a680c8dbb94ca98421e01865a6b5bc51</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

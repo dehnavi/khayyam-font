@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Igrave.smcp" format="2">
+  <advance width="455"/>
+  <anchor x="227" y="1228" name="Anchor-0"/>
+  <anchor x="227" y="4" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="313" y="1083" type="line"/>
+      <point x="141" y="1083" type="line"/>
+      <point x="141" y="0" type="line"/>
+      <point x="313" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="145" y="1456" type="line"/>
+      <point x="-63" y="1456" type="line"/>
+      <point x="177" y="1183" type="line"/>
+      <point x="325" y="1183" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w455l313+1083l141+1083l141+0l313+0|l145+1456l-63+1456l177+1183l325+1183|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zcaron" format="2">
+  <advance width="958"/>
+  <unicode hex="017E"/>
+  <anchor x="479" y="1200" name="Anchor-0"/>
+  <anchor x="489" y="9" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="894" y="178" type="line"/>
+      <point x="145" y="178" type="line"/>
+      <point x="145" y="0" type="line"/>
+      <point x="894" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="873" y="867" type="line"/>
+      <point x="873" y="1006" type="line"/>
+      <point x="725" y="1006" type="line"/>
+      <point x="75" y="144" type="line"/>
+      <point x="75" y="0" type="line"/>
+      <point x="221" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="787" y="1006" type="line"/>
+      <point x="87" y="1006" type="line"/>
+      <point x="87" y="827" type="line"/>
+      <point x="787" y="827" type="line"/>
+    </contour>
+    <contour>
+      <point x="343" y="1428" type="line"/>
+      <point x="153" y="1428" type="line"/>
+      <point x="153" y="1419" type="line"/>
+      <point x="412" y="1160" type="line"/>
+      <point x="553" y="1160" type="line"/>
+      <point x="813" y="1418" type="line"/>
+      <point x="813" y="1428" type="line"/>
+      <point x="621" y="1428" type="line"/>
+      <point x="482" y="1282" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>7da51cbdbde19f10131bdb204b52ea2fbcc3b2f3c7869e663e29e14c41e3bfcc438d73668c4b73a7b17a2b30ec778080cac5edbf7e2010f9dea7a4501d6f4f08</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

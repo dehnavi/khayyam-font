@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Acircumflex" format="2">
+  <advance width="1262"/>
+  <unicode hex="00C2"/>
+  <anchor x="625" y="1489" name="Anchor-0"/>
+  <anchor x="638" y="0" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="665" y="1174" type="line"/>
+      <point x="681" y="1354" type="line"/>
+      <point x="525" y="1354" type="line"/>
+      <point x="16" y="0" type="line"/>
+      <point x="260" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1003" y="0" type="line"/>
+      <point x="1249" y="0" type="line"/>
+      <point x="737" y="1354" type="line"/>
+      <point x="580" y="1354" type="line"/>
+      <point x="597" y="1174" type="line"/>
+    </contour>
+    <contour>
+      <point x="984" y="502" type="line"/>
+      <point x="247" y="502" type="line"/>
+      <point x="247" y="317" type="line"/>
+      <point x="984" y="317" type="line"/>
+    </contour>
+    <contour>
+      <point x="700" y="1718" type="line"/>
+      <point x="569" y="1718" type="line"/>
+      <point x="314" y="1463" type="line"/>
+      <point x="314" y="1451" type="line"/>
+      <point x="492" y="1451" type="line"/>
+      <point x="634" y="1597" type="line"/>
+      <point x="777" y="1451" type="line"/>
+      <point x="958" y="1451" type="line"/>
+      <point x="958" y="1461" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>a72559ea782da6a6fbfebcd56c4ca5bd878fa6d4d266333a2789ef215c6789d7f6ee33df6fdb793636125f4586d9f9403d8d35420bfdb1016676318db623e870</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

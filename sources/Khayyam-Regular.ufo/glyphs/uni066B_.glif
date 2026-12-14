@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni066B" format="2">
+  <advance width="900"/>
+  <unicode hex="066B"/>
+  <outline>
+    <contour>
+      <point x="630" y="808" type="line"/>
+      <point x="640" y="830"/>
+      <point x="662" y="818" type="qcurve"/>
+      <point x="750" y="771" type="line"/>
+      <point x="772" y="759"/>
+      <point x="762" y="737" type="qcurve"/>
+      <point x="220" y="-422" type="line"/>
+      <point x="210" y="-444"/>
+      <point x="187" y="-434" type="qcurve"/>
+      <point x="98" y="-394" type="line"/>
+      <point x="75" y="-384"/>
+      <point x="85" y="-362" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w900l630+808o640+830q662+818l750+771o772+759q762+737l220-422o210-444q187-434l98-394o75-384q85-362|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

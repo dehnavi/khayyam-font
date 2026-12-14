@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zacute" format="2">
+  <advance width="1155"/>
+  <unicode hex="0179"/>
+  <anchor x="573" y="1489" name="Anchor-0"/>
+  <anchor x="570" y="9" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="1101" y="217" type="line"/>
+      <point x="141" y="217" type="line"/>
+      <point x="141" y="0" type="line"/>
+      <point x="1101" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1086" y="1199" type="line"/>
+      <point x="1086" y="1354" type="line"/>
+      <point x="897" y="1354" type="line"/>
+      <point x="68" y="160" type="line"/>
+      <point x="68" y="0" type="line"/>
+      <point x="264" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="990" y="1354" type="line"/>
+      <point x="69" y="1354" type="line"/>
+      <point x="69" y="1136" type="line"/>
+      <point x="990" y="1136" type="line"/>
+    </contour>
+    <contour>
+      <point x="458" y="1431" type="line"/>
+      <point x="676" y="1431" type="line"/>
+      <point x="932" y="1717" type="line"/>
+      <point x="640" y="1717" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>ea3955cbecb4a0c68ee0dc7582bbb9115841241a8de2291fd5d0f0325682722f2a10503a9bee1a219b76b28d5724a0a906c8e6e52c5abe86999975e368d7984e</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

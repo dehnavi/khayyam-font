@@ -10,7 +10,7 @@
 
 **خط عربي (فارسي) ولاتيني لواجهات الاستخدام والنصوص القصيرة على الويب، بزوايا معيّنة مستوحاة من ضريح عمر الخيّام.**
 
-[![Version](https://img.shields.io/badge/version-0.312-blue)](FONTLOG.txt)
+[![Version](https://img.shields.io/badge/version-0.313-blue)](FONTLOG.txt)
 [![License: OFL 1.1](https://img.shields.io/badge/license-SIL%20OFL%201.1-green)](OFL.txt)
 [![Formats](https://img.shields.io/badge/formats-TTF%20%7C%20WOFF2-lightgrey)](#محتويات-الحزمة)
 
@@ -159,9 +159,11 @@ h1, h2 { font-weight: 700; }
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 .venv/bin/python tools/fetch_upstream.py
-.venv/bin/python tools/build.py
+.venv/bin/python tools/build.py            # يكتب sources/*.ufo ثم يبني
 .venv/bin/python tools/check.py
 ```
+
+`sources/build.sh` يعيد البناء من ملفات UFO دون تنزيل Dastkhat. `sources/config.yaml` هو إعداد بانٍ Google Fonts.
 
 ## الترخيص
 

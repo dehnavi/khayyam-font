@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFE76" format="2">
+  <advance width="616"/>
+  <unicode hex="FE76"/>
+  <outline>
+    <contour>
+      <point x="116" y="1134" type="line"/>
+      <point x="81" y="1122"/>
+      <point x="81" y="1159" type="qcurve"/>
+      <point x="81" y="1182" type="line"/>
+      <point x="81" y="1219"/>
+      <point x="116" y="1230" type="qcurve"/>
+      <point x="503" y="1356" type="line"/>
+      <point x="538" y="1367"/>
+      <point x="538" y="1330" type="qcurve"/>
+      <point x="538" y="1315" type="line"/>
+      <point x="538" y="1278"/>
+      <point x="503" y="1266" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w616l116+1134o81+1122q81+1159l81+1182o81+1219q116+1230l503+1356o538+1367q538+1330l538+1315o538+1278q503+1266|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

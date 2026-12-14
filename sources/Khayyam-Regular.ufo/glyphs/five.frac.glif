@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="five.frac" format="2">
+  <advance width="698"/>
+  <outline>
+    <contour>
+      <point x="221" y="949" type="line"/>
+      <point x="242" y="963"/>
+      <point x="294" y="990"/>
+      <point x="345" y="990" type="qcurve"/>
+      <point x="413" y="990"/>
+      <point x="485" y="917"/>
+      <point x="485" y="859" type="qcurve"/>
+      <point x="485" y="803"/>
+      <point x="427" y="726"/>
+      <point x="359" y="726" type="qcurve"/>
+      <point x="305" y="726"/>
+      <point x="234" y="771"/>
+      <point x="230" y="818" type="qcurve"/>
+      <point x="86" y="818" type="line"/>
+      <point x="89" y="751"/>
+      <point x="167" y="657"/>
+      <point x="290" y="607"/>
+      <point x="359" y="607" type="qcurve"/>
+      <point x="452" y="607"/>
+      <point x="573" y="677"/>
+      <point x="632" y="791"/>
+      <point x="632" y="857" type="qcurve"/>
+      <point x="632" y="971"/>
+      <point x="498" y="1098"/>
+      <point x="380" y="1098" type="qcurve"/>
+      <point x="338" y="1098"/>
+      <point x="303" y="1088" type="qcurve"/>
+      <point x="286" y="1083"/>
+      <point x="274" y="1079" type="qcurve"/>
+      <point x="250" y="1071"/>
+      <point x="253" y="1095" type="qcurve"/>
+      <point x="268" y="1201" type="line"/>
+      <point x="272" y="1229"/>
+      <point x="300" y="1229" type="qcurve"/>
+      <point x="596" y="1229" type="line"/>
+      <point x="596" y="1351" type="line"/>
+      <point x="151" y="1351" type="line"/>
+      <point x="105" y="978" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>13709c7d082c298a44eb168a9e2d1de8bdaa8db0f85164d2c6c6c185f287c60b304cdf9736d46c69bff065846312d1b0cb6ed2d5bdf73ff57a211760a42e1c7e</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

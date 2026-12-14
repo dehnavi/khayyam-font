@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFE7A" format="2">
+  <advance width="616"/>
+  <unicode hex="FE7A"/>
+  <outline>
+    <contour>
+      <point x="112" y="-396" type="line"/>
+      <point x="83" y="-407"/>
+      <point x="83" y="-376" type="qcurve"/>
+      <point x="83" y="-334" type="line"/>
+      <point x="83" y="-303"/>
+      <point x="112" y="-292" type="qcurve"/>
+      <point x="504" y="-137" type="line"/>
+      <point x="533" y="-126"/>
+      <point x="533" y="-157" type="qcurve"/>
+      <point x="533" y="-199" type="line"/>
+      <point x="533" y="-230"/>
+      <point x="504" y="-241" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w616l112-396o83-407q83-376l83-334o83-303q112-292l504-137o533-126q533-157l533-199o533-230q504-241|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

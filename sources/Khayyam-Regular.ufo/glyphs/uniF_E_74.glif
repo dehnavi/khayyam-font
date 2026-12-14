@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFE74" format="2">
+  <advance width="616"/>
+  <unicode hex="FE74"/>
+  <outline>
+    <contour>
+      <point x="109" y="-600" type="line"/>
+      <point x="86" y="-609"/>
+      <point x="86" y="-584" type="qcurve"/>
+      <point x="86" y="-539" type="line"/>
+      <point x="86" y="-514"/>
+      <point x="109" y="-505" type="qcurve"/>
+      <point x="506" y="-349" type="line"/>
+      <point x="529" y="-340"/>
+      <point x="529" y="-365" type="qcurve"/>
+      <point x="529" y="-410" type="line"/>
+      <point x="529" y="-435"/>
+      <point x="506" y="-444" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="109" y="-395" type="line"/>
+      <point x="86" y="-404"/>
+      <point x="86" y="-379" type="qcurve"/>
+      <point x="86" y="-334" type="line"/>
+      <point x="86" y="-309"/>
+      <point x="109" y="-300" type="qcurve"/>
+      <point x="506" y="-144" type="line"/>
+      <point x="529" y="-135"/>
+      <point x="529" y="-160" type="qcurve"/>
+      <point x="529" y="-205" type="line"/>
+      <point x="529" y="-230"/>
+      <point x="506" y="-239" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>be0ed61660bc4755a8c6ceda477186ba87a20c43a4641fb6f7ea9808750b41d0bbf339b1d5c633a09e35abbfa1d86bc0ff8613e0b53f4f40467572d324b8722c</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

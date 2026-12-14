@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lcaron.smcp" format="2">
+  <advance width="885"/>
+  <anchor x="217" y="1228" name="Anchor-0"/>
+  <anchor x="490" y="7" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="850" y="178" type="line"/>
+      <point x="263" y="178" type="line"/>
+      <point x="263" y="0" type="line"/>
+      <point x="850" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="334" y="1083" type="line"/>
+      <point x="109" y="1083" type="line"/>
+      <point x="109" y="0" type="line"/>
+      <point x="334" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="690" y="1086" type="line"/>
+      <point x="510" y="1086" type="line"/>
+      <point x="510" y="1009" type="line"/>
+      <point x="510" y="937"/>
+      <point x="473" y="825"/>
+      <point x="440" y="773" type="qcurve"/>
+      <point x="556" y="703" type="line"/>
+      <point x="618" y="761"/>
+      <point x="690" y="935"/>
+      <point x="690" y="1016" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>407dbbd1e1cbb22961e03bbdff4194a89873936aa3aa3b469a0ae94e5998a2a27355b29d6442f3635f6d0b84b053405a8435b38af317e88925de7e59925959da</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

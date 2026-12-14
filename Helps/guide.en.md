@@ -1,6 +1,6 @@
 # Install & use — Khayyam
 
-Version 0.312 · [Back to README](../README.en.md)
+Version 0.313 · [Back to README](../README.en.md)
 
 ## Desktop
 

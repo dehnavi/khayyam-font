@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Udieresis.smcp" format="2">
+  <advance width="1079"/>
+  <anchor x="536" y="1228" name="Anchor-0"/>
+  <anchor x="534" y="0" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="757" y="1083" type="line"/>
+      <point x="757" y="369" type="line"/>
+      <point x="757" y="261"/>
+      <point x="642" y="163"/>
+      <point x="540" y="163" type="qcurve"/>
+      <point x="473" y="163"/>
+      <point x="374" y="206"/>
+      <point x="321" y="297"/>
+      <point x="321" y="369" type="qcurve"/>
+      <point x="321" y="1083" type="line"/>
+      <point x="98" y="1083" type="line"/>
+      <point x="98" y="369" type="line"/>
+      <point x="98" y="244"/>
+      <point x="211" y="73"/>
+      <point x="411" y="-15"/>
+      <point x="540" y="-15" type="qcurve"/>
+      <point x="668" y="-15"/>
+      <point x="867" y="73"/>
+      <point x="982" y="244"/>
+      <point x="982" y="369" type="qcurve"/>
+      <point x="982" y="1083" type="line"/>
+    </contour>
+    <contour>
+      <point x="207" y="1301" type="qcurve"/>
+      <point x="207" y="1256"/>
+      <point x="271" y="1194"/>
+      <point x="323" y="1194" type="qcurve"/>
+      <point x="376" y="1194"/>
+      <point x="439" y="1256"/>
+      <point x="439" y="1301" type="qcurve"/>
+      <point x="439" y="1346"/>
+      <point x="376" y="1409"/>
+      <point x="323" y="1409" type="qcurve"/>
+      <point x="271" y="1409"/>
+      <point x="207" y="1346"/>
+    </contour>
+    <contour>
+      <point x="638" y="1300" type="qcurve"/>
+      <point x="638" y="1255"/>
+      <point x="701" y="1193"/>
+      <point x="753" y="1193" type="qcurve"/>
+      <point x="806" y="1193"/>
+      <point x="870" y="1255"/>
+      <point x="870" y="1300" type="qcurve"/>
+      <point x="870" y="1345"/>
+      <point x="806" y="1408"/>
+      <point x="753" y="1408" type="qcurve"/>
+      <point x="701" y="1408"/>
+      <point x="638" y="1345"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>d6fe206320f37402ad434adb7917e0747a88addfaad41fd1335998270b35732e5c60ff9c62c150c662e20816b8ea704da246357d053af9484973b9711a9c444f</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

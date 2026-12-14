@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Abreve" format="2">
+  <advance width="1262"/>
+  <unicode hex="0102"/>
+  <anchor x="625" y="1489" name="Anchor-0"/>
+  <anchor x="638" y="0" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="665" y="1174" type="line"/>
+      <point x="681" y="1354" type="line"/>
+      <point x="525" y="1354" type="line"/>
+      <point x="16" y="0" type="line"/>
+      <point x="260" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1003" y="0" type="line"/>
+      <point x="1249" y="0" type="line"/>
+      <point x="737" y="1354" type="line"/>
+      <point x="580" y="1354" type="line"/>
+      <point x="597" y="1174" type="line"/>
+    </contour>
+    <contour>
+      <point x="984" y="502" type="line"/>
+      <point x="247" y="502" type="line"/>
+      <point x="247" y="317" type="line"/>
+      <point x="984" y="317" type="line"/>
+    </contour>
+    <contour>
+      <point x="770" y="1694" type="line"/>
+      <point x="770" y="1643"/>
+      <point x="708" y="1563"/>
+      <point x="635" y="1563" type="qcurve"/>
+      <point x="561" y="1563"/>
+      <point x="498" y="1643"/>
+      <point x="498" y="1694" type="qcurve"/>
+      <point x="332" y="1694" type="line"/>
+      <point x="332" y="1578"/>
+      <point x="495" y="1432"/>
+      <point x="635" y="1432" type="qcurve"/>
+      <point x="774" y="1432"/>
+      <point x="937" y="1578"/>
+      <point x="937" y="1694" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>104668a535b3b50e6eff3975b7f8e65eb63d081384d3e6873785f2524338ce57eaded3913791989e4307955ba5fe25946e6fdcee5fbf125f0d1a82eaad404605</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Itilde.smcp" format="2">
+  <advance width="455"/>
+  <anchor x="227" y="1228" name="Anchor-0"/>
+  <anchor x="227" y="4" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="313" y="1083" type="line"/>
+      <point x="141" y="1083" type="line"/>
+      <point x="141" y="0" type="line"/>
+      <point x="313" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="441" y="1438" type="line"/>
+      <point x="441" y="1394"/>
+      <point x="387" y="1334"/>
+      <point x="348" y="1334" type="qcurve"/>
+      <point x="311" y="1334"/>
+      <point x="253" y="1361"/>
+      <point x="199" y="1395"/>
+      <point x="139" y="1422"/>
+      <point x="99" y="1422" type="qcurve"/>
+      <point x="43" y="1422"/>
+      <point x="-48" y="1363"/>
+      <point x="-101" y="1260"/>
+      <point x="-101" y="1192" type="qcurve"/>
+      <point x="15" y="1187" type="line"/>
+      <point x="15" y="1230"/>
+      <point x="68" y="1290"/>
+      <point x="107" y="1290" type="qcurve"/>
+      <point x="146" y="1290"/>
+      <point x="199" y="1263"/>
+      <point x="247" y="1229"/>
+      <point x="309" y="1202"/>
+      <point x="356" y="1202" type="qcurve"/>
+      <point x="413" y="1202"/>
+      <point x="503" y="1257"/>
+      <point x="557" y="1360"/>
+      <point x="557" y="1428" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>59bd1941589a1a1fcf8bbfdc499d4dfef79903c9daa957cf4953de1ac0349c14ff86e02fb515248985c85c8a09be7f63e1b5f1a09616ebcb46eb6d95c3eef203</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Q" format="2">
+  <advance width="1313"/>
+  <unicode hex="0051"/>
+  <anchor x="651" y="1488" name="Anchor-0"/>
+  <anchor x="649" y="-9" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="856" y="201" type="line"/>
+      <point x="686" y="48" type="line"/>
+      <point x="1047" y="-241" type="line"/>
+      <point x="1223" y="-89" type="line"/>
+    </contour>
+    <contour>
+      <point x="1232" y="709" type="line"/>
+      <point x="1232" y="915"/>
+      <point x="1085" y="1213"/>
+      <point x="825" y="1373"/>
+      <point x="654" y="1373" type="qcurve"/>
+      <point x="485" y="1373"/>
+      <point x="225" y="1213"/>
+      <point x="78" y="915"/>
+      <point x="78" y="709" type="qcurve"/>
+      <point x="78" y="644" type="line"/>
+      <point x="78" y="439"/>
+      <point x="226" y="142"/>
+      <point x="487" y="-19"/>
+      <point x="656" y="-19" type="qcurve"/>
+      <point x="827" y="-19"/>
+      <point x="1086" y="142"/>
+      <point x="1232" y="439"/>
+      <point x="1232" y="644" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="950" y="644" type="line"/>
+      <point x="950" y="502"/>
+      <point x="881" y="305"/>
+      <point x="751" y="203"/>
+      <point x="656" y="203" type="qcurve"/>
+      <point x="562" y="203"/>
+      <point x="430" y="305"/>
+      <point x="361" y="502"/>
+      <point x="361" y="644" type="qcurve"/>
+      <point x="361" y="711" type="line"/>
+      <point x="361" y="854"/>
+      <point x="429" y="1049"/>
+      <point x="560" y="1150"/>
+      <point x="654" y="1150" type="qcurve"/>
+      <point x="749" y="1150"/>
+      <point x="880" y="1049"/>
+      <point x="950" y="854"/>
+      <point x="950" y="711" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>5b020a71c9355a9a7ca8668883ae7be173050fba50ae419c88de10f378a5cd89c876d7c893cad14b8fe81288c05080d7b9e7f5a93993543a1fd418c7846a599a</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

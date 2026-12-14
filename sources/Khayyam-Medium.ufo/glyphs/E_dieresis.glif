@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Edieresis" format="2">
+  <advance width="1077"/>
+  <unicode hex="00CB"/>
+  <anchor x="576" y="1499" name="Anchor-0"/>
+  <anchor x="576" y="9" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="1024" y="185" type="line"/>
+      <point x="305" y="185" type="line"/>
+      <point x="305" y="0" type="line"/>
+      <point x="1024" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="371" y="1354" type="line"/>
+      <point x="137" y="1354" type="line"/>
+      <point x="137" y="0" type="line"/>
+      <point x="371" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="930" y="789" type="line"/>
+      <point x="305" y="789" type="line"/>
+      <point x="305" y="607" type="line"/>
+      <point x="930" y="607" type="line"/>
+    </contour>
+    <contour>
+      <point x="1019" y="1354" type="line"/>
+      <point x="305" y="1354" type="line"/>
+      <point x="305" y="1168" type="line"/>
+      <point x="1019" y="1168" type="line"/>
+    </contour>
+    <contour>
+      <point x="254" y="1568" type="qcurve"/>
+      <point x="254" y="1524"/>
+      <point x="317" y="1462"/>
+      <point x="370" y="1462" type="qcurve"/>
+      <point x="422" y="1462"/>
+      <point x="486" y="1524"/>
+      <point x="486" y="1568" type="qcurve"/>
+      <point x="486" y="1614"/>
+      <point x="422" y="1677"/>
+      <point x="370" y="1677" type="qcurve"/>
+      <point x="317" y="1677"/>
+      <point x="254" y="1614"/>
+    </contour>
+    <contour>
+      <point x="685" y="1567" type="qcurve"/>
+      <point x="685" y="1523"/>
+      <point x="747" y="1461"/>
+      <point x="800" y="1461" type="qcurve"/>
+      <point x="853" y="1461"/>
+      <point x="917" y="1523"/>
+      <point x="917" y="1567" type="qcurve"/>
+      <point x="917" y="1613"/>
+      <point x="853" y="1675"/>
+      <point x="800" y="1675" type="qcurve"/>
+      <point x="747" y="1675"/>
+      <point x="685" y="1613"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>f936ed60d17de547f560d0847f71a62cdbe1ab5e7e9fb3df78171ff44e36d74020c27fa868b858bec0a182f4ece16c40076069592e8487babb15cc71a9e938cc</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

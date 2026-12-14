@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Iogonek" format="2">
+  <advance width="557"/>
+  <unicode hex="012E"/>
+  <anchor x="259" y="1499" name="Anchor-0"/>
+  <anchor x="259" y="8" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="418" y="1354" type="line"/>
+      <point x="140" y="1354" type="line"/>
+      <point x="140" y="0" type="line"/>
+      <point x="418" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="226" y="58" type="line"/>
+      <point x="149" y="22"/>
+      <point x="60" y="-61"/>
+      <point x="22" y="-151"/>
+      <point x="22" y="-198" type="qcurve"/>
+      <point x="22" y="-292"/>
+      <point x="145" y="-390"/>
+      <point x="233" y="-390" type="qcurve"/>
+      <point x="290" y="-390"/>
+      <point x="363" y="-363"/>
+      <point x="387" y="-349" type="qcurve"/>
+      <point x="357" y="-207" type="line"/>
+      <point x="345" y="-213"/>
+      <point x="310" y="-226"/>
+      <point x="284" y="-226" type="qcurve"/>
+      <point x="250" y="-226"/>
+      <point x="222" y="-192"/>
+      <point x="222" y="-165" type="qcurve"/>
+      <point x="222" y="-114"/>
+      <point x="297" y="-37"/>
+      <point x="366" y="3" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>08452e8f2f4894086e7caf11aeeffa57d2cb80d0c463318dd2bd101f5181965f779e0cb15010c74f6d19e700f709612d29115820fc562f65e9d34b6acfc93896</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

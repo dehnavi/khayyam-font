@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ycircumflex.smcp" format="2">
+  <advance width="1026"/>
+  <anchor x="496" y="1228" name="Anchor-0"/>
+  <anchor x="496" y="9" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="456" y="499" type="line"/>
+      <point x="485" y="353" type="line"/>
+      <point x="630" y="353" type="line"/>
+      <point x="1027" y="1083" type="line"/>
+      <point x="736" y="1083" type="line"/>
+    </contour>
+    <contour>
+      <point x="289" y="1083" type="line"/>
+      <point x="-1" y="1083" type="line"/>
+      <point x="396" y="353" type="line"/>
+      <point x="540" y="353" type="line"/>
+      <point x="572" y="493" type="line"/>
+    </contour>
+    <contour>
+      <point x="644" y="510" type="line"/>
+      <point x="375" y="510" type="line"/>
+      <point x="375" y="0" type="line"/>
+      <point x="644" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="580" y="1456" type="line"/>
+      <point x="425" y="1456" type="line"/>
+      <point x="148" y="1200" type="line"/>
+      <point x="148" y="1186" type="line"/>
+      <point x="358" y="1186" type="line"/>
+      <point x="502" y="1322" type="line"/>
+      <point x="648" y="1186" type="line"/>
+      <point x="861" y="1186" type="line"/>
+      <point x="861" y="1197" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>4c6795d50dbba5bbc171eb78df3692da212c4c4d77714489ab9a270a79055e55ce053ffebc037443b6cece0b37e3059983b4c65be411e751f84d0f10eda6aeab</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

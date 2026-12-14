@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Uhungarumlaut" format="2">
+  <advance width="1256"/>
+  <unicode hex="0170"/>
+  <anchor x="620" y="1489" name="Anchor-0"/>
+  <anchor x="619" y="0" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="868" y="1354" type="line"/>
+      <point x="868" y="460" type="line"/>
+      <point x="868" y="369"/>
+      <point x="811" y="253"/>
+      <point x="704" y="198"/>
+      <point x="628" y="198" type="qcurve"/>
+      <point x="554" y="198"/>
+      <point x="446" y="253"/>
+      <point x="388" y="369"/>
+      <point x="388" y="460" type="qcurve"/>
+      <point x="388" y="1354" type="line"/>
+      <point x="109" y="1354" type="line"/>
+      <point x="109" y="460" type="line"/>
+      <point x="109" y="304"/>
+      <point x="241" y="90"/>
+      <point x="477" y="-19"/>
+      <point x="628" y="-19" type="qcurve"/>
+      <point x="780" y="-19"/>
+      <point x="1014" y="90"/>
+      <point x="1147" y="304"/>
+      <point x="1147" y="460" type="qcurve"/>
+      <point x="1147" y="1354" type="line"/>
+    </contour>
+    <contour>
+      <point x="670" y="1436" type="line"/>
+      <point x="870" y="1436" type="line"/>
+      <point x="1119" y="1716" type="line"/>
+      <point x="881" y="1716" type="line"/>
+    </contour>
+    <contour>
+      <point x="342" y="1436" type="line"/>
+      <point x="537" y="1436" type="line"/>
+      <point x="753" y="1716" type="line"/>
+      <point x="517" y="1716" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>1822da9898a1a3b9bd61098fff119c775de3da80ca662443b8d9e8093c3b3094402ae99bf63b09a2d25af3f253e31b3ac4824fef83786c585a9336e231470713</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

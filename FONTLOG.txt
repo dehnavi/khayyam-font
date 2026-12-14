@@ -19,6 +19,10 @@ the upstream chain derive from Roboto (Apache 2.0).
 ChangeLog
 ---------
 
+2026-12-14 (Khayyam Project Authors) Khayyam v0.313
+- Tabular digits (Latin, Persian and Arabic-Indic) sit 12 units closer on each side.
+- UFO masters in sources/ are what fontmake compiles. sources/config.yaml is the Google Fonts builder config.
+
 2026-12-13 (Khayyam Project Authors) Khayyam v0.312
 - Ship desktop TTF and OTF plus web WOFF and WOFF2 for every weight.
 - CSS @font-face lists WOFF2 first with WOFF fallback.

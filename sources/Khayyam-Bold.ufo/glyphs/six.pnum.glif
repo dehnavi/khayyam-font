@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="six.pnum" format="2">
+  <advance width="1112"/>
+  <outline>
+    <contour>
+      <point x="803" y="1368" type="line"/>
+      <point x="643" y="1368"/>
+      <point x="387" y="1259"/>
+      <point x="207" y="1059"/>
+      <point x="112" y="786"/>
+      <point x="112" y="622" type="qcurve"/>
+      <point x="112" y="518" type="line"/>
+      <point x="112" y="401"/>
+      <point x="180" y="204"/>
+      <point x="306" y="60"/>
+      <point x="482" y="-19"/>
+      <point x="590" y="-19" type="qcurve"/>
+      <point x="728" y="-19"/>
+      <point x="933" y="104"/>
+      <point x="1046" y="315"/>
+      <point x="1046" y="446" type="qcurve"/>
+      <point x="1046" y="571"/>
+      <point x="959" y="780"/>
+      <point x="788" y="905"/>
+      <point x="660" y="905" type="qcurve"/>
+      <point x="547" y="905"/>
+      <point x="379" y="806"/>
+      <point x="286" y="644"/>
+      <point x="282" y="549" type="qcurve"/>
+      <point x="363" y="497" type="line"/>
+      <point x="365" y="546"/>
+      <point x="418" y="638"/>
+      <point x="514" y="697"/>
+      <point x="641" y="697"/>
+      <point x="730" y="632"/>
+      <point x="778" y="517"/>
+      <point x="778" y="443" type="qcurve"/>
+      <point x="778" y="371"/>
+      <point x="730" y="258"/>
+      <point x="643" y="191"/>
+      <point x="584" y="191" type="qcurve"/>
+      <point x="523" y="191"/>
+      <point x="431" y="256"/>
+      <point x="379" y="388"/>
+      <point x="379" y="485" type="qcurve"/>
+      <point x="379" y="710" type="line"/>
+      <point x="379" y="811"/>
+      <point x="440" y="975"/>
+      <point x="554" y="1092"/>
+      <point x="720" y="1154"/>
+      <point x="826" y="1154" type="qcurve"/>
+      <point x="841" y="1154" type="line"/>
+      <point x="841" y="1368" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>861d572c5c5240aa17e5c5e0962c2b2b31242092ff700086e80de92b6d62a2821336f5f584b2719c79decc74dcda5b3a5bfcb30c46d07354fff9ca9d84cfa327</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

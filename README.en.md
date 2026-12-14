@@ -8,7 +8,7 @@
 
 **A Persian and Latin typeface for product panels and short web text, with lozenge corners inspired by Omar Khayyam’s tomb.**
 
-[![Version](https://img.shields.io/badge/version-0.312-blue)](FONTLOG.txt)
+[![Version](https://img.shields.io/badge/version-0.313-blue)](FONTLOG.txt)
 [![License: OFL 1.1](https://img.shields.io/badge/license-SIL%20OFL%201.1-green)](OFL.txt)
 [![Formats](https://img.shields.io/badge/formats-TTF%20%7C%20WOFF2-lightgrey)](#whats-in-the-package)
 
@@ -162,7 +162,7 @@ Obsolete EOT and SVG fonts are not shipped.
 ### Performance
 
 ```html
-<link rel="preload" href="/Webfonts/fonts/Khayyam-Regular.woff2?v=0.312" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/Webfonts/fonts/Khayyam-Regular.woff2?v=0.313" as="font" type="font/woff2" crossorigin>
 ```
 
 Keep the `?v=` query in sync with `khayyam.css`. Host the files yourself. Open `Webfonts/webfont-test.html` to verify loading.
@@ -193,9 +193,11 @@ More: `Demos/index.html`, `Demos/type-tester.html`, `Demos/glyph-map.html`.
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 .venv/bin/python tools/fetch_upstream.py   # Dastkhat v1.220
-.venv/bin/python tools/build.py
+.venv/bin/python tools/build.py            # writes sources/*.ufo, then compiles
 .venv/bin/python tools/check.py
 ```
+
+`sources/build.sh` compiles the UFO masters again without downloading Dastkhat. `sources/config.yaml` is the config the Google Fonts builder reads.
 
 ## License
 

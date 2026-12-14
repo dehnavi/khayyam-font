@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1ECA" format="2">
+  <advance width="539"/>
+  <anchor x="259" y="1499" name="Anchor-0"/>
+  <anchor x="259" y="8" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="387" y="1354" type="line"/>
+      <point x="153" y="1354" type="line"/>
+      <point x="153" y="0" type="line"/>
+      <point x="387" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="139" y="-218" type="qcurve"/>
+      <point x="139" y="-265"/>
+      <point x="207" y="-330"/>
+      <point x="267" y="-330" type="qcurve"/>
+      <point x="326" y="-330"/>
+      <point x="395" y="-265"/>
+      <point x="395" y="-218" type="qcurve"/>
+      <point x="395" y="-170"/>
+      <point x="326" y="-104"/>
+      <point x="267" y="-104" type="qcurve"/>
+      <point x="207" y="-104"/>
+      <point x="139" y="-170"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>89bf158cf2f17140d8cacffc9cec51c9ec59c25244c4479f9ab262a79430b1ad9ffdd543d5b1f33e79eb0e0ce88ca8b4a8b6c18a4a6472a76026607a7d7d3c99</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

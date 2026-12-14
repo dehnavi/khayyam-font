@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFB51" format="2">
+  <advance width="557"/>
+  <unicode hex="FB51"/>
+  <anchor x="373" y="-245" name="Anchor-2"/>
+  <anchor x="296" y="1822" name="Anchor-3"/>
+  <outline>
+    <contour>
+      <point x="238" y="1491" type="line"/>
+      <point x="328" y="1491"/>
+      <point x="433" y="1503"/>
+      <point x="477" y="1537"/>
+      <point x="477" y="1569" type="qcurve"/>
+      <point x="477" y="1605"/>
+      <point x="424" y="1654"/>
+      <point x="381" y="1654" type="qcurve"/>
+      <point x="323" y="1654"/>
+      <point x="232" y="1578"/>
+      <point x="165" y="1491" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="-23" y="1476" type="qcurve"/>
+      <point x="-4" y="1547" type="line"/>
+      <point x="9" y="1538"/>
+      <point x="54" y="1508"/>
+      <point x="73" y="1502" type="qcurve"/>
+      <point x="157" y="1625"/>
+      <point x="293" y="1742"/>
+      <point x="375" y="1742" type="qcurve"/>
+      <point x="459" y="1742"/>
+      <point x="565" y="1643"/>
+      <point x="565" y="1573" type="qcurve"/>
+      <point x="565" y="1514"/>
+      <point x="501" y="1448"/>
+      <point x="360" y="1420"/>
+      <point x="240" y="1420" type="qcurve"/>
+      <point x="214" y="1420" type="line"/>
+      <point x="121" y="1420"/>
+      <point x="0" y="1447"/>
+    </contour>
+    <contour>
+      <point x="159" y="1315" type="line"/>
+      <point x="159" y="1340"/>
+      <point x="184" y="1340" type="qcurve"/>
+      <point x="310" y="1340" type="line"/>
+      <point x="335" y="1340"/>
+      <point x="335" y="1315" type="qcurve"/>
+      <point x="335" y="463" type="line"/>
+      <point x="335" y="288"/>
+      <point x="443" y="182"/>
+      <point x="552" y="182" type="qcurve"/>
+      <point x="578" y="182" type="line"/>
+      <point x="578" y="0" type="line"/>
+      <point x="552" y="0" type="line"/>
+      <point x="354" y="0"/>
+      <point x="159" y="202"/>
+      <point x="159" y="463" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>d5e4e731603ad536889256054043de27ea6abd473caf3da1224e50b8fe9a68ce3d8e5996aab41d558b904dba3965a8d48ff524c658838bdf8d9289bee15bd5b1</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

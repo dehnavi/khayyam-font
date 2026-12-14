@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2015" format="2">
+  <advance width="1467"/>
+  <unicode hex="2015"/>
+  <outline>
+    <contour>
+      <point x="1366" y="397" type="line"/>
+      <point x="122" y="397" type="line"/>
+      <point x="122" y="567" type="line"/>
+      <point x="1366" y="567" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w1467l1366+397l122+397l122+567l1366+567|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

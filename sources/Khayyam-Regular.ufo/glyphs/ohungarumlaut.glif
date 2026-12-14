@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ohungarumlaut" format="2">
+  <advance width="1086"/>
+  <unicode hex="0151"/>
+  <anchor x="535" y="1200" name="Anchor-0"/>
+  <anchor x="543" y="-1" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="86" y="492" type="line"/>
+      <point x="86" y="347"/>
+      <point x="197" y="115"/>
+      <point x="403" y="-19"/>
+      <point x="544" y="-19" type="qcurve"/>
+      <point x="685" y="-19"/>
+      <point x="890" y="115"/>
+      <point x="1002" y="347"/>
+      <point x="1002" y="492" type="qcurve"/>
+      <point x="1002" y="513" type="line"/>
+      <point x="1002" y="659"/>
+      <point x="890" y="890"/>
+      <point x="684" y="1025"/>
+      <point x="542" y="1025" type="qcurve"/>
+      <point x="402" y="1025"/>
+      <point x="197" y="890"/>
+      <point x="86" y="659"/>
+      <point x="86" y="513" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="258" y="513" type="line"/>
+      <point x="258" y="612"/>
+      <point x="321" y="780"/>
+      <point x="447" y="884"/>
+      <point x="542" y="884" type="qcurve"/>
+      <point x="638" y="884"/>
+      <point x="764" y="780"/>
+      <point x="829" y="612"/>
+      <point x="829" y="513" type="qcurve"/>
+      <point x="829" y="492" type="line"/>
+      <point x="829" y="392"/>
+      <point x="765" y="224"/>
+      <point x="639" y="123"/>
+      <point x="544" y="123" type="qcurve"/>
+      <point x="448" y="123"/>
+      <point x="321" y="224"/>
+      <point x="258" y="392"/>
+      <point x="258" y="492" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="564" y="1146" type="line"/>
+      <point x="721" y="1146" type="line"/>
+      <point x="970" y="1428" type="line"/>
+      <point x="777" y="1428" type="line"/>
+    </contour>
+    <contour>
+      <point x="303" y="1146" type="line"/>
+      <point x="443" y="1146" type="line"/>
+      <point x="645" y="1428" type="line"/>
+      <point x="461" y="1428" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>e07bb2a1c2d2c8465338436f4fb8ee38b2e2a3cbd21d41f9bc00776b50af6590d1f4299d61efc5f890b111bc9270bcfb8fdda4f8c49434bfeb5426eb5f9e5d55</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

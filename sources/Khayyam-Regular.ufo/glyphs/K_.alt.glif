@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="K.alt" format="2">
+  <advance width="1224"/>
+  <outline>
+    <contour>
+      <point x="345" y="1354" type="line"/>
+      <point x="166" y="1354" type="line"/>
+      <point x="166" y="0" type="line"/>
+      <point x="345" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1179" y="1354" type="line"/>
+      <point x="957" y="1354" type="line"/>
+      <point x="485" y="758" type="line"/>
+      <point x="246" y="758" type="line"/>
+      <point x="273" y="609" type="line"/>
+      <point x="591" y="609" type="line"/>
+    </contour>
+    <contour>
+      <point x="999" y="0" type="line"/>
+      <point x="1218" y="0" type="line"/>
+      <point x="591" y="790" type="line"/>
+      <point x="490" y="632" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w1224l345+1354l166+1354l166+0l345+0|l1179+1354l957+1354l485+758l246+758l273+609l591+609|l999+0l1218+0l591+790l490+632|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

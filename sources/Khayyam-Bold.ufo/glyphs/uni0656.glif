@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0656" format="2">
+  <unicode hex="0656"/>
+  <anchor x="109" y="-28" name="_Anchor-2"/>
+  <anchor x="104" y="-392" name="Anchor-8"/>
+  <anchor x="109" y="-28" name="_Anchor-8"/>
+  <outline>
+    <contour>
+      <point x="57" y="-398" type="line"/>
+      <point x="57" y="-21" type="line"/>
+      <point x="160" y="-21" type="line"/>
+      <point x="160" y="-398" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w0l57-398l57-21l160-21l160-398|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

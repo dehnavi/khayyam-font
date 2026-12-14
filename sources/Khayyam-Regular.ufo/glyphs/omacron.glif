@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omacron" format="2">
+  <advance width="1086"/>
+  <unicode hex="014D"/>
+  <anchor x="535" y="1200" name="Anchor-0"/>
+  <anchor x="543" y="-1" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="86" y="492" type="line"/>
+      <point x="86" y="347"/>
+      <point x="197" y="115"/>
+      <point x="403" y="-19"/>
+      <point x="544" y="-19" type="qcurve"/>
+      <point x="685" y="-19"/>
+      <point x="890" y="115"/>
+      <point x="1002" y="347"/>
+      <point x="1002" y="492" type="qcurve"/>
+      <point x="1002" y="513" type="line"/>
+      <point x="1002" y="659"/>
+      <point x="890" y="890"/>
+      <point x="684" y="1025"/>
+      <point x="542" y="1025" type="qcurve"/>
+      <point x="402" y="1025"/>
+      <point x="197" y="890"/>
+      <point x="86" y="659"/>
+      <point x="86" y="513" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="258" y="513" type="line"/>
+      <point x="258" y="612"/>
+      <point x="321" y="780"/>
+      <point x="447" y="884"/>
+      <point x="542" y="884" type="qcurve"/>
+      <point x="638" y="884"/>
+      <point x="764" y="780"/>
+      <point x="829" y="612"/>
+      <point x="829" y="513" type="qcurve"/>
+      <point x="829" y="492" type="line"/>
+      <point x="829" y="392"/>
+      <point x="765" y="224"/>
+      <point x="639" y="123"/>
+      <point x="544" y="123" type="qcurve"/>
+      <point x="448" y="123"/>
+      <point x="321" y="224"/>
+      <point x="258" y="392"/>
+      <point x="258" y="492" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="852" y="1351" type="line"/>
+      <point x="228" y="1351" type="line"/>
+      <point x="228" y="1219" type="line"/>
+      <point x="852" y="1219" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>65e9673303aa71a9be2d25ff164676cfd4c90c0a4ad10a6594f9c876a05eb8b89c48933288adefb6eb4dd3fdff9ea51f0e0d25cfc927651e3a3f3750d73a966e</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

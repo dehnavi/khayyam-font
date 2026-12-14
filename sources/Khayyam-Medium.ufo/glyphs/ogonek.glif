@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ogonek" format="2">
+  <advance width="547"/>
+  <unicode hex="02DB"/>
+  <outline>
+    <contour>
+      <point x="258" y="54" type="line"/>
+      <point x="178" y="17"/>
+      <point x="81" y="-70"/>
+      <point x="38" y="-164"/>
+      <point x="38" y="-212" type="qcurve"/>
+      <point x="38" y="-303"/>
+      <point x="152" y="-398"/>
+      <point x="234" y="-398" type="qcurve"/>
+      <point x="290" y="-398"/>
+      <point x="363" y="-371"/>
+      <point x="386" y="-357" type="qcurve"/>
+      <point x="364" y="-228" type="line"/>
+      <point x="351" y="-235"/>
+      <point x="310" y="-249"/>
+      <point x="282" y="-249" type="qcurve"/>
+      <point x="245" y="-249"/>
+      <point x="215" y="-214"/>
+      <point x="215" y="-185" type="qcurve"/>
+      <point x="215" y="-130"/>
+      <point x="301" y="-42"/>
+      <point x="366" y="0" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>526a201004b59fff1c5bda638a201e34898099d7b9ef68fa2dbc8f28d0928d8186da3a720e2fe6c291994f4c577982b170e264107cf59a07ed3778237de95008</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

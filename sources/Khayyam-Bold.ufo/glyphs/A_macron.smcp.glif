@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Amacron.smcp" format="2">
+  <advance width="1111"/>
+  <anchor x="540" y="1228" name="Anchor-0"/>
+  <anchor x="551" y="0" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="557" y="802" type="line"/>
+      <point x="610" y="1083" type="line"/>
+      <point x="426" y="1083" type="line"/>
+      <point x="-2" y="0" type="line"/>
+      <point x="269" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="842" y="0" type="line"/>
+      <point x="1111" y="0" type="line"/>
+      <point x="681" y="1083" type="line"/>
+      <point x="494" y="1083" type="line"/>
+      <point x="548" y="802" type="line"/>
+    </contour>
+    <contour>
+      <point x="836" y="403" type="line"/>
+      <point x="237" y="403" type="line"/>
+      <point x="237" y="212" type="line"/>
+      <point x="836" y="212" type="line"/>
+    </contour>
+    <contour>
+      <point x="877" y="1378" type="line"/>
+      <point x="239" y="1378" type="line"/>
+      <point x="239" y="1227" type="line"/>
+      <point x="877" y="1227" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>43a54c6811487b2e6d37177a1561e5a1e8723b5c37a37923ac3264cb0682e65adabe733ab871fd854ac83fa73d1a10907b20978d3b2e710e1692d1d27c3ae1d5</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFE94" format="2">
+  <advance width="1119"/>
+  <unicode hex="FE94"/>
+  <anchor x="541" y="-245" name="Anchor-2"/>
+  <anchor x="622" y="1646" name="Anchor-3"/>
+  <outline>
+    <contour>
+      <point x="1105" y="0" type="line"/>
+      <point x="1005" y="0"/>
+      <point x="859" y="55"/>
+      <point x="766" y="165"/>
+      <point x="745" y="249" type="qcurve"/>
+      <point x="684" y="193"/>
+      <point x="550" y="139"/>
+      <point x="468" y="139" type="qcurve"/>
+      <point x="309" y="139"/>
+      <point x="95" y="312"/>
+      <point x="95" y="503" type="qcurve"/>
+      <point x="95" y="619"/>
+      <point x="171" y="800"/>
+      <point x="313" y="931"/>
+      <point x="512" y="1025"/>
+      <point x="635" y="1061" type="qcurve"/>
+      <point x="631" y="1086" type="line"/>
+      <point x="628" y="1107"/>
+      <point x="649" y="1111" type="qcurve"/>
+      <point x="801" y="1138" type="line"/>
+      <point x="832" y="1144"/>
+      <point x="836" y="1113" type="qcurve"/>
+      <point x="926" y="414" type="line"/>
+      <point x="937" y="321"/>
+      <point x="1025" y="229"/>
+      <point x="1109" y="229" type="qcurve"/>
+      <point x="1140" y="229" type="line"/>
+      <point x="1140" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="697" y="582" type="qcurve"/>
+      <point x="697" y="602"/>
+      <point x="694" y="643"/>
+      <point x="691" y="666" type="qcurve"/>
+      <point x="669" y="843" type="line"/>
+      <point x="587" y="810"/>
+      <point x="457" y="737"/>
+      <point x="365" y="656"/>
+      <point x="316" y="567"/>
+      <point x="316" y="518" type="qcurve"/>
+      <point x="316" y="445"/>
+      <point x="400" y="369"/>
+      <point x="469" y="369" type="qcurve"/>
+      <point x="525" y="369"/>
+      <point x="629" y="416"/>
+      <point x="697" y="512"/>
+    </contour>
+    <contour>
+      <point x="896" y="1341" type="line"/>
+      <point x="887" y="1299"/>
+      <point x="871" y="1286" type="qcurve"/>
+      <point x="862" y="1279" type="line"/>
+      <point x="846" y="1266"/>
+      <point x="804" y="1266" type="qcurve"/>
+      <point x="733" y="1266" type="line"/>
+      <point x="691" y="1266"/>
+      <point x="680" y="1279" type="qcurve"/>
+      <point x="674" y="1286" type="line"/>
+      <point x="663" y="1299"/>
+      <point x="671" y="1341" type="qcurve"/>
+      <point x="686" y="1415" type="line"/>
+      <point x="695" y="1457"/>
+      <point x="711" y="1470" type="qcurve"/>
+      <point x="720" y="1477" type="line"/>
+      <point x="736" y="1490"/>
+      <point x="778" y="1490" type="qcurve"/>
+      <point x="849" y="1490" type="line"/>
+      <point x="891" y="1490"/>
+      <point x="902" y="1477" type="qcurve"/>
+      <point x="908" y="1470" type="line"/>
+      <point x="919" y="1457"/>
+      <point x="911" y="1415" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="549" y="1341" type="line"/>
+      <point x="540" y="1299"/>
+      <point x="524" y="1286" type="qcurve"/>
+      <point x="515" y="1279" type="line"/>
+      <point x="499" y="1266"/>
+      <point x="457" y="1266" type="qcurve"/>
+      <point x="386" y="1266" type="line"/>
+      <point x="344" y="1266"/>
+      <point x="333" y="1279" type="qcurve"/>
+      <point x="327" y="1286" type="line"/>
+      <point x="316" y="1299"/>
+      <point x="324" y="1341" type="qcurve"/>
+      <point x="339" y="1415" type="line"/>
+      <point x="348" y="1457"/>
+      <point x="364" y="1470" type="qcurve"/>
+      <point x="373" y="1477" type="line"/>
+      <point x="389" y="1490"/>
+      <point x="431" y="1490" type="qcurve"/>
+      <point x="502" y="1490" type="line"/>
+      <point x="544" y="1490"/>
+      <point x="555" y="1477" type="qcurve"/>
+      <point x="561" y="1470" type="line"/>
+      <point x="572" y="1457"/>
+      <point x="564" y="1415" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>416283f1772c04e8c9d6e56c234b1c3d7cd9ec5536de50730420c63b39b0fab48416df357badfa7437c7b2c4873758ccced5f692d5ef48103188d0d60469c243</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

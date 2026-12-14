@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="onequarter" format="2">
+  <advance width="1378"/>
+  <unicode hex="00BC"/>
+  <outline>
+    <contour>
+      <point x="444" y="1350" type="line"/>
+      <point x="426" y="1350" type="line"/>
+      <point x="88" y="1240" type="line"/>
+      <point x="88" y="1107" type="line"/>
+      <point x="276" y="1153" type="line"/>
+      <point x="276" y="618" type="line"/>
+      <point x="444" y="618" type="line"/>
+    </contour>
+    <contour>
+      <point x="1080" y="1168" type="line"/>
+      <point x="965" y="1234" type="line"/>
+      <point x="304" y="176" type="line"/>
+      <point x="419" y="110" type="line"/>
+    </contour>
+    <contour>
+      <point x="1306" y="291" type="line"/>
+      <point x="868" y="291" type="line"/>
+      <point x="1032" y="502" type="line"/>
+      <point x="1178" y="734" type="line"/>
+      <point x="1045" y="734" type="line"/>
+      <point x="703" y="263" type="line"/>
+      <point x="713" y="154" type="line"/>
+      <point x="1306" y="154" type="line"/>
+    </contour>
+    <contour>
+      <point x="1216" y="734" type="line"/>
+      <point x="1047" y="734" type="line"/>
+      <point x="1047" y="0" type="line"/>
+      <point x="1216" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>7e41966c1966db59e31e8306ac323c610ff57469680d0713d4f2ed1f5a46a2a1b489f1c284876fd06bb90b878ee30a14f4f6a1aa15e8d4970c4068cbf246c6b3</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

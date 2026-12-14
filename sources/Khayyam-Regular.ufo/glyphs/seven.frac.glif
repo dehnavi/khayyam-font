@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="seven.frac" format="2">
+  <advance width="698"/>
+  <outline>
+    <contour>
+      <point x="631" y="1351" type="line"/>
+      <point x="55" y="1351" type="line"/>
+      <point x="55" y="1231" type="line"/>
+      <point x="448" y="1231" type="line"/>
+      <point x="476" y="1231"/>
+      <point x="463" y="1206" type="qcurve"/>
+      <point x="151" y="618" type="line"/>
+      <point x="305" y="618" type="line"/>
+      <point x="631" y="1268" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w698l631+1351l55+1351l55+1231l448+1231o476+1231q463+1206l151+618l305+618l631+1268|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

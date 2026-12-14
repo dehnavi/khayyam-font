@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1ECD" format="2">
+  <advance width="1080"/>
+  <anchor x="535" y="1200" name="Anchor-0"/>
+  <anchor x="543" y="-1" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="72" y="492" type="line"/>
+      <point x="72" y="347"/>
+      <point x="184" y="115"/>
+      <point x="394" y="-19"/>
+      <point x="541" y="-19" type="qcurve"/>
+      <point x="688" y="-19"/>
+      <point x="897" y="115"/>
+      <point x="1009" y="347"/>
+      <point x="1009" y="492" type="qcurve"/>
+      <point x="1009" y="513" type="line"/>
+      <point x="1009" y="659"/>
+      <point x="897" y="890"/>
+      <point x="687" y="1025"/>
+      <point x="539" y="1025" type="qcurve"/>
+      <point x="393" y="1025"/>
+      <point x="184" y="890"/>
+      <point x="72" y="659"/>
+      <point x="72" y="513" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="297" y="513" type="line"/>
+      <point x="297" y="602"/>
+      <point x="347" y="754"/>
+      <point x="455" y="847"/>
+      <point x="539" y="847" type="qcurve"/>
+      <point x="625" y="847"/>
+      <point x="732" y="754"/>
+      <point x="784" y="602"/>
+      <point x="784" y="513" type="qcurve"/>
+      <point x="784" y="492" type="line"/>
+      <point x="784" y="402"/>
+      <point x="732" y="250"/>
+      <point x="625" y="160"/>
+      <point x="541" y="160" type="qcurve"/>
+      <point x="455" y="160"/>
+      <point x="347" y="250"/>
+      <point x="297" y="402"/>
+      <point x="297" y="492" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="409" y="-227" type="qcurve"/>
+      <point x="409" y="-275"/>
+      <point x="477" y="-339"/>
+      <point x="538" y="-339" type="qcurve"/>
+      <point x="597" y="-339"/>
+      <point x="666" y="-275"/>
+      <point x="666" y="-227" type="qcurve"/>
+      <point x="666" y="-179"/>
+      <point x="597" y="-113"/>
+      <point x="538" y="-113" type="qcurve"/>
+      <point x="477" y="-113"/>
+      <point x="409" y="-179"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>5a4ab96e1e953839b76f48c668787767aaf07f7f7e9b452e5902335d3f1b03269920b55e4658c3f20b7867c04a9266702a55adf15aed3ebcc05c9e4beb5d462c</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jcircumflex" format="2">
+  <advance width="536"/>
+  <unicode hex="0135"/>
+  <anchor x="247" y="1162" name="Anchor-0"/>
+  <outline>
+    <contour>
+      <point x="140" y="1006" type="line"/>
+      <point x="140" y="-36" type="line"/>
+      <point x="140" y="-114"/>
+      <point x="80" y="-197"/>
+      <point x="24" y="-197" type="qcurve"/>
+      <point x="-2" y="-197"/>
+      <point x="-47" y="-191"/>
+      <point x="-68" y="-185" type="qcurve"/>
+      <point x="-81" y="-391" type="line"/>
+      <point x="-45" y="-400"/>
+      <point x="17" y="-406"/>
+      <point x="53" y="-406" type="qcurve"/>
+      <point x="220" y="-406"/>
+      <point x="408" y="-216"/>
+      <point x="408" y="-36" type="qcurve"/>
+      <point x="408" y="1006" type="line"/>
+    </contour>
+    <contour>
+      <point x="331" y="1403" type="line"/>
+      <point x="175" y="1403" type="line"/>
+      <point x="-101" y="1146" type="line"/>
+      <point x="-101" y="1133" type="line"/>
+      <point x="109" y="1133" type="line"/>
+      <point x="253" y="1269" type="line"/>
+      <point x="399" y="1133" type="line"/>
+      <point x="612" y="1133" type="line"/>
+      <point x="612" y="1144" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>aa32ef133fd1096ae0f92872aa3dbdb663303aefd0d8a5440f4f57c9e784f6790e71175c8518cb89ceaefc20ab19ffcac1cb0056c5d9370db552deac7650d33f</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

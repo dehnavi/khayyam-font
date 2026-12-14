@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ldot.smcp" format="2">
+  <advance width="885"/>
+  <anchor x="217" y="1228" name="Anchor-0"/>
+  <anchor x="490" y="7" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="850" y="178" type="line"/>
+      <point x="263" y="178" type="line"/>
+      <point x="263" y="0" type="line"/>
+      <point x="850" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="334" y="1083" type="line"/>
+      <point x="109" y="1083" type="line"/>
+      <point x="109" y="0" type="line"/>
+      <point x="334" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="467" y="622" type="qcurve"/>
+      <point x="467" y="574"/>
+      <point x="531" y="511"/>
+      <point x="587" y="511" type="qcurve"/>
+      <point x="644" y="511"/>
+      <point x="709" y="574"/>
+      <point x="709" y="622" type="qcurve"/>
+      <point x="709" y="670"/>
+      <point x="644" y="735"/>
+      <point x="587" y="735" type="qcurve"/>
+      <point x="531" y="735"/>
+      <point x="467" y="670"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>90b4fc7674a76ebb531dd6d7c4dda1bfc04d0359985dab76942ac9da05e234727862ff6ab90df184bbce0a238710abc8bbf8e37cfc5fafa9d7ecb36795dfa879</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

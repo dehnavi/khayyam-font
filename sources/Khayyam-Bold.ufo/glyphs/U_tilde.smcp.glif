@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Utilde.smcp" format="2">
+  <advance width="1087"/>
+  <anchor x="536" y="1228" name="Anchor-0"/>
+  <anchor x="534" y="0" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="730" y="1083" type="line"/>
+      <point x="730" y="379" type="line"/>
+      <point x="730" y="281"/>
+      <point x="634" y="194"/>
+      <point x="544" y="194" type="qcurve"/>
+      <point x="485" y="194"/>
+      <point x="401" y="232"/>
+      <point x="356" y="314"/>
+      <point x="356" y="379" type="qcurve"/>
+      <point x="356" y="1083" type="line"/>
+      <point x="88" y="1083" type="line"/>
+      <point x="88" y="379" type="line"/>
+      <point x="88" y="251"/>
+      <point x="203" y="76"/>
+      <point x="409" y="-15"/>
+      <point x="544" y="-15" type="qcurve"/>
+      <point x="681" y="-15"/>
+      <point x="885" y="76"/>
+      <point x="999" y="251"/>
+      <point x="999" y="379" type="qcurve"/>
+      <point x="999" y="1083" type="line"/>
+    </contour>
+    <contour>
+      <point x="734" y="1452" type="line"/>
+      <point x="734" y="1408"/>
+      <point x="688" y="1362"/>
+      <point x="655" y="1362" type="qcurve"/>
+      <point x="620" y="1362"/>
+      <point x="559" y="1386"/>
+      <point x="501" y="1417"/>
+      <point x="437" y="1442"/>
+      <point x="399" y="1442" type="qcurve"/>
+      <point x="338" y="1442"/>
+      <point x="243" y="1375"/>
+      <point x="189" y="1263"/>
+      <point x="189" y="1196" type="qcurve"/>
+      <point x="345" y="1188" type="line"/>
+      <point x="345" y="1231"/>
+      <point x="391" y="1278"/>
+      <point x="423" y="1278" type="qcurve"/>
+      <point x="459" y="1278"/>
+      <point x="516" y="1254"/>
+      <point x="570" y="1221"/>
+      <point x="635" y="1197"/>
+      <point x="679" y="1197" type="qcurve"/>
+      <point x="740" y="1197"/>
+      <point x="834" y="1262"/>
+      <point x="889" y="1374"/>
+      <point x="889" y="1442" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>3dee997c7fa1d50aa82c6b562529de351601e881d938b115a79af30368a928da7cd211c5aecdb7abe152b11ee2e57790e0bef2f5779b393f1d15f8cfae896e2b</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

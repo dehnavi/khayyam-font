@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="seven.onum" format="2">
+  <advance width="995"/>
+  <outline>
+    <contour>
+      <point x="939" y="1083" type="line"/>
+      <point x="69" y="1083" type="line"/>
+      <point x="69" y="942" type="line"/>
+      <point x="730" y="942" type="line"/>
+      <point x="758" y="942"/>
+      <point x="746" y="916" type="qcurve"/>
+      <point x="201" y="-307" type="line"/>
+      <point x="375" y="-307" type="line"/>
+      <point x="939" y="986" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w995l939+1083l69+1083l69+942l730+942o758+942q746+916l201-307l375-307l939+986|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

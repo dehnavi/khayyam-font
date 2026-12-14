@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="four" format="2">
+  <advance width="1046"/>
+  <unicode hex="0034"/>
+  <outline>
+    <contour>
+      <point x="1016" y="456" type="line"/>
+      <point x="261" y="456" type="line"/>
+      <point x="233" y="456"/>
+      <point x="248" y="480" type="qcurve"/>
+      <point x="633" y="1083" type="line"/>
+      <point x="784" y="1354" type="line"/>
+      <point x="644" y="1354" type="line"/>
+      <point x="37" y="416" type="line"/>
+      <point x="37" y="314" type="line"/>
+      <point x="1016" y="314" type="line"/>
+    </contour>
+    <contour>
+      <point x="827" y="1354" type="line"/>
+      <point x="655" y="1354" type="line"/>
+      <point x="655" y="0" type="line"/>
+      <point x="827" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w1046l1016+456l261+456o233+456q248+480l633+1083l784+1354l644+1354l37+416l37+314l1016+314|l827+1354l655+1354l655+0l827+0|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

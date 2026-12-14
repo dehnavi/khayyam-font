@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ncommaaccent.smcp" format="2">
+  <advance width="1163"/>
+  <anchor x="580" y="1228" name="Anchor-0"/>
+  <anchor x="576" y="4" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="1035" y="1083" type="line"/>
+      <point x="863" y="1083" type="line"/>
+      <point x="863" y="269" type="line"/>
+      <point x="301" y="1083" type="line"/>
+      <point x="129" y="1083" type="line"/>
+      <point x="129" y="0" type="line"/>
+      <point x="301" y="0" type="line"/>
+      <point x="301" y="815" type="line"/>
+      <point x="863" y="0" type="line"/>
+      <point x="1035" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="657" y="-103" type="line"/>
+      <point x="493" y="-103" type="line"/>
+      <point x="493" y="-179" type="line"/>
+      <point x="493" y="-244"/>
+      <point x="458" y="-355"/>
+      <point x="424" y="-408" type="qcurve"/>
+      <point x="522" y="-476" type="line"/>
+      <point x="591" y="-419"/>
+      <point x="657" y="-250"/>
+      <point x="657" y="-177" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>8f88e727990034950fea13384d9b19fe0a248d6aea459ec7efbefbe85df6b2f33918c44221883963b195978085b11f025f2d6dcc1bfcc4db837e6c604954847b</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

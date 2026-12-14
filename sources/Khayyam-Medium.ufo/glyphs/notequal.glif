@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="notequal" format="2">
+  <advance width="1071"/>
+  <unicode hex="2260"/>
+  <outline>
+    <contour>
+      <point x="850" y="1074" type="line"/>
+      <point x="750" y="1130" type="line"/>
+      <point x="216" y="174" type="line"/>
+      <point x="316" y="118" type="line"/>
+    </contour>
+    <contour>
+      <point x="941" y="909" type="line"/>
+      <point x="133" y="909" type="line"/>
+      <point x="133" y="725" type="line"/>
+      <point x="941" y="725" type="line"/>
+    </contour>
+    <contour>
+      <point x="941" y="515" type="line"/>
+      <point x="133" y="515" type="line"/>
+      <point x="133" y="331" type="line"/>
+      <point x="941" y="331" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w1071l850+1074l750+1130l216+174l316+118|l941+909l133+909l133+725l941+725|l941+515l133+515l133+331l941+331|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

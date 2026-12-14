@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Idieresis.smcp" format="2">
+  <advance width="491"/>
+  <anchor x="227" y="1228" name="Anchor-0"/>
+  <anchor x="227" y="4" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="379" y="1083" type="line"/>
+      <point x="111" y="1083" type="line"/>
+      <point x="111" y="0" type="line"/>
+      <point x="379" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="-111" y="1299" type="qcurve"/>
+      <point x="-111" y="1251"/>
+      <point x="-38" y="1184"/>
+      <point x="17" y="1184" type="qcurve"/>
+      <point x="72" y="1184"/>
+      <point x="145" y="1251"/>
+      <point x="145" y="1299" type="qcurve"/>
+      <point x="145" y="1348"/>
+      <point x="72" y="1415"/>
+      <point x="17" y="1415" type="qcurve"/>
+      <point x="-38" y="1415"/>
+      <point x="-111" y="1348"/>
+    </contour>
+    <contour>
+      <point x="345" y="1298" type="qcurve"/>
+      <point x="345" y="1250"/>
+      <point x="418" y="1184"/>
+      <point x="473" y="1184" type="qcurve"/>
+      <point x="528" y="1184"/>
+      <point x="601" y="1250"/>
+      <point x="601" y="1298" type="qcurve"/>
+      <point x="601" y="1347"/>
+      <point x="528" y="1415"/>
+      <point x="473" y="1415" type="qcurve"/>
+      <point x="418" y="1415"/>
+      <point x="345" y="1347"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>c0aa5bed58c499c931201022083ae72f073765130997372df2746509e0d4f68c1e59c7de98b3283986e3cbaf99b434d96d56b4d47119c54627d16f22f8afa64d</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

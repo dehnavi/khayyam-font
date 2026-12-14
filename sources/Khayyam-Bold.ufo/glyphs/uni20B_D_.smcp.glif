@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni20BD.smcp" format="2">
+  <advance width="1236"/>
+  <outline>
+    <contour>
+      <point x="730" y="379" type="line"/>
+      <point x="866" y="379"/>
+      <point x="1064" y="466"/>
+      <point x="1172" y="624"/>
+      <point x="1172" y="730" type="qcurve"/>
+      <point x="1172" y="834"/>
+      <point x="1064" y="993"/>
+      <point x="866" y="1083"/>
+      <point x="730" y="1083" type="qcurve"/>
+      <point x="250" y="1083" type="line"/>
+      <point x="250" y="0" type="line"/>
+      <point x="517" y="0" type="line"/>
+      <point x="517" y="874" type="line"/>
+      <point x="730" y="874" type="line"/>
+      <point x="788" y="874"/>
+      <point x="865" y="834"/>
+      <point x="905" y="765"/>
+      <point x="905" y="722" type="qcurve"/>
+      <point x="905" y="680"/>
+      <point x="865" y="609"/>
+      <point x="788" y="566"/>
+      <point x="730" y="566" type="qcurve"/>
+      <point x="37" y="566" type="line"/>
+      <point x="37" y="379" type="line"/>
+    </contour>
+    <contour>
+      <point x="788" y="316" type="line"/>
+      <point x="37" y="316" type="line"/>
+      <point x="37" y="129" type="line"/>
+      <point x="788" y="129" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>8f0fb785037dea5404b838c20a005e1273ab492a3d7ceb67764d6b0878dd69ae1e8a8eef1ca538dec5711157c34ccff5a3898004e08aa8b71664ddf43ffa539b</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

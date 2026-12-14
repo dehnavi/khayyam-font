@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cedilla" format="2">
+  <advance width="493"/>
+  <unicode hex="00B8"/>
+  <outline>
+    <contour>
+      <point x="129" y="3" type="line"/>
+      <point x="101" y="-126" type="line"/>
+      <point x="175" y="-131"/>
+      <point x="241" y="-163"/>
+      <point x="241" y="-206" type="qcurve"/>
+      <point x="241" y="-236"/>
+      <point x="207" y="-273"/>
+      <point x="150" y="-291"/>
+      <point x="114" y="-291" type="qcurve"/>
+      <point x="120" y="-417" type="line"/>
+      <point x="270" y="-417"/>
+      <point x="426" y="-303"/>
+      <point x="426" y="-209" type="qcurve"/>
+      <point x="426" y="-129"/>
+      <point x="338" y="-58"/>
+      <point x="285" y="-48" type="qcurve"/>
+      <point x="295" y="3" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>5b16a636ac0ccf56a54fd10a6e8c08f653d0be7609b7001d7d3b6463f2752dbdb15dd48c612cea02cf2195e96c273f37e29759f0dbcfb79252ccc3b2b3557a34</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

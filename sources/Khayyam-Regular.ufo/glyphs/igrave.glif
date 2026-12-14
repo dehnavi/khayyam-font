@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="igrave" format="2">
+  <advance width="472"/>
+  <unicode hex="00EC"/>
+  <anchor x="234" y="1198" name="Anchor-0"/>
+  <anchor x="232" y="9" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="317" y="1006" type="line"/>
+      <point x="145" y="1006" type="line"/>
+      <point x="145" y="0" type="line"/>
+      <point x="317" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="153" y="1427" type="line"/>
+      <point x="-56" y="1427" type="line"/>
+      <point x="184" y="1153" type="line"/>
+      <point x="332" y="1153" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w472l317+1006l145+1006l145+0l317+0|l153+1427l-56+1427l184+1153l332+1153|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

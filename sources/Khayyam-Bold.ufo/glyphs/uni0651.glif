@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0651" format="2">
+  <unicode hex="0651"/>
+  <anchor x="333" y="998" name="_Anchor-3"/>
+  <anchor x="333" y="998" name="_Anchor-4"/>
+  <anchor x="304" y="1388" name="Anchor-7"/>
+  <anchor x="333" y="998" name="_Anchor-7"/>
+  <outline>
+    <contour>
+      <point x="351" y="1313" type="line"/>
+      <point x="353" y="1274"/>
+      <point x="361" y="1187"/>
+      <point x="392" y="1127"/>
+      <point x="427" y="1127" type="qcurve"/>
+      <point x="457" y="1127"/>
+      <point x="478" y="1174"/>
+      <point x="478" y="1243"/>
+      <point x="465" y="1314"/>
+      <point x="459" y="1343" type="qcurve"/>
+      <point x="562" y="1363" type="line"/>
+      <point x="582" y="1296"/>
+      <point x="582" y="1224" type="qcurve"/>
+      <point x="582" y="1134"/>
+      <point x="512" y="1020"/>
+      <point x="432" y="1020" type="qcurve"/>
+      <point x="404" y="1020"/>
+      <point x="341" y="1038"/>
+      <point x="317" y="1068" type="qcurve"/>
+      <point x="298" y="1014"/>
+      <point x="209" y="975"/>
+      <point x="164" y="975" type="qcurve"/>
+      <point x="87" y="975"/>
+      <point x="17" y="1085"/>
+      <point x="17" y="1162" type="qcurve"/>
+      <point x="17" y="1213"/>
+      <point x="32" y="1271" type="qcurve"/>
+      <point x="127" y="1256" type="line"/>
+      <point x="123" y="1237"/>
+      <point x="115" y="1194"/>
+      <point x="115" y="1173" type="qcurve"/>
+      <point x="115" y="1138"/>
+      <point x="141" y="1088"/>
+      <point x="176" y="1088" type="qcurve"/>
+      <point x="216" y="1088"/>
+      <point x="250" y="1125"/>
+      <point x="257" y="1204"/>
+      <point x="257" y="1267" type="qcurve"/>
+      <point x="256" y="1303" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>53b729588dd7e5b97bad32b0789005eec4f57f7432cb5403e77570d8fa52d0e006f02fb72d4143d170139d7fc9fa1b65dc0b4b46facf2339b5ebab76467f6b05</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

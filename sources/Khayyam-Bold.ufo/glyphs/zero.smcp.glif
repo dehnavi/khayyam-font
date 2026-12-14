@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zero.smcp" format="2">
+  <advance width="990"/>
+  <outline>
+    <contour>
+      <point x="916" y="648" type="line"/>
+      <point x="916" y="801"/>
+      <point x="808" y="1000"/>
+      <point x="619" y="1098"/>
+      <point x="494" y="1098" type="qcurve"/>
+      <point x="307" y="1098"/>
+      <point x="74" y="877"/>
+      <point x="74" y="648" type="qcurve"/>
+      <point x="74" y="432" type="line"/>
+      <point x="74" y="280"/>
+      <point x="181" y="82"/>
+      <point x="371" y="-15"/>
+      <point x="621" y="-15"/>
+      <point x="809" y="82"/>
+      <point x="916" y="280"/>
+      <point x="916" y="432" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="647" y="420" type="line"/>
+      <point x="647" y="296"/>
+      <point x="567" y="194"/>
+      <point x="424" y="194"/>
+      <point x="342" y="296"/>
+      <point x="342" y="420" type="qcurve"/>
+      <point x="342" y="662" type="line"/>
+      <point x="342" y="783"/>
+      <point x="423" y="889"/>
+      <point x="566" y="889"/>
+      <point x="647" y="783"/>
+      <point x="647" y="662" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>c30c5084786deb43eb0d0d7105c8e9d79e3f25b1a3af968bb535bfee1646f4ae73a76dd0529973d0387fd514d3606734b00d844c6b7544109285cf2e5c8bac8e</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

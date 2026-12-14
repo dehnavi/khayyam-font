@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Umacron" format="2">
+  <advance width="1235"/>
+  <unicode hex="016A"/>
+  <anchor x="620" y="1489" name="Anchor-0"/>
+  <anchor x="619" y="0" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="932" y="1354" type="line"/>
+      <point x="932" y="438" type="line"/>
+      <point x="932" y="332"/>
+      <point x="854" y="194"/>
+      <point x="713" y="127"/>
+      <point x="619" y="127" type="qcurve"/>
+      <point x="526" y="127"/>
+      <point x="386" y="194"/>
+      <point x="308" y="332"/>
+      <point x="308" y="438" type="qcurve"/>
+      <point x="308" y="1354" type="line"/>
+      <point x="130" y="1354" type="line"/>
+      <point x="130" y="438" type="line"/>
+      <point x="130" y="286"/>
+      <point x="259" y="83"/>
+      <point x="482" y="-19"/>
+      <point x="619" y="-19" type="qcurve"/>
+      <point x="751" y="-19"/>
+      <point x="975" y="83"/>
+      <point x="1110" y="286"/>
+      <point x="1110" y="438" type="qcurve"/>
+      <point x="1110" y="1354" type="line"/>
+    </contour>
+    <contour>
+      <point x="937" y="1641" type="line"/>
+      <point x="313" y="1641" type="line"/>
+      <point x="313" y="1508" type="line"/>
+      <point x="937" y="1508" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>89ee11778c693ef30089600fc1e4c16e1d18bb639c306928cb0dd5ed8a7c0f74e2164bfd9af0f3b626138fae028c4e218e88f5dcba60531e0f29e962255d2864</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

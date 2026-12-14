@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="t" format="2">
+  <advance width="645"/>
+  <unicode hex="0074"/>
+  <anchor x="290" y="1377" name="Anchor-0"/>
+  <anchor x="421" y="0" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="597" y="1006" type="line"/>
+      <point x="11" y="1006" type="line"/>
+      <point x="11" y="816" type="line"/>
+      <point x="597" y="816" type="line"/>
+    </contour>
+    <contour>
+      <point x="157" y="1254" type="line"/>
+      <point x="157" y="276" type="line"/>
+      <point x="157" y="170"/>
+      <point x="227" y="41"/>
+      <point x="358" y="-19"/>
+      <point x="446" y="-19" type="qcurve"/>
+      <point x="495" y="-19"/>
+      <point x="575" y="-6"/>
+      <point x="608" y="5" type="qcurve"/>
+      <point x="608" y="202" type="line"/>
+      <point x="594" y="200"/>
+      <point x="555" y="195"/>
+      <point x="529" y="195" type="qcurve"/>
+      <point x="494" y="195"/>
+      <point x="447" y="213"/>
+      <point x="425" y="259"/>
+      <point x="425" y="303" type="qcurve"/>
+      <point x="425" y="1254" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>30d28c7c4e80b5521d0e161c6685eb41414440a612a1e2e9ee96f380cda4378337407be776f3a6f4dea8f8aa6149c818bb4697f29a6dc2ef392bb88e9190e9a3</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

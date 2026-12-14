@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ugrave.smcp" format="2">
+  <advance width="1079"/>
+  <anchor x="536" y="1228" name="Anchor-0"/>
+  <anchor x="534" y="0" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="757" y="1083" type="line"/>
+      <point x="757" y="369" type="line"/>
+      <point x="757" y="261"/>
+      <point x="642" y="163"/>
+      <point x="540" y="163" type="qcurve"/>
+      <point x="473" y="163"/>
+      <point x="374" y="206"/>
+      <point x="321" y="297"/>
+      <point x="321" y="369" type="qcurve"/>
+      <point x="321" y="1083" type="line"/>
+      <point x="98" y="1083" type="line"/>
+      <point x="98" y="369" type="line"/>
+      <point x="98" y="244"/>
+      <point x="211" y="73"/>
+      <point x="411" y="-15"/>
+      <point x="540" y="-15" type="qcurve"/>
+      <point x="668" y="-15"/>
+      <point x="867" y="73"/>
+      <point x="982" y="244"/>
+      <point x="982" y="369" type="qcurve"/>
+      <point x="982" y="1083" type="line"/>
+    </contour>
+    <contour>
+      <point x="473" y="1456" type="line"/>
+      <point x="220" y="1456" type="line"/>
+      <point x="467" y="1176" type="line"/>
+      <point x="654" y="1176" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>a577a6212249a7bfadc0108a00a4e0c193c54fcb0d731fb6ac2f658af5f91228a2c392fe294033c6797649ee2281ac6419c835b1006113f3cf0e12454bd471b6</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

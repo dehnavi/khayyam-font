@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hyphendot" format="2">
+  <advance width="494"/>
+  <unicode hex="2027"/>
+  <outline>
+    <contour>
+      <point x="96" y="582" type="qcurve"/>
+      <point x="96" y="523"/>
+      <point x="179" y="447"/>
+      <point x="247" y="447" type="qcurve"/>
+      <point x="315" y="447"/>
+      <point x="398" y="523"/>
+      <point x="398" y="582" type="qcurve"/>
+      <point x="398" y="641"/>
+      <point x="315" y="717"/>
+      <point x="247" y="717" type="qcurve"/>
+      <point x="179" y="717"/>
+      <point x="96" y="641"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w494q96+582o96+523o179+447q247+447o315+447o398+523q398+582o398+641o315+717q247+717o179+717o96+641|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

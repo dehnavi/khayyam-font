@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="M.smcp" format="2">
+  <advance width="1433"/>
+  <anchor x="711" y="1228" name="Anchor-0"/>
+  <anchor x="711" y="9" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="209" y="1083" type="line"/>
+      <point x="639" y="0" type="line"/>
+      <point x="792" y="0" type="line"/>
+      <point x="1222" y="1083" type="line"/>
+      <point x="1028" y="1083" type="line"/>
+      <point x="716" y="293" type="line"/>
+      <point x="403" y="1083" type="line"/>
+    </contour>
+    <contour>
+      <point x="109" y="1083" type="line"/>
+      <point x="109" y="0" type="line"/>
+      <point x="334" y="0" type="line"/>
+      <point x="334" y="298" type="line"/>
+      <point x="299" y="1083" type="line"/>
+    </contour>
+    <contour>
+      <point x="1133" y="1083" type="line"/>
+      <point x="1099" y="298" type="line"/>
+      <point x="1099" y="0" type="line"/>
+      <point x="1324" y="0" type="line"/>
+      <point x="1324" y="1083" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>3f182518f53a9c0442d6faac917436773fd90373259124e47d9eb3efd6adb957942419ec699661255ae4a960e04c2abf98c0591a03ef9d1724f66891292b48f9</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

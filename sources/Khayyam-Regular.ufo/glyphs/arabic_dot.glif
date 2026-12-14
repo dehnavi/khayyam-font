@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="arabic_dot" format="2">
+  <advance width="205"/>
+  <outline>
+    <contour>
+      <point x="199" y="67" type="line"/>
+      <point x="191" y="28"/>
+      <point x="176" y="15" type="qcurve"/>
+      <point x="168" y="8" type="line"/>
+      <point x="152" y="-4"/>
+      <point x="113" y="-4" type="qcurve"/>
+      <point x="45" y="-4" type="line"/>
+      <point x="5" y="-4"/>
+      <point x="-5" y="8" type="qcurve"/>
+      <point x="-11" y="15" type="line"/>
+      <point x="-21" y="28"/>
+      <point x="-13" y="67" type="qcurve"/>
+      <point x="1" y="137" type="line"/>
+      <point x="9" y="176"/>
+      <point x="24" y="189" type="qcurve"/>
+      <point x="32" y="196" type="line"/>
+      <point x="48" y="208"/>
+      <point x="87" y="208" type="qcurve"/>
+      <point x="155" y="208" type="line"/>
+      <point x="195" y="208"/>
+      <point x="205" y="196" type="qcurve"/>
+      <point x="211" y="189" type="line"/>
+      <point x="221" y="176"/>
+      <point x="213" y="137" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>db61ee127bc64a26b193fd80e3357da1c266363d0143ed5c0d78c459d754d970456846fdfccbb42f8a9a58814be6941fa1b657a914d8b03143e50fc49831066d</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

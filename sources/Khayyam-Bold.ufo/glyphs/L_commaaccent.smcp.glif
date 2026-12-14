@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lcommaaccent.smcp" format="2">
+  <advance width="886"/>
+  <anchor x="217" y="1228" name="Anchor-0"/>
+  <anchor x="490" y="7" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="856" y="209" type="line"/>
+      <point x="266" y="209" type="line"/>
+      <point x="266" y="0" type="line"/>
+      <point x="856" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="361" y="1083" type="line"/>
+      <point x="92" y="1083" type="line"/>
+      <point x="92" y="0" type="line"/>
+      <point x="361" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="571" y="-81" type="line"/>
+      <point x="377" y="-81" type="line"/>
+      <point x="377" y="-160" type="line"/>
+      <point x="377" y="-239"/>
+      <point x="338" y="-350"/>
+      <point x="306" y="-400" type="qcurve"/>
+      <point x="438" y="-472" type="line"/>
+      <point x="495" y="-415"/>
+      <point x="571" y="-234"/>
+      <point x="571" y="-148" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>3f8713a27c7ffa3c55d81d1b34323c3c04f6e07f7165610bcee4ca4a18b538856aa12fa78cf67434d303f7f6714ad68be3e899f6789321a813c2f6f67f736bd3</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -12,8 +12,9 @@ counters and separated dots kept for the occasional long text.
    keep their gap.
 3. Word space sits near a UI face rather than a book face.
 4. Latin digits get the same corner facet. Persian and Arabic-Indic digits are
-   tabular and centred for panels. The Persian zero keeps Dastkhat's original
-   outline size and shape through the facet pipeline only.
+   tabular and centred for panels. Every digit then moves 12 units closer on
+   each side. The Persian zero keeps Dastkhat's original outline size and
+   shape through the facet pipeline only.
 
 Usage: .venv/bin/python tools/build.py
 """
@@ -23,6 +24,8 @@ from __future__ import annotations
 import math
 import re
 import shutil
+import subprocess
+import sys
 from pathlib import Path
 
 from fontTools.pens.pointInsidePen import PointInsidePen
@@ -36,8 +39,9 @@ DIST_TTF = ROOT / "fonts" / "ttf"
 DIST_OTF = ROOT / "fonts" / "otf"
 DIST_WEB = ROOT / "Webfonts" / "fonts"
 DIST_CSS = ROOT / "Webfonts" / "khayyam.css"
+SOURCES = ROOT / "sources"
 
-VERSION = "0.312"
+VERSION = "0.313"
 FAMILY_EN = "Khayyam"
 FAMILY_FA = "خیام"
 WEIGHTS = {"Regular": 400, "Medium": 500, "Bold": 700}
@@ -78,6 +82,7 @@ LATIN_FIGURES = {"zero", "one", "two", "three", "four", "five", "six", "seven", 
 PERSIAN_DIGIT = re.compile(r"^uni06F[0-9](\.|$)")
 ARABIC_DIGIT = re.compile(r"^uni066[0-9](\.|$)")
 FIGURE_SIDE = 0.44       # tabular cell padding for panel columns
+DIGIT_INSET = 12         # units off each side; a short closer setting, still tabular
 
 
 # ---------------------------------------------------------------- outlines
@@ -444,6 +449,42 @@ def tabularize(font: TTFont, pattern: re.Pattern, padding: float) -> None:
         hmtx[name] = (cell, glyph.xMin)
 
 
+def digit_names(font: TTFont) -> list[str]:
+    """Encoded figures only. Oldstyle and other alternates keep their own fit."""
+    cmap = font.getBestCmap()
+    names = []
+    for codepoint in (
+        *range(0x30, 0x3A),
+        *range(0x660, 0x66A),
+        *range(0x6F0, 0x6FA),
+    ):
+        name = cmap.get(codepoint)
+        if name and name not in names:
+            names.append(name)
+    return names
+
+
+def inset_digits(font: TTFont, inset: int) -> None:
+    """Pull every figure toward its neighbours by the same few units."""
+    glyf, hmtx = font["glyf"], font["hmtx"]
+    for name in digit_names(font):
+        glyph = glyf[name]
+        if glyph.numberOfContours == 0 and not glyph.isComposite():
+            continue
+        glyph.recalcBounds(glyf)
+        advance, _lsb = hmtx[name]
+        if glyph.xMin - inset < 20 or advance - glyph.xMax - inset < 20:
+            raise SystemExit(f"{name} has too little sidebearing to inset by {inset}")
+        if glyph.isComposite():
+            for component in glyph.components:
+                component.x -= inset
+        else:
+            for index, (x, y) in enumerate(glyph.coordinates):
+                glyph.coordinates[index] = (x - inset, y)
+        glyph.recalcBounds(glyf)
+        hmtx[name] = (advance - 2 * inset, glyph.xMin)
+
+
 def widen_space(font: TTFont) -> None:
     hmtx, cmap = font["hmtx"], font.getBestCmap()
     for codepoint in (0x20, 0xA0):
@@ -499,6 +540,7 @@ def build_style(style: str) -> TTFont:
     padding = stem_width(font) * FIGURE_SIDE
     tabularize(font, PERSIAN_DIGIT, padding)
     tabularize(font, ARABIC_DIGIT, padding)
+    inset_digits(font, DIGIT_INSET)
     sync_side_bearings(font)
     widen_space(font)
     rename(font, style)
@@ -528,6 +570,36 @@ def write_css(styles: list[str]) -> None:
     DIST_CSS.write_text("\n".join(lines), encoding="utf-8")
 
 
+def export_ufo(ttf_path: Path, style: str) -> Path:
+    """Write the design UFO that fontmake and the Google Fonts builder compile."""
+    import extractor
+    from ufoLib2 import Font
+
+    dest = SOURCES / f"{FAMILY_EN}-{style}.ufo"
+    if dest.exists():
+        shutil.rmtree(dest)
+    SOURCES.mkdir(parents=True, exist_ok=True)
+    ufo = Font()
+    extractor.extractUFO(str(ttf_path), ufo)
+    ufo.save(dest)
+    return dest
+
+
+def compile_ufo(ufo_path: Path, ttf_path: Path) -> None:
+    ttf_path.parent.mkdir(parents=True, exist_ok=True)
+    subprocess.run(
+        [
+            sys.executable, "-m", "fontmake",
+            "-u", str(ufo_path),
+            "-o", "ttf",
+            "--output-path", str(ttf_path),
+            "--keep-overlaps",
+            "--no-production-names",
+        ],
+        check=True,
+    )
+
+
 def save_formats(font: TTFont, style: str) -> None:
     """Write desktop (TTF, OTF) and web (WOFF, WOFF2) files for one weight.
 
@@ -547,16 +619,37 @@ def save_formats(font: TTFont, style: str) -> None:
     font.flavor = None
 
 
+def ship_from_ufo(style: str) -> None:
+    stem = f"{FAMILY_EN}-{style}"
+    ufo_path = SOURCES / f"{stem}.ufo"
+    ttf_path = DIST_TTF / f"{stem}.ttf"
+    compile_ufo(ufo_path, ttf_path)
+    save_formats(TTFont(ttf_path), style)
+    print(f"compiled {stem} from {ufo_path.name}")
+
+
 def main() -> None:
     for path in (DIST_TTF, DIST_OTF, DIST_WEB):
         if path.exists():
             shutil.rmtree(path)
         path.mkdir(parents=True)
 
+    if "--from-ufo" in sys.argv:
+        for style in WEIGHTS:
+            ship_from_ufo(style)
+        write_css(list(WEIGHTS))
+        return
+
     for style in WEIGHTS:
         font = build_style(style)
-        save_formats(font, style)
-        print(f"built {FAMILY_EN}-{style} (ttf otf woff woff2)")
+        stem = f"{FAMILY_EN}-{style}"
+        design_path = DIST_TTF / f"{stem}.ttf"
+        font.flavor = None
+        font.save(design_path)
+        ufo_path = export_ufo(design_path, style)
+        compile_ufo(ufo_path, design_path)
+        save_formats(TTFont(design_path), style)
+        print(f"built {stem} (ufo ttf otf woff woff2)")
 
     write_css(list(WEIGHTS))
     upstream_license = (UPSTREAM / "OFL.txt").read_text(encoding="utf-8").splitlines()

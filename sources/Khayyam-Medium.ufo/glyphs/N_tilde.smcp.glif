@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ntilde.smcp" format="2">
+  <advance width="1156"/>
+  <anchor x="580" y="1228" name="Anchor-0"/>
+  <anchor x="576" y="4" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="1048" y="1083" type="line"/>
+      <point x="823" y="1083" type="line"/>
+      <point x="823" y="337" type="line"/>
+      <point x="334" y="1083" type="line"/>
+      <point x="109" y="1083" type="line"/>
+      <point x="109" y="0" type="line"/>
+      <point x="334" y="0" type="line"/>
+      <point x="334" y="747" type="line"/>
+      <point x="823" y="0" type="line"/>
+      <point x="1048" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="784" y="1445" type="line"/>
+      <point x="784" y="1402"/>
+      <point x="734" y="1349"/>
+      <point x="698" y="1349" type="qcurve"/>
+      <point x="662" y="1349"/>
+      <point x="603" y="1375"/>
+      <point x="546" y="1407"/>
+      <point x="484" y="1433"/>
+      <point x="445" y="1433" type="qcurve"/>
+      <point x="387" y="1433"/>
+      <point x="294" y="1369"/>
+      <point x="240" y="1261"/>
+      <point x="240" y="1194" type="qcurve"/>
+      <point x="378" y="1188" type="line"/>
+      <point x="378" y="1230"/>
+      <point x="427" y="1283"/>
+      <point x="462" y="1283" type="qcurve"/>
+      <point x="499" y="1283"/>
+      <point x="555" y="1258"/>
+      <point x="607" y="1225"/>
+      <point x="669" y="1199"/>
+      <point x="715" y="1199" type="qcurve"/>
+      <point x="774" y="1199"/>
+      <point x="867" y="1260"/>
+      <point x="921" y="1367"/>
+      <point x="921" y="1435" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>fb8c9c961134427c8a322bc377b1f50c440e815500826b17f4aee08e7acd7a4a0ed4def51988a850844c4613b239c29563864eba0c4ecf165cec4232a48f1dcf</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

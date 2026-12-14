@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni006A.ccmp" format="2">
+  <advance width="512"/>
+  <anchor x="247" y="1162" name="Anchor-0"/>
+  <outline>
+    <contour>
+      <point x="150" y="1006" type="line"/>
+      <point x="150" y="-58" type="line"/>
+      <point x="150" y="-139"/>
+      <point x="86" y="-228"/>
+      <point x="28" y="-228" type="qcurve"/>
+      <point x="8" y="-228"/>
+      <point x="-45" y="-222"/>
+      <point x="-64" y="-216" type="qcurve"/>
+      <point x="-77" y="-391" type="line"/>
+      <point x="-45" y="-400"/>
+      <point x="12" y="-406"/>
+      <point x="44" y="-406" type="qcurve"/>
+      <point x="199" y="-406"/>
+      <point x="374" y="-227"/>
+      <point x="374" y="-58" type="qcurve"/>
+      <point x="374" y="1006" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w512l150+1006l150-58o150-139o86-228q28-228o8-228o-45-222q-64-216l-77-391o-45-400o12-406q44-406o199-406o374-227q374-58l374+1006|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

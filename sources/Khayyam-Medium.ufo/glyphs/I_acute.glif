@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Iacute" format="2">
+  <advance width="539"/>
+  <unicode hex="00CD"/>
+  <anchor x="259" y="1499" name="Anchor-0"/>
+  <anchor x="259" y="8" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="387" y="1354" type="line"/>
+      <point x="153" y="1354" type="line"/>
+      <point x="153" y="0" type="line"/>
+      <point x="387" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="157" y="1444" type="line"/>
+      <point x="338" y="1444" type="line"/>
+      <point x="591" y="1724" type="line"/>
+      <point x="338" y="1724" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w539l387+1354l153+1354l153+0l387+0|l157+1444l338+1444l591+1724l338+1724|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

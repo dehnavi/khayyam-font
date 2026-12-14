@@ -49,7 +49,8 @@ Do **not** apply `letter-spacing` to Persian runs; it breaks joining.
 
 | Path | Role |
 |---|---|
-| `tools/build.py` | Derive Khayyam from Dastkhat masters |
+| `tools/build.py` | Derive Khayyam from Dastkhat masters, write UFO, compile |
+| `sources/` | UFO masters and the Google Fonts builder config |
 | `tools/fetch_upstream.py` | Download Dastkhat v1.220 |
 | `tools/check.py` | Names, shaping, kinks, digit metrics |
 | `fonts/ttf` | Desktop output |

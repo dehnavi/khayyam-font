@@ -1,0 +1,20 @@
+# Google Fonts builder config. Paths are relative to this directory.
+# Quadratic outlines are kept, so overlap removal stays off.
+sources:
+  - Khayyam-Regular.ufo
+  - Khayyam-Medium.ufo
+  - Khayyam-Bold.ufo
+familyName: Khayyam
+category:
+  - SANS_SERIF
+buildVariable: false
+buildStatic: true
+buildTTF: true
+buildOTF: false
+buildWebfont: true
+autohintTTF: false
+removeOutlineOverlaps: false
+productionNames: false
+outputDir: ../fonts
+ttDir: ../fonts/ttf
+woffDir: ../fonts/webfonts

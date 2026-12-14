@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circumflex" format="2">
+  <advance width="897"/>
+  <unicode hex="02C6"/>
+  <outline>
+    <contour>
+      <point x="490" y="1428" type="line"/>
+      <point x="386" y="1428" type="line"/>
+      <point x="158" y="1176" type="line"/>
+      <point x="158" y="1165" type="line"/>
+      <point x="299" y="1165" type="line"/>
+      <point x="438" y="1322" type="line"/>
+      <point x="578" y="1165" type="line"/>
+      <point x="721" y="1165" type="line"/>
+      <point x="721" y="1175" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w897l490+1428l386+1428l158+1176l158+1165l299+1165l438+1322l578+1165l721+1165l721+1175|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

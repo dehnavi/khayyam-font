@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="greaterequal" format="2">
+  <advance width="983"/>
+  <unicode hex="2265"/>
+  <outline>
+    <contour>
+      <point x="707" y="644" type="line"/>
+      <point x="921" y="598" type="line"/>
+      <point x="921" y="747" type="line"/>
+      <point x="110" y="1033" type="line"/>
+      <point x="110" y="826" type="line"/>
+    </contour>
+    <contour>
+      <point x="110" y="492" type="line"/>
+      <point x="110" y="284" type="line"/>
+      <point x="921" y="571" type="line"/>
+      <point x="921" y="719" type="line"/>
+      <point x="708" y="677" type="line"/>
+    </contour>
+    <contour>
+      <point x="915" y="197" type="line"/>
+      <point x="110" y="197" type="line"/>
+      <point x="110" y="1" type="line"/>
+      <point x="915" y="1" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w983l707+644l921+598l921+747l110+1033l110+826|l110+492l110+284l921+571l921+719l708+677|l915+197l110+197l110+1l915+1|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

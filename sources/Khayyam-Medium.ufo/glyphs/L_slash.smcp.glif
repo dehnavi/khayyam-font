@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lslash.smcp" format="2">
+  <advance width="897"/>
+  <anchor x="217" y="1228" name="Anchor-0"/>
+  <anchor x="490" y="7" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="862" y="178" type="line"/>
+      <point x="274" y="178" type="line"/>
+      <point x="274" y="0" type="line"/>
+      <point x="862" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="345" y="1083" type="line"/>
+      <point x="121" y="1083" type="line"/>
+      <point x="121" y="0" type="line"/>
+      <point x="345" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="584" y="757" type="line"/>
+      <point x="4" y="583" type="line"/>
+      <point x="4" y="449" type="line"/>
+      <point x="584" y="623" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w897l862+178l274+178l274+0l862+0|l345+1083l121+1083l121+0l345+0|l584+757l4+583l4+449l584+623|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

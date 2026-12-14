@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Agrave" format="2">
+  <advance width="1279"/>
+  <unicode hex="00C0"/>
+  <anchor x="625" y="1489" name="Anchor-0"/>
+  <anchor x="638" y="0" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="671" y="1123" type="line"/>
+      <point x="698" y="1354" type="line"/>
+      <point x="510" y="1354" type="line"/>
+      <point x="6" y="0" type="line"/>
+      <point x="303" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="977" y="0" type="line"/>
+      <point x="1275" y="0" type="line"/>
+      <point x="769" y="1354" type="line"/>
+      <point x="579" y="1354" type="line"/>
+      <point x="608" y="1123" type="line"/>
+    </contour>
+    <contour>
+      <point x="961" y="504" type="line"/>
+      <point x="245" y="504" type="line"/>
+      <point x="245" y="286" type="line"/>
+      <point x="961" y="286" type="line"/>
+    </contour>
+    <contour>
+      <point x="591" y="1717" type="line"/>
+      <point x="300" y="1717" type="line"/>
+      <point x="555" y="1431" type="line"/>
+      <point x="774" y="1431" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>c14e6f89664fafbb0904f3048aa988bcc63ff9371f5c38aa51e35a2d63c32026884ecd5c489e97bfeb7756d73526c66cb7bee5f9e20b109dc0e2e282c4ded134</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

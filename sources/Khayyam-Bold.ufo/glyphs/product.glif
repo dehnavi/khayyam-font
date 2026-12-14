@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="product" format="2">
+  <advance width="1314"/>
+  <unicode hex="220F"/>
+  <outline>
+    <contour>
+      <point x="1170" y="1354" type="line"/>
+      <point x="153" y="1354" type="line"/>
+      <point x="153" y="-234" type="line"/>
+      <point x="423" y="-234" type="line"/>
+      <point x="423" y="1150" type="line"/>
+      <point x="900" y="1150" type="line"/>
+      <point x="900" y="-234" type="line"/>
+      <point x="1170" y="-234" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w1314l1170+1354l153+1354l153-234l423-234l423+1150l900+1150l900-234l1170-234|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

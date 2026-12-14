@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="semicolon" format="2">
+  <advance width="457"/>
+  <unicode hex="003B"/>
+  <outline>
+    <contour>
+      <point x="104" y="933" type="qcurve"/>
+      <point x="104" y="993"/>
+      <point x="190" y="1075"/>
+      <point x="249" y="1075" type="qcurve"/>
+      <point x="309" y="1075"/>
+      <point x="394" y="993"/>
+      <point x="394" y="934" type="qcurve"/>
+      <point x="394" y="874"/>
+      <point x="309" y="792"/>
+      <point x="249" y="792" type="qcurve"/>
+      <point x="189" y="792"/>
+      <point x="104" y="873"/>
+    </contour>
+    <contour>
+      <point x="342" y="216" type="line"/>
+      <point x="142" y="216" type="line"/>
+      <point x="142" y="47" type="line"/>
+      <point x="142" y="-11"/>
+      <point x="116" y="-108"/>
+      <point x="74" y="-193"/>
+      <point x="47" y="-235" type="qcurve"/>
+      <point x="168" y="-306" type="line"/>
+      <point x="246" y="-239"/>
+      <point x="341" y="-40"/>
+      <point x="341" y="55" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>4c5786cae30250a2a83553f74332c77f9f913fb24f621f09c7e3800be0d9bdaaa6437ebac7284ffa99fe78d5336022212b0d3753a5960f698aa168ad3a2ca7a7</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Uacute.smcp" format="2">
+  <advance width="1079"/>
+  <anchor x="536" y="1228" name="Anchor-0"/>
+  <anchor x="534" y="0" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="757" y="1083" type="line"/>
+      <point x="757" y="369" type="line"/>
+      <point x="757" y="261"/>
+      <point x="642" y="163"/>
+      <point x="540" y="163" type="qcurve"/>
+      <point x="473" y="163"/>
+      <point x="374" y="206"/>
+      <point x="321" y="297"/>
+      <point x="321" y="369" type="qcurve"/>
+      <point x="321" y="1083" type="line"/>
+      <point x="98" y="1083" type="line"/>
+      <point x="98" y="369" type="line"/>
+      <point x="98" y="244"/>
+      <point x="211" y="73"/>
+      <point x="411" y="-15"/>
+      <point x="540" y="-15" type="qcurve"/>
+      <point x="668" y="-15"/>
+      <point x="867" y="73"/>
+      <point x="982" y="244"/>
+      <point x="982" y="369" type="qcurve"/>
+      <point x="982" y="1083" type="line"/>
+    </contour>
+    <contour>
+      <point x="425" y="1176" type="line"/>
+      <point x="607" y="1176" type="line"/>
+      <point x="860" y="1456" type="line"/>
+      <point x="607" y="1456" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>ad9e96949cb9d0e35baa885d0bc9f609c860f6061b5c1a351ede54ccf1c51a508e8a8fd14334f4c7164aca0979e74a98a82804898f51b566df20dd45c59665c7</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

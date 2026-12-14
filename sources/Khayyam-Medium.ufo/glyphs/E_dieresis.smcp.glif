@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Edieresis.smcp" format="2">
+  <advance width="922"/>
+  <anchor x="499" y="1228" name="Anchor-0"/>
+  <anchor x="499" y="7" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="884" y="178" type="line"/>
+      <point x="263" y="178" type="line"/>
+      <point x="263" y="0" type="line"/>
+      <point x="884" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="334" y="1083" type="line"/>
+      <point x="109" y="1083" type="line"/>
+      <point x="109" y="0" type="line"/>
+      <point x="334" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="803" y="649" type="line"/>
+      <point x="263" y="649" type="line"/>
+      <point x="263" y="471" type="line"/>
+      <point x="803" y="471" type="line"/>
+    </contour>
+    <contour>
+      <point x="881" y="1083" type="line"/>
+      <point x="263" y="1083" type="line"/>
+      <point x="263" y="905" type="line"/>
+      <point x="881" y="905" type="line"/>
+    </contour>
+    <contour>
+      <point x="178" y="1301" type="qcurve"/>
+      <point x="178" y="1256"/>
+      <point x="241" y="1194"/>
+      <point x="293" y="1194" type="qcurve"/>
+      <point x="346" y="1194"/>
+      <point x="410" y="1256"/>
+      <point x="410" y="1301" type="qcurve"/>
+      <point x="410" y="1346"/>
+      <point x="346" y="1409"/>
+      <point x="293" y="1409" type="qcurve"/>
+      <point x="241" y="1409"/>
+      <point x="178" y="1346"/>
+    </contour>
+    <contour>
+      <point x="608" y="1300" type="qcurve"/>
+      <point x="608" y="1255"/>
+      <point x="671" y="1193"/>
+      <point x="724" y="1193" type="qcurve"/>
+      <point x="776" y="1193"/>
+      <point x="840" y="1255"/>
+      <point x="840" y="1300" type="qcurve"/>
+      <point x="840" y="1345"/>
+      <point x="776" y="1408"/>
+      <point x="724" y="1408" type="qcurve"/>
+      <point x="671" y="1408"/>
+      <point x="608" y="1345"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>5e28d4c1477b7379e1592ff8486648a764257b0ef930aeb30e8c1202b9f014cf24c1cdf0138ce41998dec1130a028223150905eccb1e946f89aebe3b4589c696</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

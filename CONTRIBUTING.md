@@ -27,4 +27,4 @@ Thank you for helping. Khayyam is licensed under the [SIL OFL 1.1](OFL.txt); by 
 .venv/bin/python tools/check.py
 ```
 
-`tools/build.py` needs Python 3 with `fonttools`, `brotli` and `uharfbuzz` (see `requirements.txt`).
+`tools/build.py` needs Python 3 with the packages in `requirements.txt`, including `fontmake` and `ufo-extractor`.

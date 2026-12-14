@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="naira" format="2">
+  <advance width="1549"/>
+  <unicode hex="20A6"/>
+  <outline>
+    <contour>
+      <point x="1514" y="914" type="line"/>
+      <point x="35" y="914" type="line"/>
+      <point x="35" y="768" type="line"/>
+      <point x="1514" y="768" type="line"/>
+    </contour>
+    <contour>
+      <point x="1514" y="616" type="line"/>
+      <point x="35" y="616" type="line"/>
+      <point x="35" y="470" type="line"/>
+      <point x="1514" y="470" type="line"/>
+    </contour>
+    <contour>
+      <point x="1323" y="1354" type="line"/>
+      <point x="1046" y="1354" type="line"/>
+      <point x="1046" y="446" type="line"/>
+      <point x="501" y="1354" type="line"/>
+      <point x="222" y="1354" type="line"/>
+      <point x="222" y="0" type="line"/>
+      <point x="501" y="0" type="line"/>
+      <point x="501" y="908" type="line"/>
+      <point x="1046" y="0" type="line"/>
+      <point x="1323" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>84143f1431cd18edef732f26e0436cce6f8c3212af1a793ec9f8bec71c16fa9c2fcee304b2a5590b64a41563acb8c94467f146723d4dc9c81506fafe82bb77a0</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="guillemotleft" format="2">
+  <advance width="898"/>
+  <unicode hex="00AB"/>
+  <outline>
+    <contour>
+      <point x="455" y="92" type="qcurve"/>
+      <point x="329" y="-25" type="line"/>
+      <point x="202" y="119"/>
+      <point x="80" y="349"/>
+      <point x="80" y="458" type="qcurve"/>
+      <point x="80" y="567"/>
+      <point x="202" y="798"/>
+      <point x="329" y="941" type="qcurve"/>
+      <point x="455" y="823" type="line"/>
+      <point x="376" y="705"/>
+      <point x="298" y="536"/>
+      <point x="298" y="458" type="qcurve"/>
+      <point x="298" y="380"/>
+      <point x="377" y="211"/>
+    </contour>
+    <contour>
+      <point x="815" y="92" type="qcurve"/>
+      <point x="690" y="-25" type="line"/>
+      <point x="562" y="119"/>
+      <point x="434" y="349"/>
+      <point x="434" y="458" type="qcurve"/>
+      <point x="434" y="567"/>
+      <point x="561" y="798"/>
+      <point x="690" y="941" type="qcurve"/>
+      <point x="815" y="823" type="line"/>
+      <point x="736" y="705"/>
+      <point x="657" y="536"/>
+      <point x="657" y="458" type="qcurve"/>
+      <point x="657" y="380"/>
+      <point x="737" y="211"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>491cd5e66af913d76e3fa360a3f15e9f1e23b3c951016ade2728e138be9b21a843287bee348611694525772795f37251fc98dc15ffcd20869294fd3880da8a8f</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

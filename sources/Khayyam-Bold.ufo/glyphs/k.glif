@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="k" format="2">
+  <advance width="1017"/>
+  <unicode hex="006B"/>
+  <anchor x="511" y="1498" name="Anchor-0"/>
+  <anchor x="492" y="66" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="372" y="1429" type="line"/>
+      <point x="104" y="1429" type="line"/>
+      <point x="104" y="0" type="line"/>
+      <point x="372" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1006" y="1006" type="line"/>
+      <point x="684" y="1006" type="line"/>
+      <point x="423" y="700" type="line"/>
+      <point x="238" y="464" type="line"/>
+      <point x="334" y="270" type="line"/>
+      <point x="569" y="508" type="line"/>
+    </contour>
+    <contour>
+      <point x="728" y="0" type="line"/>
+      <point x="1036" y="0" type="line"/>
+      <point x="616" y="626" type="line"/>
+      <point x="431" y="465" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w1017l372+1429l104+1429l104+0l372+0|l1006+1006l684+1006l423+700l238+464l334+270l569+508|l728+0l1036+0l616+626l431+465|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

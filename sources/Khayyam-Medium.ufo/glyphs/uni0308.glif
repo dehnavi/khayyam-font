@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0308" format="2">
+  <unicode hex="0308"/>
+  <anchor x="0" y="1290" name="_Anchor-0"/>
+  <anchor x="0" y="1573" name="Anchor-6"/>
+  <anchor x="0" y="1290" name="_Anchor-6"/>
+  <outline>
+    <contour>
+      <point x="-331" y="1359" type="qcurve"/>
+      <point x="-331" y="1315"/>
+      <point x="-268" y="1253"/>
+      <point x="-216" y="1253" type="qcurve"/>
+      <point x="-162" y="1253"/>
+      <point x="-99" y="1315"/>
+      <point x="-99" y="1359" type="qcurve"/>
+      <point x="-99" y="1405"/>
+      <point x="-162" y="1468"/>
+      <point x="-216" y="1468" type="qcurve"/>
+      <point x="-268" y="1468"/>
+      <point x="-331" y="1405"/>
+    </contour>
+    <contour>
+      <point x="100" y="1358" type="qcurve"/>
+      <point x="100" y="1314"/>
+      <point x="163" y="1252"/>
+      <point x="215" y="1252" type="qcurve"/>
+      <point x="267" y="1252"/>
+      <point x="331" y="1314"/>
+      <point x="331" y="1358" type="qcurve"/>
+      <point x="331" y="1404"/>
+      <point x="267" y="1467"/>
+      <point x="215" y="1467" type="qcurve"/>
+      <point x="163" y="1467"/>
+      <point x="100" y="1404"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>8bada6d0d3d29e71fa1f64aabc8c4bfde2a1ee56a947f7e7e975e9abc9155fbcc9282df9ed27582a3ea321c53eb06a9cbfb80efdfe2e97e92756c750c7349710</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

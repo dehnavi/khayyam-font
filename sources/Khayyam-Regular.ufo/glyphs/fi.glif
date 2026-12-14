@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fi" format="2">
+  <advance width="1056"/>
+  <unicode hex="FB01"/>
+  <outline>
+    <contour>
+      <point x="361" y="0" type="line"/>
+      <point x="361" y="1094" type="line"/>
+      <point x="361" y="1194"/>
+      <point x="458" y="1294"/>
+      <point x="569" y="1294" type="qcurve"/>
+      <point x="636" y="1294"/>
+      <point x="749" y="1263"/>
+      <point x="791" y="1246" type="qcurve"/>
+      <point x="820" y="1391" type="line"/>
+      <point x="752" y="1415"/>
+      <point x="624" y="1448"/>
+      <point x="557" y="1448" type="qcurve"/>
+      <point x="386" y="1448"/>
+      <point x="189" y="1266"/>
+      <point x="189" y="1094" type="qcurve"/>
+      <point x="189" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="566" y="1006" type="line"/>
+      <point x="30" y="1006" type="line"/>
+      <point x="30" y="874" type="line"/>
+      <point x="566" y="874" type="line"/>
+    </contour>
+    <contour>
+      <point x="905" y="1006" type="line"/>
+      <point x="733" y="1006" type="line"/>
+      <point x="733" y="0" type="line"/>
+      <point x="905" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>8e1cfef1b641baeb1e3aa81cccf281394864048b6dacfef25427ec16a2e215b44bcd2a9cea7c8153302fd9945b84624cb6ba1847455d8a81637b72208df83f3c</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

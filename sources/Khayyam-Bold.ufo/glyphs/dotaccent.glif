@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotaccent" format="2">
+  <advance width="504"/>
+  <unicode hex="02D9"/>
+  <outline>
+    <contour>
+      <point x="110" y="1279" type="qcurve"/>
+      <point x="110" y="1225"/>
+      <point x="185" y="1155"/>
+      <point x="247" y="1155" type="qcurve"/>
+      <point x="310" y="1155"/>
+      <point x="385" y="1225"/>
+      <point x="385" y="1279" type="qcurve"/>
+      <point x="385" y="1333"/>
+      <point x="310" y="1403"/>
+      <point x="247" y="1403" type="qcurve"/>
+      <point x="185" y="1403"/>
+      <point x="110" y="1333"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w504q110+1279o110+1225o185+1155q247+1155o310+1155o385+1225q385+1279o385+1333o310+1403q247+1403o185+1403o110+1333|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

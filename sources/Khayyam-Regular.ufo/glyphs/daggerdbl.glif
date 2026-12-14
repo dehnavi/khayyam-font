@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="daggerdbl" format="2">
+  <advance width="1086"/>
+  <unicode hex="2021"/>
+  <outline>
+    <contour>
+      <point x="623" y="1354" type="line"/>
+      <point x="451" y="1354" type="line"/>
+      <point x="451" y="-387" type="line"/>
+      <point x="623" y="-387" type="line"/>
+    </contour>
+    <contour>
+      <point x="1001" y="1006" type="line"/>
+      <point x="81" y="1006" type="line"/>
+      <point x="81" y="864" type="line"/>
+      <point x="1001" y="864" type="line"/>
+    </contour>
+    <contour>
+      <point x="1001" y="141" type="line"/>
+      <point x="81" y="141" type="line"/>
+      <point x="81" y="0" type="line"/>
+      <point x="1001" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w1086l623+1354l451+1354l451-387l623-387|l1001+1006l81+1006l81+864l1001+864|l1001+141l81+141l81+0l1001+0|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

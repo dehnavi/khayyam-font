@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tildeacutecomb" format="2">
+  <outline>
+    <contour>
+      <point x="-371" y="1336" type="line"/>
+      <point x="-371" y="1303"/>
+      <point x="-413" y="1255"/>
+      <point x="-441" y="1255" type="qcurve"/>
+      <point x="-479" y="1255"/>
+      <point x="-544" y="1289"/>
+      <point x="-611" y="1322"/>
+      <point x="-652" y="1322" type="qcurve"/>
+      <point x="-720" y="1322"/>
+      <point x="-805" y="1219"/>
+      <point x="-805" y="1153" type="qcurve"/>
+      <point x="-709" y="1127" type="line"/>
+      <point x="-709" y="1162"/>
+      <point x="-669" y="1209"/>
+      <point x="-640" y="1209" type="qcurve"/>
+      <point x="-599" y="1209"/>
+      <point x="-541" y="1176"/>
+      <point x="-478" y="1142"/>
+      <point x="-428" y="1142" type="qcurve"/>
+      <point x="-361" y="1142"/>
+      <point x="-275" y="1242"/>
+      <point x="-275" y="1309" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="-618" y="1360" type="line"/>
+      <point x="-488" y="1360" type="line"/>
+      <point x="-321" y="1556" type="line"/>
+      <point x="-497" y="1556" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>7a98ea3b7f84fff96ce9b7651dea00a7ba111dfc6c0a3ea1b8d9717ffb240f4534efe421e3d54c88dd2af7fafdf0fd87d9eb5a0fd940ebbcd3ae312b2b3f765b</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

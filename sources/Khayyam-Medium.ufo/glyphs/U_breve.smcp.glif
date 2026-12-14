@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ubreve.smcp" format="2">
+  <advance width="1079"/>
+  <anchor x="536" y="1228" name="Anchor-0"/>
+  <anchor x="534" y="0" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="757" y="1083" type="line"/>
+      <point x="757" y="369" type="line"/>
+      <point x="757" y="261"/>
+      <point x="642" y="163"/>
+      <point x="540" y="163" type="qcurve"/>
+      <point x="473" y="163"/>
+      <point x="374" y="206"/>
+      <point x="321" y="297"/>
+      <point x="321" y="369" type="qcurve"/>
+      <point x="321" y="1083" type="line"/>
+      <point x="98" y="1083" type="line"/>
+      <point x="98" y="369" type="line"/>
+      <point x="98" y="244"/>
+      <point x="211" y="73"/>
+      <point x="411" y="-15"/>
+      <point x="540" y="-15" type="qcurve"/>
+      <point x="668" y="-15"/>
+      <point x="867" y="73"/>
+      <point x="982" y="244"/>
+      <point x="982" y="369" type="qcurve"/>
+      <point x="982" y="1083" type="line"/>
+    </contour>
+    <contour>
+      <point x="673" y="1433" type="line"/>
+      <point x="673" y="1381"/>
+      <point x="612" y="1302"/>
+      <point x="539" y="1302" type="qcurve"/>
+      <point x="464" y="1302"/>
+      <point x="402" y="1381"/>
+      <point x="402" y="1433" type="qcurve"/>
+      <point x="236" y="1433" type="line"/>
+      <point x="236" y="1317"/>
+      <point x="398" y="1171"/>
+      <point x="539" y="1171" type="qcurve"/>
+      <point x="678" y="1171"/>
+      <point x="840" y="1317"/>
+      <point x="840" y="1433" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>93426423a9da7d2f80a3775cb2a20cc13fd71155f072e825a9b88b6b8ed8093c95206c5b6c8458b1c75b7307ef705008554777dded3a0e7b5384699bca01ffb2</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Z.smcp" format="2">
+  <advance width="992"/>
+  <anchor x="496" y="1228" name="Anchor-0"/>
+  <anchor x="496" y="9" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="942" y="178" type="line"/>
+      <point x="121" y="178" type="line"/>
+      <point x="121" y="0" type="line"/>
+      <point x="942" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="927" y="959" type="line"/>
+      <point x="927" y="1083" type="line"/>
+      <point x="776" y="1083" type="line"/>
+      <point x="60" y="128" type="line"/>
+      <point x="60" y="0" type="line"/>
+      <point x="217" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="849" y="1083" type="line"/>
+      <point x="63" y="1083" type="line"/>
+      <point x="63" y="905" type="line"/>
+      <point x="849" y="905" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w992l942+178l121+178l121+0l942+0|l927+959l927+1083l776+1083l60+128l60+0l217+0|l849+1083l63+1083l63+905l849+905|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

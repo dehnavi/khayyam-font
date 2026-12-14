@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eogonek.smcp.NAV" format="2">
+  <advance width="922"/>
+  <anchor x="499" y="1228" name="Anchor-0"/>
+  <anchor x="499" y="7" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="884" y="178" type="line"/>
+      <point x="263" y="178" type="line"/>
+      <point x="263" y="0" type="line"/>
+      <point x="884" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="334" y="1083" type="line"/>
+      <point x="109" y="1083" type="line"/>
+      <point x="109" y="0" type="line"/>
+      <point x="334" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="803" y="649" type="line"/>
+      <point x="263" y="649" type="line"/>
+      <point x="263" y="471" type="line"/>
+      <point x="803" y="471" type="line"/>
+    </contour>
+    <contour>
+      <point x="881" y="1083" type="line"/>
+      <point x="263" y="1083" type="line"/>
+      <point x="263" y="905" type="line"/>
+      <point x="881" y="905" type="line"/>
+    </contour>
+    <contour>
+      <point x="482" y="61" type="line"/>
+      <point x="402" y="24"/>
+      <point x="305" y="-62"/>
+      <point x="262" y="-156"/>
+      <point x="262" y="-205" type="qcurve"/>
+      <point x="262" y="-296"/>
+      <point x="376" y="-390"/>
+      <point x="458" y="-390" type="qcurve"/>
+      <point x="514" y="-390"/>
+      <point x="586" y="-363"/>
+      <point x="610" y="-349" type="qcurve"/>
+      <point x="588" y="-220" type="line"/>
+      <point x="575" y="-227"/>
+      <point x="533" y="-242"/>
+      <point x="506" y="-242" type="qcurve"/>
+      <point x="469" y="-242"/>
+      <point x="439" y="-206"/>
+      <point x="439" y="-178" type="qcurve"/>
+      <point x="439" y="-123"/>
+      <point x="525" y="-34"/>
+      <point x="589" y="7" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>c76dac928042c82370aed90e62c1646187dac1edd5ec53f6b63783583c24e300b9ed3f8d713ad521286154896b23fb0198e3beb21fd545443e9e1575c42df18b</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="exclam" format="2">
+  <advance width="538"/>
+  <unicode hex="0021"/>
+  <outline>
+    <contour>
+      <point x="125" y="142" type="qcurve"/>
+      <point x="125" y="202"/>
+      <point x="209" y="284"/>
+      <point x="269" y="284" type="qcurve"/>
+      <point x="329" y="284"/>
+      <point x="413" y="202"/>
+      <point x="413" y="142" type="qcurve"/>
+      <point x="413" y="83"/>
+      <point x="329" y="1"/>
+      <point x="269" y="1" type="qcurve"/>
+      <point x="208" y="1"/>
+      <point x="125" y="82"/>
+    </contour>
+    <contour>
+      <point x="159" y="1294" type="line"/>
+      <point x="383" y="1294" type="line"/>
+      <point x="362" y="428" type="line"/>
+      <point x="180" y="428" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>25821b0c49804cdcdc0111435cf657af2b7b8ff6becfb110afc87912a4d30416351d4f11f2c7616d5f86acc7f38a84cd4885f4b6ad842003fb717c98c41921aa</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

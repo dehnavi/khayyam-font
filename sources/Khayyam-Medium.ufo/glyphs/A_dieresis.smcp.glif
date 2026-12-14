@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Adieresis.smcp" format="2">
+  <advance width="1095"/>
+  <anchor x="540" y="1228" name="Anchor-0"/>
+  <anchor x="551" y="0" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="560" y="861" type="line"/>
+      <point x="595" y="1083" type="line"/>
+      <point x="443" y="1083" type="line"/>
+      <point x="8" y="0" type="line"/>
+      <point x="234" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="861" y="0" type="line"/>
+      <point x="1086" y="0" type="line"/>
+      <point x="652" y="1083" type="line"/>
+      <point x="498" y="1083" type="line"/>
+      <point x="533" y="863" type="line"/>
+    </contour>
+    <contour>
+      <point x="846" y="402" type="line"/>
+      <point x="226" y="402" type="line"/>
+      <point x="226" y="234" type="line"/>
+      <point x="846" y="234" type="line"/>
+    </contour>
+    <contour>
+      <point x="219" y="1301" type="qcurve"/>
+      <point x="219" y="1256"/>
+      <point x="282" y="1194"/>
+      <point x="334" y="1194" type="qcurve"/>
+      <point x="387" y="1194"/>
+      <point x="451" y="1256"/>
+      <point x="451" y="1301" type="qcurve"/>
+      <point x="451" y="1346"/>
+      <point x="387" y="1409"/>
+      <point x="334" y="1409" type="qcurve"/>
+      <point x="282" y="1409"/>
+      <point x="219" y="1346"/>
+    </contour>
+    <contour>
+      <point x="650" y="1300" type="qcurve"/>
+      <point x="650" y="1255"/>
+      <point x="713" y="1193"/>
+      <point x="765" y="1193" type="qcurve"/>
+      <point x="817" y="1193"/>
+      <point x="881" y="1255"/>
+      <point x="881" y="1300" type="qcurve"/>
+      <point x="881" y="1345"/>
+      <point x="817" y="1408"/>
+      <point x="765" y="1408" type="qcurve"/>
+      <point x="713" y="1408"/>
+      <point x="650" y="1345"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>ec3fcf3916268f40fed7b4b76fc3a1eb7e311287fe269ef8e5ab67375c9e231152b53bb8c2853da724203be8772d548c2be4853e92c3707cd4f5bff1e792a613</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

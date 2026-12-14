@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni02C9" format="2">
+  <advance width="953"/>
+  <unicode hex="02C9"/>
+  <outline>
+    <contour>
+      <point x="796" y="1352" type="line"/>
+      <point x="157" y="1352" type="line"/>
+      <point x="157" y="1200" type="line"/>
+      <point x="796" y="1200" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w953l796+1352l157+1352l157+1200l796+1200|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

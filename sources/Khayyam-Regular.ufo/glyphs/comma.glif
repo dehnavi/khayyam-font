@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="comma" format="2">
+  <advance width="375"/>
+  <unicode hex="002C"/>
+  <outline>
+    <contour>
+      <point x="287" y="205" type="line"/>
+      <point x="119" y="205" type="line"/>
+      <point x="119" y="63" type="line"/>
+      <point x="119" y="13"/>
+      <point x="98" y="-77"/>
+      <point x="57" y="-162"/>
+      <point x="27" y="-203" type="qcurve"/>
+      <point x="125" y="-271" type="line"/>
+      <point x="202" y="-207"/>
+      <point x="287" y="-19"/>
+      <point x="287" y="66" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w375l287+205l119+205l119+63o119+13o98-77o57-162q27-203l125-271o202-207o287-19q287+66|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

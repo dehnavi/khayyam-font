@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFB91" format="2">
+  <advance width="1088"/>
+  <unicode hex="FB91"/>
+  <anchor x="394" y="-243" name="Anchor-2"/>
+  <anchor x="358" y="1441" name="Anchor-3"/>
+  <outline>
+    <contour>
+      <point x="285" y="1082" type="line"/>
+      <point x="361" y="1035"/>
+      <point x="494" y="946"/>
+      <point x="609" y="849"/>
+      <point x="703" y="730"/>
+      <point x="778" y="585"/>
+      <point x="807" y="498" type="qcurve"/>
+      <point x="842" y="395"/>
+      <point x="909" y="277"/>
+      <point x="1005" y="229"/>
+      <point x="1080" y="229" type="qcurve"/>
+      <point x="1109" y="229" type="line"/>
+      <point x="1109" y="0" type="line"/>
+      <point x="1080" y="0" type="line"/>
+      <point x="960" y="0"/>
+      <point x="795" y="79"/>
+      <point x="733" y="169" type="qcurve"/>
+      <point x="686" y="110"/>
+      <point x="563" y="35"/>
+      <point x="377" y="0"/>
+      <point x="233" y="0" type="qcurve"/>
+      <point x="-21" y="0" type="line"/>
+      <point x="-21" y="229" type="line"/>
+      <point x="232" y="229" type="line"/>
+      <point x="356" y="229"/>
+      <point x="514" y="255"/>
+      <point x="589" y="325"/>
+      <point x="589" y="396" type="qcurve"/>
+      <point x="589" y="449"/>
+      <point x="524" y="563"/>
+      <point x="417" y="680"/>
+      <point x="287" y="792"/>
+      <point x="155" y="893"/>
+      <point x="100" y="936" type="qcurve"/>
+      <point x="63" y="972"/>
+      <point x="23" y="1071"/>
+      <point x="23" y="1121" type="qcurve"/>
+      <point x="23" y="1174"/>
+      <point x="73" y="1259"/>
+      <point x="126" y="1279" type="qcurve"/>
+      <point x="868" y="1517" type="line"/>
+      <point x="898" y="1526"/>
+      <point x="898" y="1495" type="qcurve"/>
+      <point x="898" y="1324" type="line"/>
+      <point x="898" y="1293"/>
+      <point x="869" y="1283" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>21d083065c27e908d4718688c7339680100ecf1111eda96a279c8962f441ee6d4f298cf87a28fea589590baee064bf15a3f622b60a4c3a6b833411545f043e97</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

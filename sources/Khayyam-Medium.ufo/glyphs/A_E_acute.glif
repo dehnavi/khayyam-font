@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="AEacute" format="2">
+  <advance width="1784"/>
+  <unicode hex="01FC"/>
+  <anchor x="873" y="1499" name="Anchor-0"/>
+  <outline>
+    <contour>
+      <point x="915" y="1213" type="line"/>
+      <point x="909" y="1354" type="line"/>
+      <point x="766" y="1354" type="line"/>
+      <point x="-3" y="0" type="line"/>
+      <point x="263" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1027" y="515" type="line"/>
+      <point x="334" y="515" type="line"/>
+      <point x="334" y="320" type="line"/>
+      <point x="1027" y="320" type="line"/>
+    </contour>
+    <contour>
+      <point x="1738" y="180" type="line"/>
+      <point x="1058" y="180" type="line"/>
+      <point x="1058" y="0" type="line"/>
+      <point x="1738" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1080" y="1354" type="line"/>
+      <point x="856" y="1354" type="line"/>
+      <point x="912" y="0" type="line"/>
+      <point x="1137" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1606" y="790" type="line"/>
+      <point x="1020" y="790" type="line"/>
+      <point x="1020" y="610" type="line"/>
+      <point x="1606" y="610" type="line"/>
+    </contour>
+    <contour>
+      <point x="1682" y="1354" type="line"/>
+      <point x="1001" y="1354" type="line"/>
+      <point x="1001" y="1175" type="line"/>
+      <point x="1682" y="1175" type="line"/>
+    </contour>
+    <contour>
+      <point x="759" y="1448" type="line"/>
+      <point x="941" y="1448" type="line"/>
+      <point x="1194" y="1728" type="line"/>
+      <point x="941" y="1728" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>86b6929d177b828b3fed7abf57f2b28761318c0401578fcd317e4771a0dd885c6a123c52ace783a153ff1be7043ec4fb4b903c218e2c4602f933d40d39e05f31</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ograve" format="2">
+  <advance width="1080"/>
+  <unicode hex="00F2"/>
+  <anchor x="535" y="1200" name="Anchor-0"/>
+  <anchor x="543" y="-1" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="72" y="492" type="line"/>
+      <point x="72" y="347"/>
+      <point x="184" y="115"/>
+      <point x="394" y="-19"/>
+      <point x="541" y="-19" type="qcurve"/>
+      <point x="688" y="-19"/>
+      <point x="897" y="115"/>
+      <point x="1009" y="347"/>
+      <point x="1009" y="492" type="qcurve"/>
+      <point x="1009" y="513" type="line"/>
+      <point x="1009" y="659"/>
+      <point x="897" y="890"/>
+      <point x="687" y="1025"/>
+      <point x="539" y="1025" type="qcurve"/>
+      <point x="393" y="1025"/>
+      <point x="184" y="890"/>
+      <point x="72" y="659"/>
+      <point x="72" y="513" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="297" y="513" type="line"/>
+      <point x="297" y="602"/>
+      <point x="347" y="754"/>
+      <point x="455" y="847"/>
+      <point x="539" y="847" type="qcurve"/>
+      <point x="625" y="847"/>
+      <point x="732" y="754"/>
+      <point x="784" y="602"/>
+      <point x="784" y="513" type="qcurve"/>
+      <point x="784" y="492" type="line"/>
+      <point x="784" y="402"/>
+      <point x="732" y="250"/>
+      <point x="625" y="160"/>
+      <point x="541" y="160" type="qcurve"/>
+      <point x="455" y="160"/>
+      <point x="347" y="250"/>
+      <point x="297" y="402"/>
+      <point x="297" y="492" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="470" y="1428" type="line"/>
+      <point x="217" y="1428" type="line"/>
+      <point x="465" y="1148" type="line"/>
+      <point x="651" y="1148" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>98a76d932f4ecdd9e17535ec17085b1dda6843375dd7ca2e90dc86f919e11f8ad301ff23e5b2491f08b217dbecd0b2af34b2147f49a7499ad5ef81bac6604be6</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

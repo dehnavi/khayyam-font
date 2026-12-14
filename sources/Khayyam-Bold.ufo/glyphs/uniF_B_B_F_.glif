@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFBBF" format="2">
+  <advance width="590"/>
+  <unicode hex="FBBF"/>
+  <outline>
+    <contour>
+      <point x="204" y="-317" type="qcurve"/>
+      <point x="204" y="-354"/>
+      <point x="257" y="-404"/>
+      <point x="334" y="-404"/>
+      <point x="386" y="-354"/>
+      <point x="386" y="-280"/>
+      <point x="334" y="-229"/>
+      <point x="257" y="-229"/>
+      <point x="204" y="-280"/>
+    </contour>
+    <contour>
+      <point x="96" y="-317" type="qcurve"/>
+      <point x="96" y="-238"/>
+      <point x="213" y="-126"/>
+      <point x="377" y="-126"/>
+      <point x="494" y="-238"/>
+      <point x="494" y="-396"/>
+      <point x="377" y="-509"/>
+      <point x="213" y="-509"/>
+      <point x="96" y="-396"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>da792e3b761e2e3e5cb5a925c4dd21f6ab47162552f456fbfa1281286ec34b6558bd4bae4d7bce024fe66eadb2bf5879a894531cb9af546889a534eaef587b16</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

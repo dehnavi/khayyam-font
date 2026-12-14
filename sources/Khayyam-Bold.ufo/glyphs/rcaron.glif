@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rcaron" format="2">
+  <advance width="697"/>
+  <unicode hex="0159"/>
+  <anchor x="379" y="1200" name="Anchor-0"/>
+  <anchor x="229" y="10" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="372" y="786" type="line"/>
+      <point x="357" y="1006" type="line"/>
+      <point x="104" y="1006" type="line"/>
+      <point x="104" y="0" type="line"/>
+      <point x="372" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="675" y="1013" type="line"/>
+      <point x="659" y="1018"/>
+      <point x="614" y="1025"/>
+      <point x="592" y="1025" type="qcurve"/>
+      <point x="496" y="1025"/>
+      <point x="365" y="908"/>
+      <point x="297" y="703"/>
+      <point x="297" y="573" type="qcurve"/>
+      <point x="351" y="557" type="line"/>
+      <point x="353" y="625"/>
+      <point x="401" y="721"/>
+      <point x="498" y="772"/>
+      <point x="574" y="772" type="qcurve"/>
+      <point x="596" y="772"/>
+      <point x="651" y="767"/>
+      <point x="671" y="765" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="244" y="1429" type="line"/>
+      <point x="16" y="1429" type="line"/>
+      <point x="16" y="1420" type="line"/>
+      <point x="298" y="1158" type="line"/>
+      <point x="468" y="1158" type="line"/>
+      <point x="749" y="1419" type="line"/>
+      <point x="749" y="1429" type="line"/>
+      <point x="520" y="1429" type="line"/>
+      <point x="382" y="1293" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>1de3276c3048ec08e236f079353f84fe3ddadebe8c61589f82b7030fc80e0276940422aa4ec2b4cf8c9534096e32855892f14da62d9df58697813476b17bafcb</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

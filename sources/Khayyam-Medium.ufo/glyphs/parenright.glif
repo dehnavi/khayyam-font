@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="parenright" format="2">
+  <advance width="661"/>
+  <unicode hex="0029"/>
+  <outline>
+    <contour>
+      <point x="342" y="550" type="qcurve"/>
+      <point x="342" y="719"/>
+      <point x="273" y="1046"/>
+      <point x="136" y="1311"/>
+      <point x="35" y="1387" type="qcurve"/>
+      <point x="80" y="1516" type="line"/>
+      <point x="185" y="1463"/>
+      <point x="354" y="1269"/>
+      <point x="474" y="1011"/>
+      <point x="538" y="710"/>
+      <point x="538" y="550" type="qcurve"/>
+      <point x="538" y="391"/>
+      <point x="474" y="88"/>
+      <point x="354" y="-169"/>
+      <point x="185" y="-363"/>
+      <point x="80" y="-415" type="qcurve"/>
+      <point x="35" y="-287" type="line"/>
+      <point x="136" y="-210"/>
+      <point x="273" y="54"/>
+      <point x="342" y="381"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>b01883b8b3114126fd79c954f76e02063cc8f4b44ebdde2e62fd78baa5fc48de3ddd030feb4a405eba85c915504a5865185441a5568a570ef6dc0932422017e0</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

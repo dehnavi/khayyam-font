@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Aringacute.smcp" format="2">
+  <advance width="1095"/>
+  <anchor x="540" y="1228" name="Anchor-0"/>
+  <anchor x="551" y="0" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="560" y="861" type="line"/>
+      <point x="595" y="1083" type="line"/>
+      <point x="443" y="1083" type="line"/>
+      <point x="8" y="0" type="line"/>
+      <point x="234" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="861" y="0" type="line"/>
+      <point x="1086" y="0" type="line"/>
+      <point x="652" y="1083" type="line"/>
+      <point x="498" y="1083" type="line"/>
+      <point x="533" y="863" type="line"/>
+    </contour>
+    <contour>
+      <point x="846" y="402" type="line"/>
+      <point x="226" y="402" type="line"/>
+      <point x="226" y="234" type="line"/>
+      <point x="846" y="234" type="line"/>
+    </contour>
+    <contour>
+      <point x="496" y="1389" type="line"/>
+      <point x="636" y="1389" type="line"/>
+      <point x="865" y="1570" type="line"/>
+      <point x="654" y="1570" type="line"/>
+    </contour>
+    <contour>
+      <point x="376" y="1183" type="qcurve"/>
+      <point x="376" y="1113"/>
+      <point x="478" y="1022"/>
+      <point x="550" y="1022" type="qcurve"/>
+      <point x="622" y="1022"/>
+      <point x="722" y="1112"/>
+      <point x="722" y="1183" type="qcurve"/>
+      <point x="722" y="1255"/>
+      <point x="622" y="1347"/>
+      <point x="550" y="1347" type="qcurve"/>
+      <point x="478" y="1347"/>
+      <point x="376" y="1255"/>
+    </contour>
+    <contour>
+      <point x="468" y="1183" type="qcurve"/>
+      <point x="468" y="1219"/>
+      <point x="516" y="1266"/>
+      <point x="550" y="1266" type="qcurve"/>
+      <point x="585" y="1266"/>
+      <point x="629" y="1219"/>
+      <point x="629" y="1183" type="qcurve"/>
+      <point x="629" y="1149"/>
+      <point x="585" y="1103"/>
+      <point x="550" y="1103" type="qcurve"/>
+      <point x="516" y="1103"/>
+      <point x="468" y="1149"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>54e71be4b05ea42b23eb8db1c4d99ffad1a8d33dd4eea43d4e71d77b5043749ae7570029f183cf5c08e534b1bb12ae927ccda7c4173d7fd8aae14ad6e807925f</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

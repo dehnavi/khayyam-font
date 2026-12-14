@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="six.tnum" format="2">
+  <advance width="1508"/>
+  <outline>
+    <contour>
+      <point x="985" y="1356" type="line"/>
+      <point x="789" y="1356"/>
+      <point x="536" y="1224"/>
+      <point x="394" y="1001"/>
+      <point x="336" y="725"/>
+      <point x="336" y="582" type="qcurve"/>
+      <point x="336" y="501" type="line"/>
+      <point x="336" y="406"/>
+      <point x="390" y="222"/>
+      <point x="498" y="72"/>
+      <point x="662" y="-19"/>
+      <point x="771" y="-19" type="qcurve"/>
+      <point x="909" y="-19"/>
+      <point x="1096" y="105"/>
+      <point x="1192" y="313"/>
+      <point x="1192" y="442" type="qcurve"/>
+      <point x="1192" y="553"/>
+      <point x="1110" y="758"/>
+      <point x="939" y="888"/>
+      <point x="803" y="888" type="qcurve"/>
+      <point x="704" y="888"/>
+      <point x="536" y="809"/>
+      <point x="422" y="637"/>
+      <point x="404" y="498" type="qcurve"/>
+      <point x="495" y="498" type="line"/>
+      <point x="501" y="564"/>
+      <point x="580" y="676"/>
+      <point x="704" y="746"/>
+      <point x="775" y="746" type="qcurve"/>
+      <point x="859" y="746"/>
+      <point x="969" y="658"/>
+      <point x="1022" y="514"/>
+      <point x="1022" y="433" type="qcurve"/>
+      <point x="1022" y="343"/>
+      <point x="963" y="204"/>
+      <point x="851" y="124"/>
+      <point x="771" y="124" type="qcurve"/>
+      <point x="704" y="124"/>
+      <point x="584" y="209"/>
+      <point x="509" y="376"/>
+      <point x="509" y="496" type="qcurve"/>
+      <point x="509" y="695" type="line"/>
+      <point x="509" y="790"/>
+      <point x="557" y="974"/>
+      <point x="664" y="1122"/>
+      <point x="849" y="1210"/>
+      <point x="985" y="1210" type="qcurve"/>
+      <point x="1000" y="1210" type="line"/>
+      <point x="1000" y="1356" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>646d88e889e70e0d8bd95cdb277654fe994693e13b53882627ea63411ae1a8424e71007b166dd730de72bcbe1298b6d1ddb6e7896ed5545d8491761eb0bc0a94</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

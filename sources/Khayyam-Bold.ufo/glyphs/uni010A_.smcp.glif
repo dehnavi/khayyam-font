@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni010A.smcp" format="2">
+  <advance width="1075"/>
+  <anchor x="546" y="1228" name="Anchor-0"/>
+  <anchor x="545" y="-4" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="759" y="370" type="line"/>
+      <point x="754" y="280"/>
+      <point x="650" y="194"/>
+      <point x="550" y="194" type="qcurve"/>
+      <point x="471" y="194"/>
+      <point x="372" y="264"/>
+      <point x="327" y="406"/>
+      <point x="327" y="514" type="qcurve"/>
+      <point x="327" y="570" type="line"/>
+      <point x="327" y="677"/>
+      <point x="377" y="819"/>
+      <point x="474" y="889"/>
+      <point x="546" y="889" type="qcurve"/>
+      <point x="661" y="889"/>
+      <point x="756" y="784"/>
+      <point x="761" y="706" type="qcurve"/>
+      <point x="1028" y="706" type="line"/>
+      <point x="1018" y="819"/>
+      <point x="904" y="997"/>
+      <point x="697" y="1099"/>
+      <point x="546" y="1099" type="qcurve"/>
+      <point x="400" y="1099"/>
+      <point x="180" y="970"/>
+      <point x="60" y="732"/>
+      <point x="60" y="569" type="qcurve"/>
+      <point x="60" y="514" type="line"/>
+      <point x="60" y="350"/>
+      <point x="176" y="113"/>
+      <point x="395" y="-15"/>
+      <point x="550" y="-15" type="qcurve"/>
+      <point x="692" y="-15"/>
+      <point x="902" y="81"/>
+      <point x="1021" y="255"/>
+      <point x="1028" y="370" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="416" y="1321" type="qcurve"/>
+      <point x="416" y="1267"/>
+      <point x="491" y="1197"/>
+      <point x="553" y="1197" type="qcurve"/>
+      <point x="615" y="1197"/>
+      <point x="691" y="1267"/>
+      <point x="691" y="1321" type="qcurve"/>
+      <point x="691" y="1375"/>
+      <point x="615" y="1446"/>
+      <point x="553" y="1446" type="qcurve"/>
+      <point x="491" y="1446"/>
+      <point x="416" y="1375"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>f011d966c63c36f928d43bb8c4ea0180f5b4f6e083c9aa934e65d4330328d9362b12b61a9311e6445ba041b53278ef1174922baa52af9c0d2ff3495c9610b07d</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

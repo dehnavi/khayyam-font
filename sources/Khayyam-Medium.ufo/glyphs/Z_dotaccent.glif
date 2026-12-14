@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zdotaccent" format="2">
+  <advance width="1149"/>
+  <unicode hex="017B"/>
+  <anchor x="573" y="1489" name="Anchor-0"/>
+  <anchor x="570" y="9" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="1085" y="185" type="line"/>
+      <point x="145" y="185" type="line"/>
+      <point x="145" y="0" type="line"/>
+      <point x="1085" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1063" y="1210" type="line"/>
+      <point x="1063" y="1354" type="line"/>
+      <point x="909" y="1354" type="line"/>
+      <point x="74" y="148" type="line"/>
+      <point x="74" y="0" type="line"/>
+      <point x="231" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="977" y="1354" type="line"/>
+      <point x="80" y="1354" type="line"/>
+      <point x="80" y="1168" type="line"/>
+      <point x="977" y="1168" type="line"/>
+    </contour>
+    <contour>
+      <point x="459" y="1572" type="qcurve"/>
+      <point x="459" y="1525"/>
+      <point x="523" y="1461"/>
+      <point x="580" y="1461" type="qcurve"/>
+      <point x="636" y="1461"/>
+      <point x="701" y="1525"/>
+      <point x="701" y="1572" type="qcurve"/>
+      <point x="701" y="1620"/>
+      <point x="636" y="1685"/>
+      <point x="580" y="1685" type="qcurve"/>
+      <point x="523" y="1685"/>
+      <point x="459" y="1620"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>b2fa4458ab0eda5e84c234576d7e9f6571eb02583c3ab5140dacdfd7e4f9a4597ce6a9fb612be21f094f732868d16ca67727387aa0cb0cc34e3997e0ad16a774</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

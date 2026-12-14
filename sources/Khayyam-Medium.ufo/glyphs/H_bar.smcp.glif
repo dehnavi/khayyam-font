@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hbar.smcp" format="2">
+  <advance width="1203"/>
+  <anchor x="572" y="1228" name="Anchor-0"/>
+  <anchor x="572" y="9" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="908" y="622" type="line"/>
+      <point x="294" y="622" type="line"/>
+      <point x="294" y="443" type="line"/>
+      <point x="908" y="443" type="line"/>
+    </contour>
+    <contour>
+      <point x="357" y="1083" type="line"/>
+      <point x="133" y="1083" type="line"/>
+      <point x="133" y="0" type="line"/>
+      <point x="357" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1071" y="1083" type="line"/>
+      <point x="848" y="1083" type="line"/>
+      <point x="848" y="0" type="line"/>
+      <point x="1071" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1155" y="944" type="line"/>
+      <point x="49" y="944" type="line"/>
+      <point x="49" y="789" type="line"/>
+      <point x="1155" y="789" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>19d2bca0031d2778b95314ab136cf09714c900470710396a0f9b963875e8f96213c56eec4bcdb4b79ea097f0a62937a1e056e09af5ad1467cd965bbb799596b9</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

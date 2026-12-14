@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="franc" format="2">
+  <advance width="1046"/>
+  <unicode hex="20A3"/>
+  <anchor x="576" y="1499" name="Anchor-0"/>
+  <anchor x="576" y="9" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="400" y="1354" type="line"/>
+      <point x="120" y="1354" type="line"/>
+      <point x="120" y="0" type="line"/>
+      <point x="400" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="939" y="775" type="line"/>
+      <point x="324" y="775" type="line"/>
+      <point x="324" y="558" type="line"/>
+      <point x="939" y="558" type="line"/>
+    </contour>
+    <contour>
+      <point x="1005" y="1354" type="line"/>
+      <point x="324" y="1354" type="line"/>
+      <point x="324" y="1136" type="line"/>
+      <point x="1005" y="1136" type="line"/>
+    </contour>
+    <contour>
+      <point x="639" y="371" type="line"/>
+      <point x="-13" y="371" type="line"/>
+      <point x="-13" y="205" type="line"/>
+      <point x="639" y="205" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>158c869f4c51f44c3859335de84c41021fa8eb348cb01997f47883cf2034039ce8cadc7ffdaf6eb171169c506e2f1d9e94fa4776926b7c4853934c27115bf4a4</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

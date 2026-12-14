@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Uogonek.unic" format="2">
+  <advance width="1351"/>
+  <anchor x="671" y="1518" name="Anchor-0"/>
+  <anchor x="671" y="0" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="979" y="218" type="line"/>
+      <point x="992" y="0" type="line"/>
+      <point x="1212" y="0" type="line"/>
+      <point x="1212" y="1354" type="line"/>
+      <point x="979" y="1354" type="line"/>
+    </contour>
+    <contour>
+      <point x="998" y="517" type="line"/>
+      <point x="997" y="422"/>
+      <point x="893" y="267"/>
+      <point x="731" y="176"/>
+      <point x="640" y="176" type="qcurve"/>
+      <point x="559" y="176"/>
+      <point x="438" y="235"/>
+      <point x="371" y="368"/>
+      <point x="371" y="480" type="qcurve"/>
+      <point x="371" y="1354" type="line"/>
+      <point x="137" y="1354" type="line"/>
+      <point x="137" y="464" type="line"/>
+      <point x="137" y="290"/>
+      <point x="244" y="77"/>
+      <point x="438" y="-19"/>
+      <point x="570" y="-19" type="qcurve"/>
+      <point x="721" y="-19"/>
+      <point x="961" y="106"/>
+      <point x="1102" y="326"/>
+      <point x="1104" y="466" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="1026" y="56" type="line"/>
+      <point x="945" y="19"/>
+      <point x="848" y="-68"/>
+      <point x="805" y="-162"/>
+      <point x="805" y="-211" type="qcurve"/>
+      <point x="805" y="-302"/>
+      <point x="919" y="-396"/>
+      <point x="1001" y="-396" type="qcurve"/>
+      <point x="1056" y="-396"/>
+      <point x="1129" y="-369"/>
+      <point x="1152" y="-355" type="qcurve"/>
+      <point x="1131" y="-226" type="line"/>
+      <point x="1118" y="-233"/>
+      <point x="1077" y="-248"/>
+      <point x="1049" y="-248" type="qcurve"/>
+      <point x="1012" y="-248"/>
+      <point x="982" y="-212"/>
+      <point x="982" y="-184" type="qcurve"/>
+      <point x="982" y="-128"/>
+      <point x="1068" y="-40"/>
+      <point x="1132" y="2" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>1f57751ad34b7bd93eae05b9691df3d2e43b76e677d2c758ec13e2d541728be1430e99fffe0b18343f4425a2b84542a3ccd5bfeb0e6e3bfaf82a0bd40bb048fc</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

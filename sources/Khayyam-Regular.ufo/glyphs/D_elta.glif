@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Delta" format="2">
+  <advance width="1343"/>
+  <unicode hex="2206"/>
+  <outline>
+    <contour>
+      <point x="716" y="1228" type="line"/>
+      <point x="713" y="1354" type="line"/>
+      <point x="601" y="1354" type="line"/>
+      <point x="30" y="0" type="line"/>
+      <point x="214" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1114" y="0" type="line"/>
+      <point x="1298" y="0" type="line"/>
+      <point x="759" y="1354" type="line"/>
+      <point x="645" y="1354" type="line"/>
+      <point x="640" y="1235" type="line"/>
+    </contour>
+    <contour>
+      <point x="1157" y="146" type="line"/>
+      <point x="166" y="146" type="line"/>
+      <point x="166" y="0" type="line"/>
+      <point x="1157" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w1343l716+1228l713+1354l601+1354l30+0l214+0|l1114+0l1298+0l759+1354l645+1354l640+1235|l1157+146l166+146l166+0l1157+0|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

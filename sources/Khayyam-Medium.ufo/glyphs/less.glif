@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="less" format="2">
+  <advance width="969"/>
+  <unicode hex="003C"/>
+  <outline>
+    <contour>
+      <point x="227" y="611" type="line"/>
+      <point x="58" y="648" type="line"/>
+      <point x="58" y="502" type="line"/>
+      <point x="842" y="156" type="line"/>
+      <point x="842" y="376" type="line"/>
+    </contour>
+    <contour>
+      <point x="842" y="803" type="line"/>
+      <point x="842" y="1023" type="line"/>
+      <point x="58" y="678" type="line"/>
+      <point x="58" y="532" type="line"/>
+      <point x="227" y="565" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w969l227+611l58+648l58+502l842+156l842+376|l842+803l842+1023l58+678l58+532l227+565|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

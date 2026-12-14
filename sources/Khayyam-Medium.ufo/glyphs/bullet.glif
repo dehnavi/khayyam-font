@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bullet" format="2">
+  <advance width="666"/>
+  <unicode hex="2022"/>
+  <outline>
+    <contour>
+      <point x="128" y="679" type="line"/>
+      <point x="128" y="593"/>
+      <point x="240" y="482"/>
+      <point x="335" y="482" type="qcurve"/>
+      <point x="431" y="482"/>
+      <point x="541" y="593"/>
+      <point x="541" y="679" type="qcurve"/>
+      <point x="541" y="716" type="line"/>
+      <point x="541" y="802"/>
+      <point x="430" y="914"/>
+      <point x="333" y="914" type="qcurve"/>
+      <point x="239" y="914"/>
+      <point x="128" y="802"/>
+      <point x="128" y="716" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w666l128+679o128+593o240+482q335+482o431+482o541+593q541+679l541+716o541+802o430+914q333+914o239+914o128+802q128+716|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

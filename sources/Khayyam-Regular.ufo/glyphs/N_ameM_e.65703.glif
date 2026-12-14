@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="NameMe.65703" format="2">
+  <advance width="442"/>
+  <outline>
+    <contour>
+      <point x="299" y="1160" type="line"/>
+      <point x="299" y="1" type="line"/>
+      <point x="142" y="1" type="line"/>
+      <point x="142" y="1160" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w442l299+1160l299+1l142+1l142+1160|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

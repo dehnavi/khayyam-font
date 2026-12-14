@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1ECB.ccmp" format="2">
+  <advance width="520"/>
+  <anchor x="234" y="1198" name="Anchor-0"/>
+  <anchor x="232" y="9" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="394" y="1006" type="line"/>
+      <point x="125" y="1006" type="line"/>
+      <point x="125" y="0" type="line"/>
+      <point x="394" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="101" y="-210" type="qcurve"/>
+      <point x="101" y="-262"/>
+      <point x="183" y="-334"/>
+      <point x="251" y="-334" type="qcurve"/>
+      <point x="319" y="-334"/>
+      <point x="402" y="-262"/>
+      <point x="402" y="-210" type="qcurve"/>
+      <point x="402" y="-156"/>
+      <point x="319" y="-83"/>
+      <point x="251" y="-83" type="qcurve"/>
+      <point x="183" y="-83"/>
+      <point x="101" y="-156"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>cf7a87b673aa0a4f51bad38290670d051c34c4b54a5cc380d82784f6902165b2d9612c5597db2a96c3ea1f1557c29dda321216b43e0f4ecb4c1566862b3b850c</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

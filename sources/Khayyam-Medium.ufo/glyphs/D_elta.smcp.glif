@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Delta.smcp" format="2">
+  <advance width="1064"/>
+  <outline>
+    <contour>
+      <point x="878" y="0" type="line"/>
+      <point x="189" y="0" type="line"/>
+      <point x="189" y="178" type="line"/>
+      <point x="878" y="178" type="line"/>
+    </contour>
+    <contour>
+      <point x="548" y="802" type="line"/>
+      <point x="482" y="1083" type="line"/>
+      <point x="648" y="1083" type="line"/>
+      <point x="1057" y="0" type="line"/>
+      <point x="820" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="246" y="0" type="line"/>
+      <point x="8" y="0" type="line"/>
+      <point x="416" y="1083" type="line"/>
+      <point x="583" y="1083" type="line"/>
+      <point x="515" y="800" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w1064l878+0l189+0l189+178l878+178|l548+802l482+1083l648+1083l1057+0l820+0|l246+0l8+0l416+1083l583+1083l515+800|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

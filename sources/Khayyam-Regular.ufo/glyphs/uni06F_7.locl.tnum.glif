@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni06F7.locl.tnum" format="2">
+  <advance width="1388"/>
+  <outline>
+    <contour>
+      <point x="1142" y="182" type="line"/>
+      <point x="1165" y="182"/>
+      <point x="1165" y="159" type="qcurve"/>
+      <point x="1165" y="23" type="line"/>
+      <point x="1165" y="0"/>
+      <point x="1142" y="0" type="qcurve"/>
+      <point x="246" y="0" type="line"/>
+      <point x="223" y="0"/>
+      <point x="224" y="23" type="qcurve"/>
+      <point x="230" y="151"/>
+      <point x="287" y="308" type="qcurve"/>
+      <point x="348" y="478"/>
+      <point x="560" y="841"/>
+      <point x="697" y="1014" type="qcurve"/>
+      <point x="827" y="1178"/>
+      <point x="969" y="1313" type="qcurve"/>
+      <point x="985" y="1329"/>
+      <point x="1002" y="1314" type="qcurve"/>
+      <point x="1110" y="1219" type="line"/>
+      <point x="1127" y="1204"/>
+      <point x="1110" y="1189" type="qcurve"/>
+      <point x="968" y="1062"/>
+      <point x="854" y="926" type="qcurve"/>
+      <point x="733" y="783"/>
+      <point x="557" y="506"/>
+      <point x="448" y="267"/>
+      <point x="428" y="182" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>3a4c944817c6f00c9c581166540053ba8d433d3632c934632986b05a99b43a5f10b5f17a0709289fb64aaab5399657656d4c3d6b6486791525b876fd70c4b284</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

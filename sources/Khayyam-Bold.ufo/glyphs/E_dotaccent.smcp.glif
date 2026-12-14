@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Edotaccent.smcp" format="2">
+  <advance width="917"/>
+  <anchor x="499" y="1228" name="Anchor-0"/>
+  <anchor x="499" y="7" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="889" y="209" type="line"/>
+      <point x="266" y="209" type="line"/>
+      <point x="266" y="0" type="line"/>
+      <point x="889" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="361" y="1083" type="line"/>
+      <point x="92" y="1083" type="line"/>
+      <point x="92" y="0" type="line"/>
+      <point x="361" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="810" y="665" type="line"/>
+      <point x="266" y="665" type="line"/>
+      <point x="266" y="455" type="line"/>
+      <point x="810" y="455" type="line"/>
+    </contour>
+    <contour>
+      <point x="890" y="1083" type="line"/>
+      <point x="266" y="1083" type="line"/>
+      <point x="266" y="874" type="line"/>
+      <point x="890" y="874" type="line"/>
+    </contour>
+    <contour>
+      <point x="377" y="1321" type="qcurve"/>
+      <point x="377" y="1267"/>
+      <point x="452" y="1197"/>
+      <point x="515" y="1197" type="qcurve"/>
+      <point x="577" y="1197"/>
+      <point x="652" y="1267"/>
+      <point x="652" y="1321" type="qcurve"/>
+      <point x="652" y="1375"/>
+      <point x="577" y="1446"/>
+      <point x="515" y="1446" type="qcurve"/>
+      <point x="452" y="1446"/>
+      <point x="377" y="1375"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>d572b2101d751fd75863c8159d1a9fa90e50db85a72ec823f49b0a68913731f4c9472f04f056155945b2d3d2f614abf3e782ec406a03e8d3ce66adf80b7d81d6</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

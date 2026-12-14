@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zero.frac" format="2">
+  <advance width="704"/>
+  <outline>
+    <contour>
+      <point x="633" y="1055" type="line"/>
+      <point x="633" y="1210"/>
+      <point x="477" y="1362"/>
+      <point x="226" y="1362"/>
+      <point x="71" y="1210"/>
+      <point x="71" y="1055" type="qcurve"/>
+      <point x="71" y="913" type="line"/>
+      <point x="71" y="757"/>
+      <point x="228" y="607"/>
+      <point x="354" y="607" type="qcurve"/>
+      <point x="478" y="607"/>
+      <point x="633" y="757"/>
+      <point x="633" y="913" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="464" y="904" type="line"/>
+      <point x="464" y="818"/>
+      <point x="405" y="743"/>
+      <point x="354" y="743" type="qcurve"/>
+      <point x="299" y="743"/>
+      <point x="240" y="818"/>
+      <point x="240" y="904" type="qcurve"/>
+      <point x="240" y="1065" type="line"/>
+      <point x="240" y="1150"/>
+      <point x="298" y="1226"/>
+      <point x="352" y="1226" type="qcurve"/>
+      <point x="404" y="1226"/>
+      <point x="464" y="1150"/>
+      <point x="464" y="1065" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>b4bb4faea7b1b42891e26e0bd6c63271cb5fb0d8e266ab88dd77f1930d02dda3c307a44c2d5c41e8e02f1b668dea0de7449732d6c6a40dd5bf910e2c8553fef8</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

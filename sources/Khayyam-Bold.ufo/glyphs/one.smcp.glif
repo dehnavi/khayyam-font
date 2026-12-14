@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="one.smcp" format="2">
+  <advance width="990"/>
+  <outline>
+    <contour>
+      <point x="690" y="1081" type="line"/>
+      <point x="665" y="1081" type="line"/>
+      <point x="140" y="915" type="line"/>
+      <point x="140" y="712" type="line"/>
+      <point x="381" y="768" type="line"/>
+      <point x="422" y="778"/>
+      <point x="422" y="736" type="qcurve"/>
+      <point x="422" y="0" type="line"/>
+      <point x="690" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w990l690+1081l665+1081l140+915l140+712l381+768o422+778q422+736l422+0l690+0|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

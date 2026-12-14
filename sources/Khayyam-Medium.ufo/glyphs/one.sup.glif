@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="one.sup" format="2">
+  <advance width="704"/>
+  <outline>
+    <contour>
+      <point x="477" y="733" type="line"/>
+      <point x="460" y="733" type="line"/>
+      <point x="121" y="623" type="line"/>
+      <point x="121" y="490" type="line"/>
+      <point x="273" y="527" type="line"/>
+      <point x="308" y="536"/>
+      <point x="308" y="500" type="qcurve"/>
+      <point x="308" y="0" type="line"/>
+      <point x="477" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w704l477+733l460+733l121+623l121+490l273+527o308+536q308+500l308+0l477+0|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

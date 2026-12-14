@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="grave" format="2">
+  <advance width="589"/>
+  <unicode hex="0060"/>
+  <outline>
+    <contour>
+      <point x="261" y="1428" type="line"/>
+      <point x="53" y="1428" type="line"/>
+      <point x="293" y="1155" type="line"/>
+      <point x="441" y="1155" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w589l261+1428l53+1428l293+1155l441+1155|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

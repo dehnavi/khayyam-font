@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Yacute.smcp" format="2">
+  <advance width="1010"/>
+  <anchor x="496" y="1228" name="Anchor-0"/>
+  <anchor x="496" y="9" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="450" y="477" type="line"/>
+      <point x="477" y="361" type="line"/>
+      <point x="604" y="361" type="line"/>
+      <point x="1004" y="1083" type="line"/>
+      <point x="759" y="1083" type="line"/>
+    </contour>
+    <contour>
+      <point x="251" y="1083" type="line"/>
+      <point x="5" y="1083" type="line"/>
+      <point x="406" y="361" type="line"/>
+      <point x="532" y="361" type="line"/>
+      <point x="562" y="471" type="line"/>
+    </contour>
+    <contour>
+      <point x="614" y="508" type="line"/>
+      <point x="390" y="508" type="line"/>
+      <point x="390" y="0" type="line"/>
+      <point x="614" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="387" y="1176" type="line"/>
+      <point x="568" y="1176" type="line"/>
+      <point x="821" y="1456" type="line"/>
+      <point x="568" y="1456" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>861e3b9a7ecdef3f52f0dc1f77ba0d0b87dd2f176a99ca8668ecb631e88f5df88935a843d03439b2332bbfe17b9bb96e9e91f8f5ba7911150e8367bd24be5ee6</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

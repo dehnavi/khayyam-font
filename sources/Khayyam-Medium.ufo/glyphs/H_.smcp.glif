@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="H.smcp" format="2">
+  <advance width="1157"/>
+  <anchor x="572" y="1228" name="Anchor-0"/>
+  <anchor x="572" y="9" name="Anchor-1"/>
+  <outline>
+    <contour>
+      <point x="885" y="622" type="line"/>
+      <point x="270" y="622" type="line"/>
+      <point x="270" y="443" type="line"/>
+      <point x="885" y="443" type="line"/>
+    </contour>
+    <contour>
+      <point x="334" y="1083" type="line"/>
+      <point x="109" y="1083" type="line"/>
+      <point x="109" y="0" type="line"/>
+      <point x="334" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1048" y="1083" type="line"/>
+      <point x="824" y="1083" type="line"/>
+      <point x="824" y="0" type="line"/>
+      <point x="1048" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w1157l885+622l270+622l270+443l885+443|l334+1083l109+1083l109+0l334+0|l1048+1083l824+1083l824+0l1048+0|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
